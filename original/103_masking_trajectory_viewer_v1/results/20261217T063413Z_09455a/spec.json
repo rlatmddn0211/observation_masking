@@ -1,0 +1,112 @@
+{
+  "sources": [
+    {
+      "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/evaluation_cases/manifest.json",
+      "sha256": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12"
+    },
+    {
+      "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/src/mask.py",
+      "sha256": "e7834c5a62cad33a9a40c8b2cc072edc8dfd891ac1d8d2bac50557f88a2cdb63"
+    },
+    {
+      "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/protocol.json",
+      "sha256": "eaedc1473e582e1d58006e9c28eceb0f6311891903db8410cfdcad880d831a6b"
+    },
+    {
+      "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/analysis/through_1024000/case_results.csv",
+      "sha256": "fda7a26ac7562cffd39a8ce8af7f371f05d66f72e094062c12b803960d936a82"
+    },
+    {
+      "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/evaluation_cases/manifest.json",
+      "sha256": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12"
+    },
+    {
+      "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/src/mask.py",
+      "sha256": "e7834c5a62cad33a9a40c8b2cc072edc8dfd891ac1d8d2bac50557f88a2cdb63"
+    },
+    {
+      "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/protocol.json",
+      "sha256": "3bd84041b1340121f228c6916a747341672286e1dd7044f9fddfb04bbcf73376"
+    },
+    {
+      "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/analysis/A/case_results.csv",
+      "sha256": "2b807c8ee03a49a7cb06d5cb2359abdedae54780c15ba3ea58f86aa10be4f300"
+    }
+  ],
+  "code": {
+    "films.py": "75e98d6b82de7ff2b6861edad3fd847c5071f1870a31bfdf1ce87d117a057ab6",
+    "render.py": "8a82ec7ca4026517ce578a26e0fae2e734b7e09c64157dbdfd04bc7b132a5218",
+    "visual.py": "ef40f5ca81dfdee725cdd7bec3402ba67393105ca88768097da459390bda70a9"
+  },
+  "packages": {
+    "numpy": "2.2.4",
+    "mujoco": "3.5.0",
+    "Pillow": "11.1.0",
+    "metaworld": "3.0.0",
+    "imageio-ffmpeg": "0.6.0"
+  },
+  "args": [
+    "<USER>\\AppData\\Roaming\\Python\\Python312\\site-packages\\imageio_ffmpeg\\binaries\\ffmpeg-win-x86_64-v7.1.exe",
+    "-hide_banner",
+    "-nostdin",
+    "-v",
+    "warning",
+    "-n",
+    "-f",
+    "rawvideo",
+    "-pix_fmt",
+    "rgb24",
+    "-s",
+    "1920x1080",
+    "-r",
+    "40",
+    "-i",
+    "pipe:0",
+    "-f",
+    "ffmetadata",
+    "-i",
+    "103_masking_trajectory_viewer_v1\\results\\20261217T063413Z_09455a\\chapters.ffmeta",
+    "-map",
+    "0:v",
+    "-map_chapters",
+    "1",
+    "-map_metadata",
+    "1",
+    "-an",
+    "-vf",
+    "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-colorspace",
+    "bt709",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "veryfast",
+    "-threads",
+    "3",
+    "-crf",
+    "16",
+    "-g",
+    "40",
+    "-keyint_min",
+    "10",
+    "-force_key_frames",
+    "expr:gte(t,n_forced*14)",
+    "-movflags",
+    "+faststart",
+    "103_masking_trajectory_viewer_v1\\results\\20261217T063413Z_09455a\\encoding.mp4"
+  ],
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "stage": "96 F01 and 98 A F02/F03 only",
+  "frame_rate": 40,
+  "per_scene": 560,
+  "frame_map": "0..19 initial, 20..519 steps 1..500, 520..559 hold 500",
+  "evaluation_dt": 0.0125,
+  "selection": "posthoc matched contrasts, not a frequency estimate",
+  "environment_steps": 0,
+  "policy_forwards": 0,
+  "training_updates": 0
+}

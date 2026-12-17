@@ -1,0 +1,22 @@
+{
+  "post_eval": {
+    "issued": 1536000,
+    "completed": 1536000
+  },
+  "train": {
+    "issued": 1024000,
+    "completed": 1024000
+  },
+  "start_eval": {
+    "issued": 64000,
+    "completed": 64000
+  },
+  "technical": {
+    "issued": 1620,
+    "completed": 1620
+  },
+  "technical_previous_attempt": {
+    "issued": 1064,
+    "completed": 1064
+  }
+}

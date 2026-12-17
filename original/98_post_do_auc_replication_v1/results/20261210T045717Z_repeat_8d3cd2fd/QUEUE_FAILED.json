@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-10T04:58:30.720817+00:00",
+  "state": {
+    "completed_A_segments": 0,
+    "completed_B_segments": 0,
+    "completed_B_parents": 0,
+    "planned_A_segments": 384,
+    "planned_B_segments": 128,
+    "planned_B_parents": 4,
+    "latest_A_report": null,
+    "latest_B_report": null,
+    "stage": "technical_validation",
+    "active": "TECH",
+    "relative_step": null,
+    "cohort": null
+  },
+  "error": "RuntimeError('TECH exited 1. See 98_post_do_auc_replication_v1\\\\results\\\\20261210T045717Z_repeat_8d3cd2fd\\\\launches\\\\TECH\\\\stderr.log')",
+  "all_attempt_costs": {}
+}

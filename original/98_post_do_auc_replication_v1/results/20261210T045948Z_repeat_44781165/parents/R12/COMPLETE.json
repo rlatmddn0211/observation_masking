@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "at": "2026-12-17T04:17:53.836318+00:00",
+  "parent": "R12",
+  "train": 1000000,
+  "eval": 64000,
+  "case_rows": 128,
+  "evaluation_sha256": "af721742497d62826296735c71d1d9e277463800130b0e2e94a411dc137b9f1c",
+  "checkpoint_sha256": "a354d2541a6461f425ece017d95254895eb438e951c2d72894dbd0b4ae354053"
+}

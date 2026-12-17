@@ -1,0 +1,2 @@
+numpy==2.2.4
+imageio-ffmpeg==0.6.0

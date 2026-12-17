@@ -1,0 +1,203 @@
+{
+  "execution_status": "complete",
+  "cohort": "A",
+  "at": "2026-12-16T12:57:10.928787+00:00",
+  "primary": "DO normalized success AUC 0–1,024k, POST−SHUFFLE",
+  "scientific_status": "descriptive_complete",
+  "parents": [
+    "R06",
+    "R07",
+    "R08",
+    "R09"
+  ],
+  "branches": 24,
+  "actual_new_evaluation_rows": 18432,
+  "reused_96_start_rows": 512,
+  "evaluated_phase_cases": 1536,
+  "effects": {
+    "SHUFFLE": {
+      "DO_AUC_POST_minus_reference": {
+        "status": "measured",
+        "equal_parent_mean": -5.79833984375,
+        "parent_means": {
+          "R06": -10.205078125,
+          "R07": 10.400390625,
+          "R08": 0.5859375,
+          "R09": -23.974609375
+        },
+        "positive_parents": 2,
+        "leave_one_parent_out": {
+          "R06": -4.329427083333333,
+          "R07": -11.197916666666666,
+          "R08": -7.926432291666667,
+          "R09": 0.2604166666666667
+        }
+      },
+      "early_DO_AUC_POST_minus_reference": {
+        "status": "measured",
+        "equal_parent_mean": -4.6630859375,
+        "parent_means": {
+          "R06": -9.08203125,
+          "R07": 4.78515625,
+          "R08": 1.171875,
+          "R09": -15.52734375
+        },
+        "positive_parents": 2,
+        "leave_one_parent_out": {
+          "R06": -3.1901041666666665,
+          "R07": -7.8125,
+          "R08": -6.608072916666667,
+          "R09": -1.0416666666666667
+        }
+      },
+      "BP_loss_reference_minus_POST": {
+        "status": "measured",
+        "equal_parent_mean": 18.32157258064516,
+        "parent_means": {
+          "R06": 45.16129032258065,
+          "R07": -4.6875,
+          "R08": 12.5,
+          "R09": 20.3125
+        },
+        "positive_parents": 3,
+        "leave_one_parent_out": {
+          "R06": 9.375,
+          "R07": 25.991263440860212,
+          "R08": 20.262096774193548,
+          "R09": 17.657930107526884
+        }
+      },
+      "future_means_DO": {
+        "F02": 3.1494140625,
+        "F03": -14.74609375
+      }
+    },
+    "FULL": {
+      "DO_AUC_POST_minus_reference": {
+        "status": "measured",
+        "equal_parent_mean": 8.203125,
+        "parent_means": {
+          "R06": 4.1015625,
+          "R07": 19.7265625,
+          "R08": -0.78125,
+          "R09": 9.765625
+        },
+        "positive_parents": 3,
+        "leave_one_parent_out": {
+          "R06": 9.5703125,
+          "R07": 4.361979166666667,
+          "R08": 11.197916666666666,
+          "R09": 7.682291666666667
+        }
+      },
+      "early_DO_AUC_POST_minus_reference": {
+        "status": "measured",
+        "equal_parent_mean": 10.3515625,
+        "parent_means": {
+          "R06": 6.640625,
+          "R07": 12.109375,
+          "R08": -0.78125,
+          "R09": 23.4375
+        },
+        "positive_parents": 3,
+        "leave_one_parent_out": {
+          "R06": 11.588541666666666,
+          "R07": 9.765625,
+          "R08": 14.0625,
+          "R09": 5.989583333333333
+        }
+      },
+      "BP_loss_reference_minus_POST": {
+        "status": "measured",
+        "equal_parent_mean": 6.25,
+        "parent_means": {
+          "R06": 0.0,
+          "R07": -9.375,
+          "R08": 34.375,
+          "R09": 0.0
+        },
+        "positive_parents": 1,
+        "leave_one_parent_out": {
+          "R06": 8.333333333333334,
+          "R07": 11.458333333333334,
+          "R08": -3.125,
+          "R09": 8.333333333333334
+        }
+      },
+      "future_means_DO": {
+        "F02": 8.203125
+      }
+    },
+    "BASE": {
+      "DO_AUC_POST_minus_reference": {
+        "status": "measured",
+        "equal_parent_mean": -0.9033203125,
+        "parent_means": {
+          "R06": -26.7578125,
+          "R07": 23.2421875,
+          "R08": 0.0,
+          "R09": -0.09765625
+        },
+        "positive_parents": 1,
+        "leave_one_parent_out": {
+          "R06": 7.71484375,
+          "R07": -8.951822916666666,
+          "R08": -1.2044270833333333,
+          "R09": -1.171875
+        }
+      },
+      "early_DO_AUC_POST_minus_reference": {
+        "status": "measured",
+        "equal_parent_mean": 1.318359375,
+        "parent_means": {
+          "R06": -26.953125,
+          "R07": 12.109375,
+          "R08": 0.0,
+          "R09": 20.1171875
+        },
+        "positive_parents": 2,
+        "leave_one_parent_out": {
+          "R06": 10.7421875,
+          "R07": -2.2786458333333335,
+          "R08": 1.7578125,
+          "R09": -4.947916666666667
+        }
+      },
+      "BP_loss_reference_minus_POST": {
+        "status": "measured",
+        "equal_parent_mean": 9.400201612903226,
+        "parent_means": {
+          "R06": 3.225806451612903,
+          "R07": -9.375,
+          "R08": 3.125,
+          "R09": 40.625
+        },
+        "positive_parents": 3,
+        "leave_one_parent_out": {
+          "R06": 11.458333333333334,
+          "R07": 15.658602150537634,
+          "R08": 11.491935483870968,
+          "R09": -1.0080645161290323
+        }
+      },
+      "future_means_DO": {
+        "F02": -0.9033203125
+      }
+    }
+  },
+  "scope": "fixed case panel, fixed archive and masks, no outcome gate or seed replacement",
+  "analysis_environment_creations": 0,
+  "analysis_environment_transitions": 0,
+  "analysis_policy_forwards": 0,
+  "start_seed_and_protocol": "98_post_do_auc_replication_v1\\results\\20261210T045948Z_repeat_44781165\\seed_manifest.json",
+  "output_sha256": {
+    "aucs.csv": "01d782ef127c850d99bcb42c3f3cc784b9096dd983a16ae9fb9012fa1872cb4d",
+    "case_results.csv": "2b807c8ee03a49a7cb06d5cb2359abdedae54780c15ba3ea58f86aa10be4f300",
+    "learning_curves.csv": "c17ed5906ed088b0c7073d60de43932d3ce6d3f25a3aea79cbfba461cf331401",
+    "learning_curves.png": "482bc57be31f3de199d33a8a53cc949a4cb6ebb89ea8b24b710d4ab502136a47",
+    "paired_effects.csv": "b95ee797329973ffb836c0916389a8b66c0afb680acd9ebace9e964befcceb01",
+    "phase_case_metrics.csv": "80acafdc0ecbd22b2ffbec2c265f4407859fc65b1785a0e1a1ffb1e397408ea7",
+    "phase_counts.csv": "281e22f1cdf723abddd5111a987755bd9915443fd50f8e3823fe823a88241ddf",
+    "report_ko.md": "ee4ba9874d69407b88acd7f8afc937a00968914a27b525408de91c92f994e191"
+  }
+}

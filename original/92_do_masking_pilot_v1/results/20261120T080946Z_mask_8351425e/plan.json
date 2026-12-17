@@ -1,0 +1,242 @@
+[
+  {
+    "parent": "R05",
+    "future": "F02",
+    "arm": "PRE",
+    "cell": "R05_F02_PRE",
+    "order": 1,
+    "streams": {
+      "task_order": 2526167213,
+      "reset_goal": 3552758341,
+      "learning": 1136450625,
+      "replay": 2091151333,
+      "sample": 944676535,
+      "head": 2696448046
+    }
+  },
+  {
+    "parent": "R05",
+    "future": "F02",
+    "arm": "POST",
+    "cell": "R05_F02_POST",
+    "order": 2,
+    "streams": {
+      "task_order": 2526167213,
+      "reset_goal": 3552758341,
+      "learning": 1136450625,
+      "replay": 2091151333,
+      "sample": 944676535,
+      "head": 2696448046
+    }
+  },
+  {
+    "parent": "R05",
+    "future": "F01",
+    "arm": "PRE",
+    "cell": "R05_F01_PRE",
+    "order": 3,
+    "streams": {
+      "task_order": 1073296202,
+      "reset_goal": 1081367458,
+      "learning": 644131113,
+      "replay": 953453575,
+      "sample": 2534295430,
+      "head": 3143924983
+    }
+  },
+  {
+    "parent": "R03",
+    "future": "F01",
+    "arm": "POST",
+    "cell": "R03_F01_POST",
+    "order": 4,
+    "streams": {
+      "task_order": 424130142,
+      "reset_goal": 2962364470,
+      "learning": 2978615537,
+      "replay": 784132165,
+      "sample": 4194341102,
+      "head": 1937287667
+    }
+  },
+  {
+    "parent": "R05",
+    "future": "F02",
+    "arm": "FULL",
+    "cell": "R05_F02_FULL",
+    "order": 5,
+    "streams": {
+      "task_order": 2526167213,
+      "reset_goal": 3552758341,
+      "learning": 1136450625,
+      "replay": 2091151333,
+      "sample": 944676535,
+      "head": 2696448046
+    }
+  },
+  {
+    "parent": "R05",
+    "future": "F01",
+    "arm": "FULL",
+    "cell": "R05_F01_FULL",
+    "order": 6,
+    "streams": {
+      "task_order": 1073296202,
+      "reset_goal": 1081367458,
+      "learning": 644131113,
+      "replay": 953453575,
+      "sample": 2534295430,
+      "head": 3143924983
+    }
+  },
+  {
+    "parent": "R05",
+    "future": "F01",
+    "arm": "POST",
+    "cell": "R05_F01_POST",
+    "order": 7,
+    "streams": {
+      "task_order": 1073296202,
+      "reset_goal": 1081367458,
+      "learning": 644131113,
+      "replay": 953453575,
+      "sample": 2534295430,
+      "head": 3143924983
+    }
+  },
+  {
+    "parent": "R03",
+    "future": "F02",
+    "arm": "FULL",
+    "cell": "R03_F02_FULL",
+    "order": 8,
+    "streams": {
+      "task_order": 3851145753,
+      "reset_goal": 2772806412,
+      "learning": 337327279,
+      "replay": 1553598806,
+      "sample": 2736260326,
+      "head": 820738057
+    }
+  },
+  {
+    "parent": "R05",
+    "future": "F01",
+    "arm": "BASE",
+    "cell": "R05_F01_BASE",
+    "order": 9,
+    "streams": {
+      "task_order": 1073296202,
+      "reset_goal": 1081367458,
+      "learning": 644131113,
+      "replay": 953453575,
+      "sample": 2534295430,
+      "head": 3143924983
+    }
+  },
+  {
+    "parent": "R03",
+    "future": "F01",
+    "arm": "FULL",
+    "cell": "R03_F01_FULL",
+    "order": 10,
+    "streams": {
+      "task_order": 424130142,
+      "reset_goal": 2962364470,
+      "learning": 2978615537,
+      "replay": 784132165,
+      "sample": 4194341102,
+      "head": 1937287667
+    }
+  },
+  {
+    "parent": "R03",
+    "future": "F01",
+    "arm": "PRE",
+    "cell": "R03_F01_PRE",
+    "order": 11,
+    "streams": {
+      "task_order": 424130142,
+      "reset_goal": 2962364470,
+      "learning": 2978615537,
+      "replay": 784132165,
+      "sample": 4194341102,
+      "head": 1937287667
+    }
+  },
+  {
+    "parent": "R03",
+    "future": "F02",
+    "arm": "POST",
+    "cell": "R03_F02_POST",
+    "order": 12,
+    "streams": {
+      "task_order": 3851145753,
+      "reset_goal": 2772806412,
+      "learning": 337327279,
+      "replay": 1553598806,
+      "sample": 2736260326,
+      "head": 820738057
+    }
+  },
+  {
+    "parent": "R03",
+    "future": "F02",
+    "arm": "PRE",
+    "cell": "R03_F02_PRE",
+    "order": 13,
+    "streams": {
+      "task_order": 3851145753,
+      "reset_goal": 2772806412,
+      "learning": 337327279,
+      "replay": 1553598806,
+      "sample": 2736260326,
+      "head": 820738057
+    }
+  },
+  {
+    "parent": "R03",
+    "future": "F01",
+    "arm": "BASE",
+    "cell": "R03_F01_BASE",
+    "order": 14,
+    "streams": {
+      "task_order": 424130142,
+      "reset_goal": 2962364470,
+      "learning": 2978615537,
+      "replay": 784132165,
+      "sample": 4194341102,
+      "head": 1937287667
+    }
+  },
+  {
+    "parent": "R05",
+    "future": "F02",
+    "arm": "BASE",
+    "cell": "R05_F02_BASE",
+    "order": 15,
+    "streams": {
+      "task_order": 2526167213,
+      "reset_goal": 3552758341,
+      "learning": 1136450625,
+      "replay": 2091151333,
+      "sample": 944676535,
+      "head": 2696448046
+    }
+  },
+  {
+    "parent": "R03",
+    "future": "F02",
+    "arm": "BASE",
+    "cell": "R03_F02_BASE",
+    "order": 16,
+    "streams": {
+      "task_order": 3851145753,
+      "reset_goal": 2772806412,
+      "learning": 337327279,
+      "replay": 1553598806,
+      "sample": 2736260326,
+      "head": 820738057
+    }
+  }
+]

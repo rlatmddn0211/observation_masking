@@ -1,0 +1,1115 @@
+{
+  "scenes": [
+    {
+      "scene": 1,
+      "case": "DO_95E04",
+      "parent": "R06",
+      "k": 256,
+      "task": "DO",
+      "physical_case_id": "235e95b6557780f2c01f0d893e234cb7ebb256d0df920f5fa05ce1572b2518b5",
+      "title": "POST만 성공한 사례",
+      "note": "네 조건 모두 접촉했지만 POST만 목표에 도달했다.",
+      "start_sec": 0.0,
+      "panels": [
+        {
+          "future": "F01",
+          "arm": "BASE",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 19,
+          "contact_steps": 395,
+          "max_mm": 82.34100147038592,
+          "max_step": 112,
+          "final_mm": -0.8808296763441293,
+          "min_error_mm": 107.65899852961347,
+          "original_video": null,
+          "trajectory": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_BASE/evaluation_transitions/1256000_DO_95E04.npz",
+            "sha256": "3abf0986c2800f4f455fb07ae33cd12ba2e7f0e35e962710d4d0bbd6d9c5d087"
+          },
+          "evaluation": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_BASE/evaluation.json",
+            "sha256": "af58481b0b24683f1872e0611ff0d307691c848355069ddccf9863d32f30c771"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F01",
+          "arm": "FULL",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 13,
+          "contact_steps": 488,
+          "max_mm": 1.2325289299857553e-14,
+          "max_step": 12,
+          "final_mm": -2.523950461885978,
+          "min_error_mm": 189.9999999999994,
+          "original_video": null,
+          "trajectory": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_FULL/evaluation_transitions/1256000_DO_95E04.npz",
+            "sha256": "b89e0748ea1d10a11264391fe4099b0a6016654a1dd924eb2d6f76c11f40ec82"
+          },
+          "evaluation": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_FULL/evaluation.json",
+            "sha256": "2d8315a0dc58d7a1034c785043baccee8c31dbb86d76287714ee84cbc23ceae2"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F01",
+          "arm": "SHUFFLE",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 19,
+          "contact_steps": 482,
+          "max_mm": 1.5688153825133088e-14,
+          "max_step": 18,
+          "final_mm": -2.53639350794166,
+          "min_error_mm": 189.9999999999994,
+          "original_video": null,
+          "trajectory": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_SHUFFLE/evaluation_transitions/1256000_DO_95E04.npz",
+            "sha256": "4cbe516c7e79f36a430c368f281b2b30e755bcb78eeddaeea3b96ef4c4e72d7e"
+          },
+          "evaluation": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_SHUFFLE/evaluation.json",
+            "sha256": "b67bbd49112d90a9a543da3958cdc577e4d2e2ff3ef2e1af89ce50c43bbfe044"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F01",
+          "arm": "POST",
+          "initial_success": 0,
+          "success": 1,
+          "first": 61,
+          "end": 1,
+          "success_steps": 375,
+          "success_intervals": [
+            [
+              61,
+              134
+            ],
+            [
+              140,
+              150
+            ],
+            [
+              157,
+              196
+            ],
+            [
+              201,
+              213
+            ],
+            [
+              219,
+              259
+            ],
+            [
+              263,
+              273
+            ],
+            [
+              287,
+              321
+            ],
+            [
+              323,
+              335
+            ],
+            [
+              350,
+              384
+            ],
+            [
+              389,
+              402
+            ],
+            [
+              406,
+              446
+            ],
+            [
+              451,
+              464
+            ],
+            [
+              468,
+              500
+            ]
+          ],
+          "first_contact": 20,
+          "contact_steps": 371,
+          "max_mm": 192.62790726137547,
+          "max_step": 113,
+          "final_mm": 174.59945767164518,
+          "min_error_mm": 0.05687704685763961,
+          "original_video": null,
+          "trajectory": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_POST/evaluation_transitions/1256000_DO_95E04.npz",
+            "sha256": "48d2d32fc7856d1a906c7b6c26874ac9824db3e275b9ba84c4fe1d891ea966c3"
+          },
+          "evaluation": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_POST/evaluation.json",
+            "sha256": "7063e063f44941007063c914c96aa94e3b52c4bea0a6d40c0bd660433bc17d54"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "camera": [
+        [
+          0.02264798625205673,
+          0.673,
+          0.123
+        ],
+        33.0,
+        -21.0,
+        0.57
+      ]
+    },
+    {
+      "scene": 2,
+      "case": "DO_95E22",
+      "parent": "R06",
+      "k": 256,
+      "task": "DO",
+      "physical_case_id": "f906b4dde17d91c58cb4142311dcfab75b24be6e033a8f9b0b20da0f42722c4d",
+      "title": "SHUFFLE만 성공한 사례",
+      "note": "POST는 약 146mm까지 열었고 SHUFFLE은 목표에 도달했다.",
+      "start_sec": 14.0,
+      "panels": [
+        {
+          "future": "F02",
+          "arm": "BASE",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 21,
+          "contact_steps": 475,
+          "max_mm": 0.2789995502885655,
+          "max_step": 39,
+          "final_mm": -1.459913762233747,
+          "min_error_mm": 189.72100044971086,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_BASE/evaluation_transitions/1256000_DO_95E22.npz",
+            "sha256": "04e1622ff101f22a9156846485aaf45ae69dc50ccabe32fb32a5f60b27316928"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_BASE/evaluation.json",
+            "sha256": "ccfdbc934b99fdee775ab6a51c799883558f29464179575ba42be5bb5be004dd"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "FULL",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 21,
+          "contact_steps": 477,
+          "max_mm": 0.06052487373439891,
+          "max_step": 28,
+          "final_mm": -2.1658947776359954,
+          "min_error_mm": 189.93947512626508,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_FULL/evaluation_transitions/1256000_DO_95E22.npz",
+            "sha256": "b3f4226b568b5c38dc8b77426c7b6ee32dc4e0d5aa3b400cb40816d9682aca88"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_FULL/evaluation.json",
+            "sha256": "9ea04591de5880940e11bcd108b9fc25147085180304b5bf17ec433cea5c4375"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "SHUFFLE",
+          "initial_success": 0,
+          "success": 1,
+          "first": 72,
+          "end": 1,
+          "success_steps": 352,
+          "success_intervals": [
+            [
+              72,
+              102
+            ],
+            [
+              130,
+              186
+            ],
+            [
+              214,
+              274
+            ],
+            [
+              292,
+              365
+            ],
+            [
+              372,
+              500
+            ]
+          ],
+          "first_contact": 35,
+          "contact_steps": 466,
+          "max_mm": 167.44607610266706,
+          "max_step": 75,
+          "final_mm": 160.7014314637247,
+          "min_error_mm": 22.55392389733235,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_SHUFFLE/evaluation_transitions/1256000_DO_95E22.npz",
+            "sha256": "42d357be20669715087f2100b2460080cf372f0a1a800558f0065f44155976e7"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_SHUFFLE/evaluation.json",
+            "sha256": "0f584b8f45bfa252879540040ecb68149d12d3cb6ec167a78f3ef33b8e01162b"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "POST",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 23,
+          "contact_steps": 461,
+          "max_mm": 146.06728690663638,
+          "max_step": 114,
+          "final_mm": -1.5513305301626437,
+          "min_error_mm": 43.932713093363,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_POST/evaluation_transitions/1256000_DO_95E22.npz",
+            "sha256": "490d642198ecde13d50b67e9d9cdc606d7f6c0d0dec47740a792d7d75c48d1f4"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_POST/evaluation.json",
+            "sha256": "f89cd35f9f7556096d49ea23a883b94c44176b90b56272f10e7d174b8a089aa7"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "camera": [
+        [
+          -0.08942666461837623,
+          0.673,
+          0.123
+        ],
+        33.0,
+        -21.0,
+        0.57
+      ]
+    },
+    {
+      "scene": 3,
+      "case": "DO_95E27",
+      "parent": "R06",
+      "k": 256,
+      "task": "DO",
+      "physical_case_id": "b05d03853b878237b0cfcbe54c1cf0f9accf1f6c447631f7e47e2257b2f17b45",
+      "title": "같은 초기조건  ·  F01",
+      "note": "POST가 목표에 도달한 뒤 서랍이 다시 닫히는 과정을 볼 수 있다.",
+      "start_sec": 28.0,
+      "panels": [
+        {
+          "future": "F01",
+          "arm": "BASE",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": null,
+          "contact_steps": 0,
+          "max_mm": 2.2713657448921414e-14,
+          "max_step": 452,
+          "final_mm": 2.2713657448921414e-14,
+          "min_error_mm": 189.9999999999994,
+          "original_video": null,
+          "trajectory": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_BASE/evaluation_transitions/1256000_DO_95E27.npz",
+            "sha256": "dd9dc75fcb846ae1aa0a77fa223c1d366b5fa8b1f9b101bb00e81609fc21a949"
+          },
+          "evaluation": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_BASE/evaluation.json",
+            "sha256": "af58481b0b24683f1872e0611ff0d307691c848355069ddccf9863d32f30c771"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F01",
+          "arm": "FULL",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 13,
+          "contact_steps": 162,
+          "max_mm": 6.237557431501561,
+          "max_step": 180,
+          "final_mm": 0.887625724334728,
+          "min_error_mm": 183.76244256849782,
+          "original_video": null,
+          "trajectory": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_FULL/evaluation_transitions/1256000_DO_95E27.npz",
+            "sha256": "1a0c583e1d3e1fbf6049fca8c7ddd16cfd08694973dfb2f07b2598f25e10c4ba"
+          },
+          "evaluation": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_FULL/evaluation.json",
+            "sha256": "2d8315a0dc58d7a1034c785043baccee8c31dbb86d76287714ee84cbc23ceae2"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F01",
+          "arm": "SHUFFLE",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 29,
+          "contact_steps": 472,
+          "max_mm": 1.7300746501286188e-14,
+          "max_step": 22,
+          "final_mm": -1.7997159062327075,
+          "min_error_mm": 189.9999999999994,
+          "original_video": null,
+          "trajectory": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_SHUFFLE/evaluation_transitions/1256000_DO_95E27.npz",
+            "sha256": "d7d2ea88f31642ac6d53c197c64bbbf35cef2263b958c407b65a49fdd4e251f6"
+          },
+          "evaluation": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_SHUFFLE/evaluation.json",
+            "sha256": "b67bbd49112d90a9a543da3958cdc577e4d2e2ff3ef2e1af89ce50c43bbfe044"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F01",
+          "arm": "POST",
+          "initial_success": 0,
+          "success": 1,
+          "first": 45,
+          "end": 0,
+          "success_steps": 23,
+          "success_intervals": [
+            [
+              45,
+              67
+            ]
+          ],
+          "first_contact": 23,
+          "contact_steps": 40,
+          "max_mm": 193.62432324458925,
+          "max_step": 62,
+          "final_mm": 63.71492112527674,
+          "min_error_mm": 0.2567138575385597,
+          "original_video": null,
+          "trajectory": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_POST/evaluation_transitions/1256000_DO_95E27.npz",
+            "sha256": "3b1441e5be01d02f4a136b89704ffc19f0643bb62f27ad25224ae878025da400"
+          },
+          "evaluation": {
+            "path": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628/segments/0256000/R06_F01_POST/evaluation.json",
+            "sha256": "7063e063f44941007063c914c96aa94e3b52c4bea0a6d40c0bd660433bc17d54"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "camera": [
+        [
+          0.08705916028858882,
+          0.673,
+          0.123
+        ],
+        33.0,
+        -21.0,
+        0.57
+      ]
+    },
+    {
+      "scene": 4,
+      "case": "DO_95E27",
+      "parent": "R06",
+      "k": 256,
+      "task": "DO",
+      "physical_case_id": "b05d03853b878237b0cfcbe54c1cf0f9accf1f6c447631f7e47e2257b2f17b45",
+      "title": "같은 초기조건  ·  F02",
+      "note": "앞 장면과 같은 모델과 초기조건이다. BASE와 FULL에서 성공이 기록됐다.",
+      "start_sec": 42.0,
+      "panels": [
+        {
+          "future": "F02",
+          "arm": "BASE",
+          "initial_success": 0,
+          "success": 1,
+          "first": 82,
+          "end": 1,
+          "success_steps": 419,
+          "success_intervals": [
+            [
+              82,
+              500
+            ]
+          ],
+          "first_contact": 24,
+          "contact_steps": 469,
+          "max_mm": 202.4501827627283,
+          "max_step": 500,
+          "final_mm": 202.4501827627283,
+          "min_error_mm": 0.22714401135492945,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_BASE/evaluation_transitions/1256000_DO_95E27.npz",
+            "sha256": "48aa94c2ad789193dfedfbc8e1abbf3f110153512916c8cdfc6a5744c779ca8a"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_BASE/evaluation.json",
+            "sha256": "ccfdbc934b99fdee775ab6a51c799883558f29464179575ba42be5bb5be004dd"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "FULL",
+          "initial_success": 0,
+          "success": 1,
+          "first": 129,
+          "end": 0,
+          "success_steps": 7,
+          "success_intervals": [
+            [
+              129,
+              135
+            ]
+          ],
+          "first_contact": 13,
+          "contact_steps": 69,
+          "max_mm": 160.43315840588642,
+          "max_step": 130,
+          "final_mm": 158.78740758234284,
+          "min_error_mm": 29.566841594112937,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_FULL/evaluation_transitions/1256000_DO_95E27.npz",
+            "sha256": "0b1f3c976d20b7fc48005489d73d9662934287f3d8a53d534c2a2b37492794e8"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_FULL/evaluation.json",
+            "sha256": "9ea04591de5880940e11bcd108b9fc25147085180304b5bf17ec433cea5c4375"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "SHUFFLE",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 12,
+          "contact_steps": 489,
+          "max_mm": 1.2325289299857553e-14,
+          "max_step": 12,
+          "final_mm": -2.543270487225715,
+          "min_error_mm": 189.9999999999994,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_SHUFFLE/evaluation_transitions/1256000_DO_95E27.npz",
+            "sha256": "0cc192abca001bef18deed5b0837bb302008407d27737d4dc2831ddc414bf090"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_SHUFFLE/evaluation.json",
+            "sha256": "0f584b8f45bfa252879540040ecb68149d12d3cb6ec167a78f3ef33b8e01162b"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "POST",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 13,
+          "contact_steps": 483,
+          "max_mm": 0.8465187990344369,
+          "max_step": 20,
+          "final_mm": -2.5246980244955832,
+          "min_error_mm": 189.153481200965,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_POST/evaluation_transitions/1256000_DO_95E27.npz",
+            "sha256": "cf6feeefb218e1bdd7cbf33747af0b3b36347f6394d473552580aef4047b8b45"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0256000/R06_F02_POST/evaluation.json",
+            "sha256": "f89cd35f9f7556096d49ea23a883b94c44176b90b56272f10e7d174b8a089aa7"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "camera": [
+        [
+          0.08705916028858882,
+          0.673,
+          0.123
+        ],
+        33.0,
+        -21.0,
+        0.57
+      ]
+    },
+    {
+      "scene": 5,
+      "case": "DO_95E27",
+      "parent": "R09",
+      "k": 512,
+      "task": "DO",
+      "physical_case_id": "b05d03853b878237b0cfcbe54c1cf0f9accf1f6c447631f7e47e2257b2f17b45",
+      "title": "두 시드에서 갈린 결과",
+      "note": "위는 F02, 아래는 F03이다. 왼쪽은 SHUFFLE, 오른쪽은 POST다.",
+      "start_sec": 56.0,
+      "panels": [
+        {
+          "future": "F02",
+          "arm": "SHUFFLE",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 20,
+          "contact_steps": 461,
+          "max_mm": 2.63072155881932,
+          "max_step": 33,
+          "final_mm": -2.525520521048257,
+          "min_error_mm": 187.36927844118011,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0512000/R09_F02_SHUFFLE/evaluation_transitions/1512000_DO_95E27.npz",
+            "sha256": "fd1bf4705fe81a92aa075716efc77a81033f732bb20bc58ddb19f591f340c3dc"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0512000/R09_F02_SHUFFLE/evaluation.json",
+            "sha256": "992f3e6401df69dc13caffc6a88fe6fb16fc485f45af11adbcacd7df74c39f90"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "POST",
+          "initial_success": 0,
+          "success": 1,
+          "first": 47,
+          "end": 0,
+          "success_steps": 15,
+          "success_intervals": [
+            [
+              47,
+              61
+            ]
+          ],
+          "first_contact": 25,
+          "contact_steps": 431,
+          "max_mm": 181.21314273160755,
+          "max_step": 59,
+          "final_mm": -2.486447829245944,
+          "min_error_mm": 8.786857268391902,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0512000/R09_F02_POST/evaluation_transitions/1512000_DO_95E27.npz",
+            "sha256": "e3b98e6e625ecde1dad0b59f8efdbc35fa5dc3770155f641429bce3585c5b0b0"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0512000/R09_F02_POST/evaluation.json",
+            "sha256": "bb8aceb4c2e9ac048fb60b34fbb0aaa114e355da70b2c9249438e1a2920fdddc"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F03",
+          "arm": "SHUFFLE",
+          "initial_success": 0,
+          "success": 1,
+          "first": 306,
+          "end": 1,
+          "success_steps": 195,
+          "success_intervals": [
+            [
+              306,
+              500
+            ]
+          ],
+          "first_contact": 34,
+          "contact_steps": 340,
+          "max_mm": 202.51119980092975,
+          "max_step": 382,
+          "final_mm": 202.13447059716333,
+          "min_error_mm": 0.07776825594185688,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0512000/R09_F03_SHUFFLE/evaluation_transitions/1512000_DO_95E27.npz",
+            "sha256": "714ceb99b39446affe4204692f1e6496208d6470619286e1d8c0d4bbab784272"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0512000/R09_F03_SHUFFLE/evaluation.json",
+            "sha256": "94106c045939bd23f691a93edd60e4998ed8b71e4ebc0968662b369ad38235f8"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F03",
+          "arm": "POST",
+          "initial_success": 0,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 18,
+          "contact_steps": 483,
+          "max_mm": 1.5214903440278625e-14,
+          "max_step": 17,
+          "final_mm": -2.5252972350759895,
+          "min_error_mm": 189.9999999999994,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0512000/R09_F03_POST/evaluation_transitions/1512000_DO_95E27.npz",
+            "sha256": "203aecb01e3a67a856d2fddfc877ab7f32c3ba89e7f096c21589dc8f02115af7"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/0512000/R09_F03_POST/evaluation.json",
+            "sha256": "6992e7666a7e7fcbf230a1eb42615ceee2465d09b40325dc73bce180f2a1adf4"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "camera": [
+        [
+          0.08705916028858882,
+          0.673,
+          0.123
+        ],
+        33.0,
+        -21.0,
+        0.57
+      ]
+    },
+    {
+      "scene": 6,
+      "case": "BP_95E07",
+      "parent": "R06",
+      "k": 1024,
+      "task": "BP",
+      "physical_case_id": "1569b50171cf251bb0fd03ecffa290a4b5ca80d7fefcb0c0e6f3e066c7c8c310",
+      "title": "SHUFFLE에서 상실",
+      "note": "시작 평가에서 성공한 사례다. SHUFFLE은 버튼과 접촉하지 못했다.",
+      "start_sec": 70.0,
+      "panels": [
+        {
+          "future": "F02",
+          "arm": "BASE",
+          "initial_success": 1,
+          "success": 1,
+          "first": 39,
+          "end": 1,
+          "success_steps": 462,
+          "success_intervals": [
+            [
+              39,
+              500
+            ]
+          ],
+          "first_contact": 28,
+          "contact_steps": 473,
+          "max_mm": 83.97726010840478,
+          "max_step": 45,
+          "final_mm": 79.04245158514998,
+          "min_error_mm": 9.0227398915953,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R06_F02_BASE/evaluation_transitions/2024000_BP_95E07.npz",
+            "sha256": "5dea48b3ca317bc93e53655a86687cad697ac6a6022e39d52ca95caa074e843c"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R06_F02_BASE/evaluation.json",
+            "sha256": "38e9ec0be2a117902377f29418ae43c4741cab3d3478170c756c5a5a60adbaef"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "FULL",
+          "initial_success": 1,
+          "success": 1,
+          "first": 40,
+          "end": 1,
+          "success_steps": 441,
+          "success_intervals": [
+            [
+              40,
+              54
+            ],
+            [
+              75,
+              500
+            ]
+          ],
+          "first_contact": 27,
+          "contact_steps": 473,
+          "max_mm": 84.0294770360935,
+          "max_step": 47,
+          "final_mm": 77.78895642618285,
+          "min_error_mm": 8.970522963906436,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R06_F02_FULL/evaluation_transitions/2024000_BP_95E07.npz",
+            "sha256": "402a13c5a794ca8bd537003d0c68bd9c3c7ab5c2ff52d60c85b188a95dff8ef0"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R06_F02_FULL/evaluation.json",
+            "sha256": "5cf1b9f73eee6f8782b52159320e3e40296df18a0c321487615825f9318769b2"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "SHUFFLE",
+          "initial_success": 1,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": null,
+          "contact_steps": 0,
+          "max_mm": -0.4478631620039053,
+          "max_step": 1,
+          "final_mm": -0.6108287402527238,
+          "min_error_mm": 93.44786316200404,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R06_F02_SHUFFLE/evaluation_transitions/2024000_BP_95E07.npz",
+            "sha256": "0574b1e94ae3eb45b6503894630d21cffc57d1ed854e87839d5b82cd0a0a82ad"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R06_F02_SHUFFLE/evaluation.json",
+            "sha256": "dcee4dfec65697db83c6a3219315dbc8364e4fac89274b768a9ebefb13102430"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "POST",
+          "initial_success": 1,
+          "success": 1,
+          "first": 38,
+          "end": 1,
+          "success_steps": 463,
+          "success_intervals": [
+            [
+              38,
+              500
+            ]
+          ],
+          "first_contact": 28,
+          "contact_steps": 471,
+          "max_mm": 83.72756347093045,
+          "max_step": 44,
+          "final_mm": 79.17985863416699,
+          "min_error_mm": 9.272436529069616,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R06_F02_POST/evaluation_transitions/2024000_BP_95E07.npz",
+            "sha256": "e0bbfac161348f094f9e35c843b73cad593a7c0e5beea82dab61f334a900576f"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R06_F02_POST/evaluation.json",
+            "sha256": "123d8a862deabc112d08579ee6b4f3ab843ae41b06760f3fc8bc7465374de5af"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "camera": [
+        [
+          -0.0804110695788273,
+          0.631,
+          0.118
+        ],
+        26.0,
+        -16.0,
+        0.55
+      ]
+    },
+    {
+      "scene": 7,
+      "case": "BP_95E07",
+      "parent": "R07",
+      "k": 1024,
+      "task": "BP",
+      "physical_case_id": "1569b50171cf251bb0fd03ecffa290a4b5ca80d7fefcb0c0e6f3e066c7c8c310",
+      "title": "POST에서 상실",
+      "note": "같은 버튼 위치에서 출발 모델을 바꿨다. POST에서 접촉은 관측됐지만 성공하지 못했다.",
+      "start_sec": 84.0,
+      "panels": [
+        {
+          "future": "F02",
+          "arm": "BASE",
+          "initial_success": 1,
+          "success": 1,
+          "first": 38,
+          "end": 1,
+          "success_steps": 463,
+          "success_intervals": [
+            [
+              38,
+              500
+            ]
+          ],
+          "first_contact": 27,
+          "contact_steps": 472,
+          "max_mm": 83.2342560866679,
+          "max_step": 77,
+          "final_mm": 82.99664791792914,
+          "min_error_mm": 9.76574391333218,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R07_F02_BASE/evaluation_transitions/2024000_BP_95E07.npz",
+            "sha256": "4a2da16553723223f3f34363bd45f5ad1ae6b777d23fc743a278afe43579a358"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R07_F02_BASE/evaluation.json",
+            "sha256": "ffe7b0c032a4cb082b259268fc8943963932c29b20a7d28288dc3c3762920036"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "FULL",
+          "initial_success": 1,
+          "success": 1,
+          "first": 38,
+          "end": 1,
+          "success_steps": 463,
+          "success_intervals": [
+            [
+              38,
+              500
+            ]
+          ],
+          "first_contact": 28,
+          "contact_steps": 472,
+          "max_mm": 84.0900089631128,
+          "max_step": 45,
+          "final_mm": 80.11770241834596,
+          "min_error_mm": 8.909991036887167,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R07_F02_FULL/evaluation_transitions/2024000_BP_95E07.npz",
+            "sha256": "5dce43bbf1e616751a6ac5788d305f28f2b00f0ecaf2763963530cc323241ee8"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R07_F02_FULL/evaluation.json",
+            "sha256": "0022fb6aa4796b2e1c3176c9759702c9df0cf07479e389e459f8cefdfc591560"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "SHUFFLE",
+          "initial_success": 1,
+          "success": 1,
+          "first": 36,
+          "end": 1,
+          "success_steps": 465,
+          "success_intervals": [
+            [
+              36,
+              500
+            ]
+          ],
+          "first_contact": 28,
+          "contact_steps": 472,
+          "max_mm": 84.31542918276128,
+          "max_step": 46,
+          "final_mm": 78.90009559543863,
+          "min_error_mm": 8.684570817238836,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R07_F02_SHUFFLE/evaluation_transitions/2024000_BP_95E07.npz",
+            "sha256": "6c447c09386a1140b01c7da5004920b700a2a238d743ce1553ff2a61aba7b509"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R07_F02_SHUFFLE/evaluation.json",
+            "sha256": "0d51bde5a4ee688e7ff6666dae2c1a461543aa83fda23ecc4200fcc83327098d"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "future": "F02",
+          "arm": "POST",
+          "initial_success": 1,
+          "success": 0,
+          "first": null,
+          "end": 0,
+          "success_steps": 0,
+          "success_intervals": [],
+          "first_contact": 34,
+          "contact_steps": 31,
+          "max_mm": 62.72485740975846,
+          "max_step": 45,
+          "final_mm": 12.581210825610647,
+          "min_error_mm": 30.275142590241554,
+          "original_video": null,
+          "trajectory": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R07_F02_POST/evaluation_transitions/2024000_BP_95E07.npz",
+            "sha256": "aa04d7a6894663cd0a30409f39f3e949ef2b29858f167a23f8945608130b2fc8"
+          },
+          "evaluation": {
+            "path": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/segments/1024000/R07_F02_POST/evaluation.json",
+            "sha256": "37fca1f314d504c57cd853ef974ea5ec640577428fb7a3856a85a3937bb8d051"
+          },
+          "max_object_tcp_error_m": [
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "camera": [
+        [
+          -0.0804110695788273,
+          0.631,
+          0.118
+        ],
+        26.0,
+        -16.0,
+        0.55
+      ]
+    }
+  ],
+  "sources": {
+    "check.py": "532d646520c59e807b875ba9a8657e9e96823c6e1e9b07d47ccec2e325c0386b",
+    "films.py": "c6d51f87feb952481c1aad3ff844694d4aeaef7463ab89f2169998f284202f00",
+    "visual.py": "ef40f5ca81dfdee725cdd7bec3402ba67393105ca88768097da459390bda70a9"
+  }
+}

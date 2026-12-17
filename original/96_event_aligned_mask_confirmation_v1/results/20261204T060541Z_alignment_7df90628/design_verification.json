@@ -1,0 +1,13 @@
+{
+  "source_sha256": "cd5e3c33c134ae26e7edc78e824ace543f59ce95f00163f05d13f985f55fbd01",
+  "preparation": "preparation/20261204T053221Z_f72be8bf",
+  "status": "passed",
+  "checks": [
+    "prepared output hashes",
+    "within-donor mask positions and overlap",
+    "common event marker and transition identities",
+    "candidate case seeds and old case exclusion",
+    "branch pairing and planned budget"
+  ],
+  "actual_environment_transitions": 0
+}

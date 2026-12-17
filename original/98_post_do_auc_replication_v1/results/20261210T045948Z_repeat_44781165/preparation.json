@@ -1,0 +1,133 @@
+{
+  "implementation": "98_post_do_auc_replication_v1",
+  "source_hashes": {
+    "baseline81/analysis.py": "438f28b07d55fc2361e6fc4355b229245fb44236799aa9658384fe2b7b8ee49c",
+    "baseline81/campaign.py": "dd5ee5e93613c3572bdb8c68a3751fb83518a1431c67c16dd09edae49b5fbe1c",
+    "baseline81/checkpoints.py": "ce25944bb8acb4e27ef8369afa3ac1ee063d7096dd7ee050a64dbbb425724dab",
+    "baseline81/configs/learner.json": "17926ed79ad2bfdc7ffa864494ce11caf25b440b4470ef6b479a68ce25ae9ab3",
+    "baseline81/configs/suites.json": "d94a146844590a1fd66e06625222db17340f442f992df674f069514330771c77",
+    "baseline81/evaluation.py": "7edc5653c10726f6f3a78e16dd6518a69a49149f50ef0c6f48efba36b08b9865",
+    "baseline81/learner.py": "1b47324751545bdb6f3fba9e6ba5afd44c2ebcc4223031bf52a59f88c8a1abff",
+    "baseline81/practice_allocation/__init__.py": "4215c51deb3d834c283aeed7c87b8747916234e964f1a8cd9eedadaf1e465a2f",
+    "baseline81/practice_allocation/core.py": "6b5e51cacd6ac44ef117ed750ac4bcd46bb0beffac4dd5d0bd7edc7de93cb62d",
+    "baseline81/practice_allocation/engine.py": "ae090b11d36b715eb7c66ce89c39c1021d1de140abe7fbb5e820eff1ed4a3f26",
+    "baseline81/practice_allocation/environment.py": "85afb8560da5160832e619f90608eae0b4b83aa75264376800111b295ef4e4e8",
+    "baseline81/practice_allocation/learning.py": "e32e1f2e23490c651167af24386a3af5df005af766a33128c9bb75f719e30009",
+    "baseline81/practice_allocation/schedules.py": "d114ce28a4b56e52ec53f1481f6393bdae1895cdb8d4393a10b175e1e36da4ec",
+    "baseline81/prepare.py": "db824c0c8c70cc83cb6040af44b0659dbcab27eca61c00e34f25d0593be43b8f",
+    "baseline81/protocol.json": "e0203594e55600392aa2da1be163ef79656ab2b34a403fdc778837bdfa9535a5",
+    "baseline81/README.md": "61c2fdbaf9bb00e7f82690f970a0d83b172f64dac6ea16787a1c64e390caffcf",
+    "baseline81/records.py": "58dd9ac8d50b8976dc62e76c6562b638ef2aa2a842a2510a809b17d6d7701de7",
+    "baseline81/technical.py": "ae34dcfae98ff91e720553c2a7a11a9f199f5c0ec6f9cdad497efc7b416167a4",
+    "baseline81/verify_analysis.py": "e2a56b420fbb9c8493aa6529af4f7327399f68da18378344fbd634cffcd8b9ff",
+    "common.py": "99727e2d711809e8bc5ad99289c171ae76773ce3c7ebcff72555f39e401daf4d",
+    "design.json": "3c49a27afdd0cd4afb6dfd17e164cc3581ff72e29f75055f337a964f59f11f9d",
+    "diagnose.py": "13015486dbd2f6e97114927cde715a72806f8976fa908fe514fd631372972ba1",
+    "mask.py": "e7834c5a62cad33a9a40c8b2cc072edc8dfd891ac1d8d2bac50557f88a2cdb63",
+    "prepare.py": "f2c468d3ba5ac1a76eb076a989d58161bf27b6b6d97c2b2630371827095168c0",
+    "primitives.py": "f68af668bac177bd3f401bb04d34fc8fe70d2bb991556b2dbb009d2558512512",
+    "README.md": "4aa8e1649478604547f94514e2bc01644e0295a160da18869b975ad791f6fb2b",
+    "report.py": "c3fa2c16a0803d4887ac86cb772f6c0d645334c06b68f80b0e0187aed0213db9",
+    "report98.py": "c709ce56dd06ce2b561a362cad15434e9db83f64a0e7f19a8c128e3b55d58d96",
+    "run.py": "bb38855390e54c265737781b99cb08adb93d238106ceaf2e6a0602c1fa9f3527",
+    "runtime96.py": "cb21090321447a85d766f7b9cd2140dea90c3deab6e92d3d55e6435fe0d70793",
+    "verify98.py": "cc5139bbf8f91bf31f1d216b443baecccd5979f9346e8857247b4a1507d48b00",
+    "worker.py": "63ab93e5ac2edd74b040080198dbbee906d1eea5993215ccfc6412a3f885ae03"
+  },
+  "input_hashes": {
+    "archive.npz": "feb76c22a2a06ce06d408436e622729946066773b7423c7e1ef5a2430d0bcb54",
+    "archive_plan.csv": "e270a95b93d0a25c7bd6f3116fa3a1bd4c84a166b17ee981098fb83dc531699a",
+    "do_features.json": "64389b71edfd1f8a5c631812277de8a60942376a275a78dbb49b3422d9547e02",
+    "evaluation_cases/manifest.json": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+    "evaluation_cases/snapshot_hashes.json": "88947678e8839d17b01f6e3008ba87e8320d5b811e02cf0b542ffd5f6e507b62",
+    "source_96_final_status.json": "84443e683f0ae9e539a6674c40b5e5941c2cfb445c0e28d3d47b88ebd97067b5",
+    "r06_diagnostic_receipt.json": "29bda981619dd7653e014da2d3457af114d405e5fc5cb3dca46fdae3eaf4260d",
+    "r06_diagnostic_ko.md": "bafa636f2585194c81cfc02775668c49a86059afb5b35fb3fd70a0e384e3a2f2",
+    "shared_start/R06/evaluation.json": "76d513470788996f510155b1ccc180980591a90b4086bfd9d06153e608305833",
+    "shared_start/R07/evaluation.json": "eecb70e9cf27d8dc2ed7105be0594acb644111b8a68b8102dec20c03e605df5e",
+    "shared_start/R08/evaluation.json": "232f09fef63edf987944cc374f2a916e309872dcf4de486877a927623bbe288c",
+    "shared_start/R09/evaluation.json": "d56daa08c4dc299ea58524a3ad663f361881c9e7efa0d39adb711a88356f3e37",
+    "protocol.json": "3bd84041b1340121f228c6916a747341672286e1dd7044f9fddfb04bbcf73376",
+    "seed_manifest.json": "5eb6d567ef7aebdb45bd5666d491d15ef5e871aca8f391551344f36158dc3c01",
+    "execution_plan.csv": "953882946becedd2f1a561b346ed28cd4f731feeecded94999a76c91e2c8cc9f",
+    "input_receipt.json": "f8bbc0c0ef75d465657c50621bd3f655492170f4c33cd2108f756123e741c56d"
+  },
+  "archive": {
+    "pilot_episodes": 1032,
+    "eligible_episodes": 784,
+    "boundary_exclusions": 248,
+    "donors": {
+      "R01": 243,
+      "R02": 362,
+      "R04": 179
+    },
+    "post_and_shuffle_start_counts_by_donor": {
+      "R01": {
+        "8": 81,
+        "16": 81,
+        "22": 81
+      },
+      "R02": {
+        "8": 121,
+        "16": 121,
+        "22": 120
+      },
+      "R04": {
+        "8": 60,
+        "16": 60,
+        "22": 59
+      }
+    },
+    "identical_mask_starts": 264,
+    "shuffle_masks_true_event": 348,
+    "overlap_steps_histogram": {
+      "0": 348,
+      "2": 172,
+      "8": 264
+    },
+    "target_center_m": 0.00040515179326234765,
+    "target_scale_m": 0.006788851885641694,
+    "unique_original_transition_ids": 25088,
+    "prepared_archive_sha256": "feb76c22a2a06ce06d408436e622729946066773b7423c7e1ef5a2430d0bcb54"
+  },
+  "old_parents": {
+    "R06": {
+      "checkpoint": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R06\\checkpoints\\1000000",
+      "manifest_sha256": "2ca427ac973f302bb6c372eb8062778a609d1368182a417f256f3f58f97aa76c",
+      "original_evaluation_sha256": "76d513470788996f510155b1ccc180980591a90b4086bfd9d06153e608305833",
+      "completion_sha256": "82725e89a3b21af304e0154e45592cdff5b36a0bcd2e772a9c3aa6920b82fa44"
+    },
+    "R07": {
+      "checkpoint": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R07\\checkpoints\\1000000",
+      "manifest_sha256": "910fc96f6ecefc63ad1fb3d47ca879ab58f3a0ddba78b7d70e38d6cc682e4e5a",
+      "original_evaluation_sha256": "eecb70e9cf27d8dc2ed7105be0594acb644111b8a68b8102dec20c03e605df5e",
+      "completion_sha256": "a392d4d26c709df37c0cc691b24c38bd65421a1fd25e9caffc33275072279059"
+    },
+    "R08": {
+      "checkpoint": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R08\\checkpoints\\1000000",
+      "manifest_sha256": "ffa9ddfdcc465eb9f8e4ad2395f5be0bdd797dc0319d77efc6d77e8c256a8e7b",
+      "original_evaluation_sha256": "232f09fef63edf987944cc374f2a916e309872dcf4de486877a927623bbe288c",
+      "completion_sha256": "ab41a93e242cb8f4567f2e90ac421e3f4241a89cbb6fc52d37d0139065c105ae"
+    },
+    "R09": {
+      "checkpoint": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R09\\checkpoints\\1000000",
+      "manifest_sha256": "162acbdc8e9cd966fda08aa8cec125635ee07fd058f4b8f894ce2de745ee186e",
+      "original_evaluation_sha256": "d56daa08c4dc299ea58524a3ad663f361881c9e7efa0d39adb711a88356f3e37",
+      "completion_sha256": "e405c4bbc39b5602147cd3950802e5059e246ed5118ff1ad1f8ab22a8077843a"
+    }
+  },
+  "diagnostic_source": "98_post_do_auc_replication_v1\\diagnostics\\20261210T044949Z_R06_415c82a5",
+  "python": "13_e0_e3_autonomous_queue_v1\\.venv\\Scripts\\python.exe",
+  "original_evaluation_bank_sha256": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+  "prepared_at": "2026-12-10T04:59:48.725590+00:00",
+  "minimum_launch_free_gib": 68.5,
+  "free_GiB_at_preparation": 75.85763168334961,
+  "prepared_packages": {
+    "numpy": "2.2.4",
+    "torch": "2.5.1+cu121",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.5.0",
+    "metaworld": "3.0.0",
+    "stable-baselines3": "2.7.1"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "version": "92_do_masking_pilot_v1",
+  "prepared_at": "2026-11-24T02:16:02.653438+00:00",
+  "parents": {
+    "R03": "c9faf6a09b708720841d48eaca0f1b02daa9888230032180fae6bcb9028fab14",
+    "R05": "45ef5198e364286db1f40ebead246dde388c30041edda4e732823435b8f250c3"
+  },
+  "archive": {
+    "donors": {
+      "R01": 327,
+      "R02": 430,
+      "R04": 275
+    },
+    "episodes": 1032,
+    "target_center_m": 0.0004444847429948595,
+    "target_scale_m": 0.008549550679325937,
+    "target_std_m": 0.008549550679325937,
+    "target_min_m": -0.0781911956242279,
+    "target_max_m": 0.15563764208952932,
+    "all_mask_checks_pass": true
+  },
+  "launch_requested_after": "<WORKSPACE>\\Research_Team\\runs\\dose_reuse_replication_20261118",
+  "predecessor_launch_file": "<WORKSPACE>\\Research_Team\\runs\\dose_reuse_replication_20261118\\out\\launches\\04.json",
+  "predecessor_launch_sha256": "7be1fea017feb547a2866e156f2fa9df2d421367f27fff9f9eb906a80e8808fa",
+  "predecessor_manifest_sha256": "d4112ccc8cfe96de15242e2726970e563de9639538ada71382c64eddb42f1bb5",
+  "predecessor_expected_jobs": 88,
+  "predecessor_coordinator_pid": 7720,
+  "train_cap": 1024000,
+  "eval_cap": 1600000,
+  "technical_cap": 10000,
+  "python": "13_e0_e3_autonomous_queue_v1\\.venv\\Scripts\\python.exe",
+  "source_hashes": {
+    "baseline81/analysis.py": "438f28b07d55fc2361e6fc4355b229245fb44236799aa9658384fe2b7b8ee49c",
+    "baseline81/campaign.py": "dd5ee5e93613c3572bdb8c68a3751fb83518a1431c67c16dd09edae49b5fbe1c",
+    "baseline81/checkpoints.py": "ce25944bb8acb4e27ef8369afa3ac1ee063d7096dd7ee050a64dbbb425724dab",
+    "baseline81/configs/learner.json": "17926ed79ad2bfdc7ffa864494ce11caf25b440b4470ef6b479a68ce25ae9ab3",
+    "baseline81/configs/suites.json": "d94a146844590a1fd66e06625222db17340f442f992df674f069514330771c77",
+    "baseline81/evaluation.py": "7edc5653c10726f6f3a78e16dd6518a69a49149f50ef0c6f48efba36b08b9865",
+    "baseline81/learner.py": "1b47324751545bdb6f3fba9e6ba5afd44c2ebcc4223031bf52a59f88c8a1abff",
+    "baseline81/practice_allocation/__init__.py": "4215c51deb3d834c283aeed7c87b8747916234e964f1a8cd9eedadaf1e465a2f",
+    "baseline81/practice_allocation/core.py": "6b5e51cacd6ac44ef117ed750ac4bcd46bb0beffac4dd5d0bd7edc7de93cb62d",
+    "baseline81/practice_allocation/engine.py": "ae090b11d36b715eb7c66ce89c39c1021d1de140abe7fbb5e820eff1ed4a3f26",
+    "baseline81/practice_allocation/environment.py": "85afb8560da5160832e619f90608eae0b4b83aa75264376800111b295ef4e4e8",
+    "baseline81/practice_allocation/learning.py": "e32e1f2e23490c651167af24386a3af5df005af766a33128c9bb75f719e30009",
+    "baseline81/practice_allocation/schedules.py": "d114ce28a4b56e52ec53f1481f6393bdae1895cdb8d4393a10b175e1e36da4ec",
+    "baseline81/prepare.py": "db824c0c8c70cc83cb6040af44b0659dbcab27eca61c00e34f25d0593be43b8f",
+    "baseline81/protocol.json": "e0203594e55600392aa2da1be163ef79656ab2b34a403fdc778837bdfa9535a5",
+    "baseline81/README.md": "61c2fdbaf9bb00e7f82690f970a0d83b172f64dac6ea16787a1c64e390caffcf",
+    "baseline81/records.py": "58dd9ac8d50b8976dc62e76c6562b638ef2aa2a842a2510a809b17d6d7701de7",
+    "baseline81/technical.py": "ae34dcfae98ff91e720553c2a7a11a9f199f5c0ec6f9cdad497efc7b416167a4",
+    "baseline81/verify_analysis.py": "e2a56b420fbb9c8493aa6529af4f7327399f68da18378344fbd634cffcd8b9ff",
+    "common.py": "eaf1f5fe66c9997c917b4eabbcc4d3a3d385f70dd8c2428f0d330f131c45934b",
+    "deferred.py": "df44a3fb10aaa087c79dd8194c341338088087a7e6e0eadfd51ad2c9007def94",
+    "mask.py": "0190a62043979962be3eb94922ec8019923b257322a8ffedc37af93ba3e9c512",
+    "prepare_repair.py": "3682d9b50eef775de71a5929899a0ebba96bb896db1b0254f8e90243b94c8e78",
+    "README.md": "82d4d3c2e15fa5a087743911f966a1620d51b1cec0d9cc3a712f7e87641c73fe",
+    "report.py": "c3fa2c16a0803d4887ac86cb772f6c0d645334c06b68f80b0e0187aed0213db9",
+    "verify_prepared.py": "dc7cd705296304f0dc1bebd4fddb8c7d9a033c50983625a6100f9148de89185b",
+    "worker.py": "316fb8a9176f9f7ab6cc318ac95874038c96b8ac204212a2163ae0a27d6fff3c"
+  },
+  "frozen_files": {
+    "cases.json": "1d95e2cae6dd6c7885c9fb7db9acca6557aef85a25bb0283a5484ab174ba1326",
+    "do_features.json": "64389b71edfd1f8a5c631812277de8a60942376a275a78dbb49b3422d9547e02",
+    "archive_sources.json": "805ebdb4b5ce49995e26073eca1c135fbebe3b651e4075b1d757e9e20ff63880",
+    "archive.npz": "2c4935c6fd3c780a06fe7871e6132cd776b41e997229cc6c9ee6167dbf5c4f80",
+    "plan.json": "3ebd955044e64da11cd02daa71ee6ee4896732042d5ca41c9f9711e01135b7a9"
+  },
+  "new_environment_steps": 0,
+  "new_policy_forwards": 0,
+  "new_learner_updates": 0,
+  "checkpoints": [
+    16000,
+    32000,
+    64000
+  ],
+  "implementation": "93_do_masking_reference_repair_v1",
+  "repair_of": "92_do_masking_pilot_v1\\results\\20261120T080946Z_mask_8351425e",
+  "repair_failure_sha256": "95e6b3691b8cf5ea0a19e26996ae32f7503b470576767278560348f6f4fd7004",
+  "prior_technical_cost": {
+    "issued": 1064,
+    "completed": 1064,
+    "journal": "92_do_masking_pilot_v1\\results\\20261120T080946Z_mask_8351425e\\jobs\\TECH\\costs\\technical_control_journal.bin",
+    "sha256": "8e509907c45147c514f55e4939c805fd7e2d1e3a4def21655d0e697b348af672"
+  },
+  "remaining_technical_steps": 8936
+}

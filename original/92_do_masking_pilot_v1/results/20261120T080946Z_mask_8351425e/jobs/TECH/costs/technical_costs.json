@@ -1,0 +1,10 @@
+{
+  "category": "technical",
+  "issued_charged": 1064,
+  "completed_transitions": 1064,
+  "resets": 6,
+  "creations": 6,
+  "wall_seconds": 18.26169089996256,
+  "step_call_seconds": 0.6056529013440013,
+  "step_calls": 1064
+}

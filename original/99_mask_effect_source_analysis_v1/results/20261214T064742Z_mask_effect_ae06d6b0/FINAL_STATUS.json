@@ -1,0 +1,65 @@
+{
+  "status": "complete_for_fixed_saved_record_scope",
+  "scientific_status": "exploratory_interim",
+  "created_utc": "2026-12-14T06:47:42.938735+00:00",
+  "training_through": {
+    "F01": 512000,
+    "F02": 640000,
+    "F03": 640000
+  },
+  "common_evaluation_through": 512000,
+  "full_F01_evaluation_through": 1024000,
+  "cohort_A_status_at_read": {
+    "completed_A_segments": 246,
+    "completed_B_segments": 0,
+    "completed_B_parents": 0,
+    "planned_A_segments": 384,
+    "planned_B_segments": 128,
+    "planned_B_parents": 4,
+    "latest_A_report": null,
+    "latest_B_report": null,
+    "stage": "continuation_training",
+    "active": "R08_F02_BASE",
+    "relative_step": 704000,
+    "cohort": "A",
+    "source_snapshot": "98_post_do_auc_replication_v1\\results\\20261210T045948Z_repeat_44781165\\src",
+    "campaign": "98_post_do_auc_replication_v1\\results\\20261210T045948Z_repeat_44781165",
+    "pid": 43912,
+    "at": "2026-12-14T06:47:25.406636+00:00"
+  },
+  "matching": {
+    "episode_comparisons": 32768,
+    "episode_disagreements": 0,
+    "auxiliary_draw_comparisons": 23552000,
+    "auxiliary_draw_disagreements": 0
+  },
+  "shared_sha256": {
+    "archive.npz": "feb76c22a2a06ce06d408436e622729946066773b7423c7e1ef5a2430d0bcb54",
+    "archive_plan.csv": "e270a95b93d0a25c7bd6f3116fa3a1bd4c84a166b17ee981098fb83dc531699a",
+    "evaluation_cases/manifest.json": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+    "do_features.json": "64389b71edfd1f8a5c631812277de8a60942376a275a78dbb49b3422d9547e02",
+    "src/mask.py": "e7834c5a62cad33a9a40c8b2cc072edc8dfd891ac1d8d2bac50557f88a2cdb63",
+    "src/baseline81/learner.py": "1b47324751545bdb6f3fba9e6ba5afd44c2ebcc4223031bf52a59f88c8a1abff",
+    "src/baseline81/configs/learner.json": "17926ed79ad2bfdc7ffa864494ce11caf25b440b4470ef6b479a68ce25ae9ab3"
+  },
+  "evaluation_rows_including_shared_start": 25088,
+  "case_phase_rows": 2560,
+  "inputs": 17524,
+  "logged_input_bytes_read": 2735440147,
+  "wall_seconds": 90.94879469973966,
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "numpy": "2.2.4",
+  "pyarrow": "21.0.0",
+  "source_sha256": "8a5a6bf5f300c6901bf7c8795b59e6e1119bbcea8fc10f863e3bb5363504f568",
+  "new_env_steps": 0,
+  "new_evaluation_episodes": 0,
+  "model_loads": 0,
+  "new_model_forwards": 0,
+  "new_training_updates": 0,
+  "limits": [
+    "four existing parents and a common physical panel",
+    "F03 measures POST versus SHUFFLE",
+    "auxiliary errors use samples consumed during training",
+    "archive window content is descriptive"
+  ]
+}

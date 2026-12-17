@@ -1,0 +1,1222 @@
+{
+  "algorithm": "SHA-256 of JSON [root, ordered roles, ordinal], uint32 big endian; reject every old or assigned seed",
+  "root": "98-20261210-post-do-auc-1",
+  "parent_streams": {
+    "R10": {
+      "model_initialization": 3665587960,
+      "training_action_and_update": 1600399861,
+      "replay": 2587013786,
+      "schedule": 211681027,
+      "environment": 398419253,
+      "warmup_action": 1104495592,
+      "record_selection": 777776130
+    },
+    "R11": {
+      "model_initialization": 3190739049,
+      "training_action_and_update": 716346170,
+      "replay": 3245426502,
+      "schedule": 573694970,
+      "environment": 2359522079,
+      "warmup_action": 2670655532,
+      "record_selection": 2054693391
+    },
+    "R12": {
+      "model_initialization": 2514097963,
+      "training_action_and_update": 3880444856,
+      "replay": 1411222598,
+      "schedule": 841608883,
+      "environment": 3326213049,
+      "warmup_action": 1795406843,
+      "record_selection": 607627120
+    },
+    "R13": {
+      "model_initialization": 4086563037,
+      "training_action_and_update": 3302807019,
+      "replay": 3713148425,
+      "schedule": 4161617840,
+      "environment": 2261725074,
+      "warmup_action": 2540939879,
+      "record_selection": 1218229334
+    }
+  },
+  "future_streams": {
+    "R06": {
+      "F02": {
+        "task_order": 1004376878,
+        "reset_goal": 66742868,
+        "learning": 3694024619,
+        "replay": 4272458037,
+        "sample": 2336545833,
+        "head": 3217605099
+      },
+      "F03": {
+        "task_order": 2809780863,
+        "reset_goal": 1866883245,
+        "learning": 1313341630,
+        "replay": 650158362,
+        "sample": 3358141516,
+        "head": 3436579150
+      }
+    },
+    "R07": {
+      "F02": {
+        "task_order": 2776536403,
+        "reset_goal": 1058640532,
+        "learning": 2262629558,
+        "replay": 3102728589,
+        "sample": 2791442713,
+        "head": 408708413
+      },
+      "F03": {
+        "task_order": 178243281,
+        "reset_goal": 3212142319,
+        "learning": 3144414667,
+        "replay": 463465402,
+        "sample": 2588807941,
+        "head": 1915961170
+      }
+    },
+    "R08": {
+      "F02": {
+        "task_order": 2685397417,
+        "reset_goal": 2942816872,
+        "learning": 3625551950,
+        "replay": 2732804602,
+        "sample": 3589155823,
+        "head": 269314843
+      },
+      "F03": {
+        "task_order": 3029932061,
+        "reset_goal": 3801962587,
+        "learning": 1770970864,
+        "replay": 2440248633,
+        "sample": 1454017217,
+        "head": 1919736144
+      }
+    },
+    "R09": {
+      "F02": {
+        "task_order": 1216864431,
+        "reset_goal": 2788685896,
+        "learning": 3127959169,
+        "replay": 3236050563,
+        "sample": 378337584,
+        "head": 186697676
+      },
+      "F03": {
+        "task_order": 1129281633,
+        "reset_goal": 1018060819,
+        "learning": 1493625682,
+        "replay": 4030659971,
+        "sample": 2678462924,
+        "head": 1196015529
+      }
+    },
+    "R10": {
+      "F04": {
+        "task_order": 4198790621,
+        "reset_goal": 599274185,
+        "learning": 3097479840,
+        "replay": 2124145499,
+        "sample": 639096839,
+        "head": 3152652719
+      }
+    },
+    "R11": {
+      "F04": {
+        "task_order": 2553136135,
+        "reset_goal": 1563098832,
+        "learning": 1765349939,
+        "replay": 2628317943,
+        "sample": 1337763817,
+        "head": 108649840
+      }
+    },
+    "R12": {
+      "F04": {
+        "task_order": 1433180852,
+        "reset_goal": 2092030153,
+        "learning": 1000990346,
+        "replay": 1628844749,
+        "sample": 383747035,
+        "head": 4087603907
+      }
+    },
+    "R13": {
+      "F04": {
+        "task_order": 2741528788,
+        "reset_goal": 736332083,
+        "learning": 1621351114,
+        "replay": 4137040487,
+        "sample": 1352068431,
+        "head": 3381448357
+      }
+    }
+  },
+  "technical_parent": {
+    "model_initialization": 4263860814,
+    "training_action_and_update": 2797377869,
+    "replay": 1836974018,
+    "schedule": 4287752491,
+    "environment": 3453934401,
+    "warmup_action": 185053012,
+    "record_selection": 3231199017
+  },
+  "order_seeds": {
+    "A": 1495306998,
+    "B": 1369515175
+  },
+  "seed_allocations": [
+    {
+      "parts": [
+        "fresh_parent",
+        "R10",
+        "model_initialization"
+      ],
+      "ordinal": 0,
+      "seed": 3665587960
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R10",
+        "training_action_and_update"
+      ],
+      "ordinal": 0,
+      "seed": 1600399861
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R10",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 2587013786
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R10",
+        "schedule"
+      ],
+      "ordinal": 0,
+      "seed": 211681027
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R10",
+        "environment"
+      ],
+      "ordinal": 0,
+      "seed": 398419253
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R10",
+        "warmup_action"
+      ],
+      "ordinal": 0,
+      "seed": 1104495592
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R10",
+        "record_selection"
+      ],
+      "ordinal": 0,
+      "seed": 777776130
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R11",
+        "model_initialization"
+      ],
+      "ordinal": 0,
+      "seed": 3190739049
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R11",
+        "training_action_and_update"
+      ],
+      "ordinal": 0,
+      "seed": 716346170
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R11",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 3245426502
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R11",
+        "schedule"
+      ],
+      "ordinal": 0,
+      "seed": 573694970
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R11",
+        "environment"
+      ],
+      "ordinal": 0,
+      "seed": 2359522079
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R11",
+        "warmup_action"
+      ],
+      "ordinal": 0,
+      "seed": 2670655532
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R11",
+        "record_selection"
+      ],
+      "ordinal": 0,
+      "seed": 2054693391
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R12",
+        "model_initialization"
+      ],
+      "ordinal": 0,
+      "seed": 2514097963
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R12",
+        "training_action_and_update"
+      ],
+      "ordinal": 0,
+      "seed": 3880444856
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R12",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 1411222598
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R12",
+        "schedule"
+      ],
+      "ordinal": 0,
+      "seed": 841608883
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R12",
+        "environment"
+      ],
+      "ordinal": 0,
+      "seed": 3326213049
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R12",
+        "warmup_action"
+      ],
+      "ordinal": 0,
+      "seed": 1795406843
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R12",
+        "record_selection"
+      ],
+      "ordinal": 0,
+      "seed": 607627120
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R13",
+        "model_initialization"
+      ],
+      "ordinal": 0,
+      "seed": 4086563037
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R13",
+        "training_action_and_update"
+      ],
+      "ordinal": 0,
+      "seed": 3302807019
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R13",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 3713148425
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R13",
+        "schedule"
+      ],
+      "ordinal": 0,
+      "seed": 4161617840
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R13",
+        "environment"
+      ],
+      "ordinal": 0,
+      "seed": 2261725074
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R13",
+        "warmup_action"
+      ],
+      "ordinal": 0,
+      "seed": 2540939879
+    },
+    {
+      "parts": [
+        "fresh_parent",
+        "R13",
+        "record_selection"
+      ],
+      "ordinal": 0,
+      "seed": 1218229334
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F02",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 1004376878
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F02",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 66742868
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F02",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 3694024619
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F02",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 4272458037
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F02",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 2336545833
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F02",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 3217605099
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F03",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 2809780863
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F03",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 1866883245
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F03",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 1313341630
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F03",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 650158362
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F03",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 3358141516
+    },
+    {
+      "parts": [
+        "continuation",
+        "R06",
+        "F03",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 3436579150
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F02",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 2776536403
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F02",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 1058640532
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F02",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 2262629558
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F02",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 3102728589
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F02",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 2791442713
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F02",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 408708413
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F03",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 178243281
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F03",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 3212142319
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F03",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 3144414667
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F03",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 463465402
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F03",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 2588807941
+    },
+    {
+      "parts": [
+        "continuation",
+        "R07",
+        "F03",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 1915961170
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F02",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 2685397417
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F02",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 2942816872
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F02",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 3625551950
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F02",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 2732804602
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F02",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 3589155823
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F02",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 269314843
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F03",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 3029932061
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F03",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 3801962587
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F03",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 1770970864
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F03",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 2440248633
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F03",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 1454017217
+    },
+    {
+      "parts": [
+        "continuation",
+        "R08",
+        "F03",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 1919736144
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F02",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 1216864431
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F02",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 2788685896
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F02",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 3127959169
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F02",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 3236050563
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F02",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 378337584
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F02",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 186697676
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F03",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 1129281633
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F03",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 1018060819
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F03",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 1493625682
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F03",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 4030659971
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F03",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 2678462924
+    },
+    {
+      "parts": [
+        "continuation",
+        "R09",
+        "F03",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 1196015529
+    },
+    {
+      "parts": [
+        "continuation",
+        "R10",
+        "F04",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 4198790621
+    },
+    {
+      "parts": [
+        "continuation",
+        "R10",
+        "F04",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 599274185
+    },
+    {
+      "parts": [
+        "continuation",
+        "R10",
+        "F04",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 3097479840
+    },
+    {
+      "parts": [
+        "continuation",
+        "R10",
+        "F04",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 2124145499
+    },
+    {
+      "parts": [
+        "continuation",
+        "R10",
+        "F04",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 639096839
+    },
+    {
+      "parts": [
+        "continuation",
+        "R10",
+        "F04",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 3152652719
+    },
+    {
+      "parts": [
+        "continuation",
+        "R11",
+        "F04",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 2553136135
+    },
+    {
+      "parts": [
+        "continuation",
+        "R11",
+        "F04",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 1563098832
+    },
+    {
+      "parts": [
+        "continuation",
+        "R11",
+        "F04",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 1765349939
+    },
+    {
+      "parts": [
+        "continuation",
+        "R11",
+        "F04",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 2628317943
+    },
+    {
+      "parts": [
+        "continuation",
+        "R11",
+        "F04",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 1337763817
+    },
+    {
+      "parts": [
+        "continuation",
+        "R11",
+        "F04",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 108649840
+    },
+    {
+      "parts": [
+        "continuation",
+        "R12",
+        "F04",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 1433180852
+    },
+    {
+      "parts": [
+        "continuation",
+        "R12",
+        "F04",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 2092030153
+    },
+    {
+      "parts": [
+        "continuation",
+        "R12",
+        "F04",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 1000990346
+    },
+    {
+      "parts": [
+        "continuation",
+        "R12",
+        "F04",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 1628844749
+    },
+    {
+      "parts": [
+        "continuation",
+        "R12",
+        "F04",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 383747035
+    },
+    {
+      "parts": [
+        "continuation",
+        "R12",
+        "F04",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 4087603907
+    },
+    {
+      "parts": [
+        "continuation",
+        "R13",
+        "F04",
+        "task_order"
+      ],
+      "ordinal": 0,
+      "seed": 2741528788
+    },
+    {
+      "parts": [
+        "continuation",
+        "R13",
+        "F04",
+        "reset_goal"
+      ],
+      "ordinal": 0,
+      "seed": 736332083
+    },
+    {
+      "parts": [
+        "continuation",
+        "R13",
+        "F04",
+        "learning"
+      ],
+      "ordinal": 0,
+      "seed": 1621351114
+    },
+    {
+      "parts": [
+        "continuation",
+        "R13",
+        "F04",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 4137040487
+    },
+    {
+      "parts": [
+        "continuation",
+        "R13",
+        "F04",
+        "sample"
+      ],
+      "ordinal": 0,
+      "seed": 1352068431
+    },
+    {
+      "parts": [
+        "continuation",
+        "R13",
+        "F04",
+        "head"
+      ],
+      "ordinal": 0,
+      "seed": 3381448357
+    },
+    {
+      "parts": [
+        "technical_parent",
+        "model_initialization"
+      ],
+      "ordinal": 0,
+      "seed": 4263860814
+    },
+    {
+      "parts": [
+        "technical_parent",
+        "training_action_and_update"
+      ],
+      "ordinal": 0,
+      "seed": 2797377869
+    },
+    {
+      "parts": [
+        "technical_parent",
+        "replay"
+      ],
+      "ordinal": 0,
+      "seed": 1836974018
+    },
+    {
+      "parts": [
+        "technical_parent",
+        "schedule"
+      ],
+      "ordinal": 0,
+      "seed": 4287752491
+    },
+    {
+      "parts": [
+        "technical_parent",
+        "environment"
+      ],
+      "ordinal": 0,
+      "seed": 3453934401
+    },
+    {
+      "parts": [
+        "technical_parent",
+        "warmup_action"
+      ],
+      "ordinal": 0,
+      "seed": 185053012
+    },
+    {
+      "parts": [
+        "technical_parent",
+        "record_selection"
+      ],
+      "ordinal": 0,
+      "seed": 3231199017
+    },
+    {
+      "parts": [
+        "execution_order",
+        "A"
+      ],
+      "ordinal": 0,
+      "seed": 1495306998
+    },
+    {
+      "parts": [
+        "execution_order",
+        "B"
+      ],
+      "ordinal": 0,
+      "seed": 1369515175
+    }
+  ],
+  "excluded_prior_integers": 707,
+  "old_seed_sources": {
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\seed_manifest.json": "b3363f3db7f275ad3f2a5d5333d9ccc187766c848e1ab8d175344f7b5b95f293",
+    "81_basic_sac_observation_campaign_v1\\results\\20261102T085036Z_observation_8e858967\\seed_manifest.json": "12ae9ce31cd956e079352a51c694953d523e76b82f8615cbd8fa9cc3e02de34a",
+    "94_do_masking_long_continuation_v1\\results\\20261127T070345Z_extended_48a49e05\\plan.json": "3ebd955044e64da11cd02daa71ee6ee4896732042d5ca41c9f9711e01135b7a9"
+  },
+  "tech_branch_stream": "R06/F02; no resulting technical model reused"
+}

@@ -1,0 +1,61 @@
+{
+  "status": "complete",
+  "at": "2026-12-10T05:11:09.906611+00:00",
+  "passed": true,
+  "technical_environment_transitions": 42000,
+  "evaluation_bank_sha256": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+  "physical_cases": 128,
+  "fresh_parent_resume": true,
+  "zero_auxiliary_equivalence": true,
+  "post_and_shuffle_exact_resume": true,
+  "original_A_start_comparisons": [
+    {
+      "parent": "R06",
+      "cases": [
+        "DO_95E00",
+        "DC_95E00",
+        "PU_95E00",
+        "BP_95E00"
+      ]
+    },
+    {
+      "parent": "R07",
+      "cases": [
+        "DO_95E00",
+        "DC_95E00",
+        "PU_95E00",
+        "BP_95E00"
+      ]
+    },
+    {
+      "parent": "R08",
+      "cases": [
+        "DO_95E00",
+        "DC_95E00",
+        "PU_95E00",
+        "BP_95E00"
+      ]
+    },
+    {
+      "parent": "R09",
+      "cases": [
+        "DO_95E00",
+        "DC_95E00",
+        "PU_95E00",
+        "BP_95E00"
+      ]
+    },
+    {
+      "parent": "R06",
+      "cases": [
+        "DO_95E00",
+        "DC_95E00",
+        "PU_95E00",
+        "BP_95E00"
+      ]
+    }
+  ],
+  "future_F02_F03_state_and_RNG_isolated": true,
+  "matched_auxiliary_draws": true,
+  "deterministic_eval_state_isolation": true
+}

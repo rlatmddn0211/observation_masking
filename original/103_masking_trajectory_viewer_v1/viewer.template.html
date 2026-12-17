@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>손잡이와 버튼 | Meta-World 비교 영상</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b111a;color:#eef6fa;font-family:"Segoe UI","Malgun Gothic",sans-serif;line-height:1.5}
+main{max-width:1850px;margin:auto;padding:20px 3vw 30px}header,.line,.group,.item{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:18px}h1{font-size:clamp(21px,2vw,29px);margin:0;letter-spacing:-.04em}
+a{color:#83d5ff;text-decoration:none}a:hover{text-decoration:underline}.sub{color:#9cafc0;font-size:14px}h2{font-size:16px;margin:0 0 12px}
+section{display:grid;grid-template-columns:minmax(0,1fr) minmax(270px,22%);gap:18px;align-items:start}
+article,aside{border-radius:14px;background:#121d2b;border:1px solid #273649;overflow:hidden}aside{padding:16px}
+#screen{background:#0b111a;aspect-ratio:16/9;overflow:hidden;position:relative}video{width:100%;display:block;transform-origin:0 0}
+#screen:fullscreen{display:grid;align-items:center;background:#000}#screen:fullscreen video{width:min(100vw,177.77778vh);justify-self:center}
+button,select{background:#1d2c3e;color:inherit;cursor:pointer;border:1px solid #34465c;padding:9px 12px;border-radius:7px;font:inherit;font-size:14px}
+button:hover,select:hover{background:#293f55}button:focus-visible,select:focus-visible{outline:2px solid #83d5ff}button[aria-pressed=true],button.selected,#play{color:#051921;background:#80d9ff;border-color:transparent}
+#play{font-weight:700;min-width:84px}.pad{padding:14px 16px}.line{justify-content:space-between}.group{gap:7px}.time{font-variant-numeric:tabular-nums;color:#c8d8e5;font-size:14px}
+input{width:100%;margin:3px 0 13px;accent-color:#7ed6ff;cursor:pointer}
+.item{width:100%;margin:7px 0;text-align:left;border:1px solid transparent;background:#192638;padding:11px;gap:12px;flex-wrap:nowrap}
+.item b{font:700 17px monospace;color:#82dfff}.item span{font-size:15px;font-weight:600}.item small{display:block;font-weight:400;font-size:13px;color:#a9b9c9;margin-top:2px}
+.item.selected b,.item.selected small{color:#133d50}
+#caption{font-size:15px;color:#d1dee8;margin:16px 0 10px}.focus{border-top:1px solid #294054;padding-top:12px;margin-top:14px}
+.focus button{font-size:13px;padding:6px 9px}.note{padding:14px 2px;color:#a5bbca;font-size:14px;line-height:1.8}strong{color:#e5f4fb}.ok{color:#63f2b6}
+#err{display:none;color:#ffa796}
+@media(max-width:1080px){section{grid-template-columns:1fr}#list{display:grid;grid-template-columns:1fr 1fr;gap:6px}.item{margin:0}main{padding:12px}header{margin-bottom:10px}}
+@media(max-width:590px){#list{grid-template-columns:1fr}button,select{padding:7px 8px;font-size:13px}.pad{padding:10px}}
+</style>
+<main>
+<header><h1>마스킹 방법별 로봇 동작 비교</h1><div class="sub">Meta-World &nbsp; / &nbsp; 96 · 98 A &nbsp; / &nbsp; 7장면 &nbsp; · &nbsp; 1분 38초 &nbsp; &nbsp; <a href="masking_comparison.mp4">MP4 열기 ↗</a></div></header>
+<section><article>
+<div id="screen"><video id="video" playsinline muted preload="auto" poster="preview.jpg" aria-label="네 화면으로 동기화한 평가 기록"></video></div>
+<div class="pad"><div id="err">영상 파일을 찾지 못했습니다. HTML과 MP4를 같은 폴더에 두세요.</div>
+<div class="line"><span id="label" class="time"></span><span id="pos" class="time"></span></div>
+<input id="range" aria-label="장면 내 제어 스텝" type="range" min="0" max="500" value="0">
+<div class="line"><div class="group">
+<button id="play">▶ 재생</button><button id="back" title="왼쪽 방향키">−1 스텝</button><button id="next" title="오른쪽 방향키">+1 스텝</button><button id="loop" aria-pressed="false">장면 반복</button>
+</div><div class="group">
+<select id="speed" aria-label="실제 동작 대비 재생 속도"><option value=".5">0.25배속</option><option value="1" selected>0.5배속</option><option value="2">실제 속도</option></select>
+<select id="zoom" aria-label="화면 확대"><option value="-1">네 화면</option></select>
+<button id="full">전체화면</button>
+</div></div>
+<div class="focus"><div id="caption"></div><div class="group" id="events"></div></div>
+</div></article>
+<aside><h2>장면 선택</h2><div id="list"></div>
+<div class="note"><strong>첫 성공</strong> 버튼으로 해당 스텝을 찾아갈 수 있습니다. 방향키로 한 스텝씩 이동하고 스페이스바로 재생을 전환하세요. 확대 메뉴에서 한 조건만 볼 수 있습니다.</div></aside></section>
+<div class="note"><strong>상단 성공·실패</strong>는 500스텝 중 한 번이라도 목표를 달성했는지를 뜻합니다. <span class="ok">초록색 구간과 도달 표시</span>는 당시 성공 판정입니다. 파란 접촉 표시는 제어 스텝 끝의 기록입니다. 그래프는 초기 위치에서 움직인 서랍 또는 버튼의 변위입니다.<br>
+저장한 관절 위치로 재구성한 영상입니다. 한 장면은 초기 정지 0.5초, 동작 12.5초, 마지막 정지 1초로 구성했습니다. 영상에 표시된 0.5×는 MP4의 기본 속도입니다. 평가 결과를 보고 고른 비교 사례이므로 빈도와 평균을 대표하지 않습니다.</div>
+</main>
+<script>
+const scenes=__SCENE_DATA__;
+const $=s=>document.getElementById(s),v=$('video'),range=$('range');
+let current=-1,repeat=false;
+const names=s=>s.panels.map(t=>s.scene==5?t.future+' '+t.arm:t.arm);
+function focus(){const j=+$('zoom').value,style=v.style;
+ if(j<0){style.transform='none';style.clipPath='none';return}
+ const x=28+(j%2)*940,y=82+Math.floor(j/2)*460;
+ style.clipPath='inset('+(y/10.8)+'% '+((1920-x-924)/19.2)+'% '+((1080-y-448)/10.8)+'% '+(x/19.2)+'%)';
+ style.transform='scale(1.98) translate('+(50/1.98-(x+462)/19.2)+'%,'+(50/1.98-(y+224)/10.8)+'%)'}
+function button(el,label,fn){const b=document.createElement('button');b.textContent=label;b.onclick=fn;$(el).appendChild(b);return b}
+function seek(k){v.pause();k=Math.min(500,Math.max(0,k));v.currentTime=current*14+(k===0?0:(19+k+.48)/40);range.value=k;display()}
+function change(n){
+ if(n===current)return;current=n;const s=scenes[n],labels=names(s);
+ Array.from($('list').children).forEach((b,i)=>b.classList.toggle('selected',i===n));
+ $('label').textContent=s.case+'   /   '+s.parent+'   +'+s.k+'k';
+ $('caption').textContent=s.note;
+ $('events').replaceChildren();
+ button('events','처음',()=>seek(0));
+ const z=$('zoom');while(z.options.length>1)z.remove(1);
+ s.panels.forEach((t,i)=>{z.add(new Option(labels[i]+' 확대',i));if(t.first)button('events',labels[i]+' 첫 성공  '+t.first,()=>seek(t.first))});
+ button('events','마지막',()=>seek(500));z.value=-1;focus()
+}
+function display(){
+ const n=Math.min(6,Math.floor(v.currentTime/14));
+ if(repeat&&!v.paused&&n!==current&&current>=0){v.currentTime=current*14;return}
+ change(n);
+ const k=Math.max(0,Math.min(500,Math.floor((v.currentTime-14*n)*40+1e-5)-19));
+ range.value=k;$('pos').textContent='STEP  '+k+' / 500     ·    '+(k/80).toFixed(3)+' s';
+}
+function tick(){if(!v.paused){display();requestAnimationFrame(tick)}}
+function toggle(){if(v.paused)v.play().catch(()=>{});else v.pause()}
+scenes.forEach((s,i)=>{const b=button('list','',()=>{change(i);v.currentTime=14*i;v.play().catch(()=>{});});
+ b.className='item';b.innerHTML='<b>0'+(i+1)+'</b><span>'+s.title+'<small>'+s.task+'  ·  '+s.parent+'  ·  '+(i==4?'F02 / F03':s.panels[0].future)+'  ·  +'+s.k+'k</small></span>'});
+$('play').onclick=toggle;v.onclick=toggle;
+v.onplay=()=>{$('play').textContent='Ⅱ 정지';tick()};v.onpause=()=>{$('play').textContent='▶ 재생';display()};
+v.onended=()=>{if(repeat){v.currentTime=current*14;v.play()}};v.onseeked=display;v.onloadeddata=display;
+v.onerror=()=>{$('err').style.display='block'};
+$('loop').onclick=()=>{repeat=!repeat;$('loop').setAttribute('aria-pressed',repeat)};
+$('zoom').onchange=focus;
+$('back').onclick=()=>seek(+range.value-1);$('next').onclick=()=>seek(+range.value+1);
+range.oninput=()=>seek(+range.value);
+$('speed').onchange=()=>{v.playbackRate=+$('speed').value};
+$('full').onclick=()=>$('screen').requestFullscreen();
+document.onkeydown=e=>{if(e.target.tagName==='SELECT')return;
+ if(e.code==='Space'){e.preventDefault();toggle()}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(+range.value+(e.key==='ArrowLeft'?-1:1))}};
+change(0);v.src='masking_comparison.mp4';
+</script>
+</html>

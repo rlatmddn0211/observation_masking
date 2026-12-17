@@ -1,0 +1,38 @@
+;FFMETADATA1
+title=Meta-World   /   마스킹 연구 비교
+comment=Recorded poses. Selected examples, not frequency estimates.
+[CHAPTER]
+TIMEBASE=1/1000
+START=0
+END=14000
+title=01   DO   POST만 성공한 사례
+[CHAPTER]
+TIMEBASE=1/1000
+START=14000
+END=28000
+title=02   DO   SHUFFLE만 성공한 사례
+[CHAPTER]
+TIMEBASE=1/1000
+START=28000
+END=42000
+title=03   DO   같은 초기조건  ·  F01
+[CHAPTER]
+TIMEBASE=1/1000
+START=42000
+END=56000
+title=04   DO   같은 초기조건  ·  F02
+[CHAPTER]
+TIMEBASE=1/1000
+START=56000
+END=70000
+title=05   DO   두 시드에서 갈린 결과
+[CHAPTER]
+TIMEBASE=1/1000
+START=70000
+END=84000
+title=06   BP   SHUFFLE에서 상실
+[CHAPTER]
+TIMEBASE=1/1000
+START=84000
+END=98000
+title=07   BP   POST에서 상실

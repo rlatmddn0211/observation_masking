@@ -1,0 +1,96 @@
+{
+  "original_campaign": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628",
+  "external_file_hashes": {
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\archive.npz": "feb76c22a2a06ce06d408436e622729946066773b7423c7e1ef5a2430d0bcb54",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\archive_plan.csv": "e270a95b93d0a25c7bd6f3116fa3a1bd4c84a166b17ee981098fb83dc531699a",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\do_features.json": "64389b71edfd1f8a5c631812277de8a60942376a275a78dbb49b3422d9547e02",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\evaluation_cases\\manifest.json": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\FINAL_STATUS.json": "84443e683f0ae9e539a6674c40b5e5941c2cfb445c0e28d3d47b88ebd97067b5",
+    "98_post_do_auc_replication_v1\\diagnostics\\20261210T044949Z_R06_415c82a5\\DIAGNOSTIC_COMPLETE.json": "29bda981619dd7653e014da2d3457af114d405e5fc5cb3dca46fdae3eaf4260d",
+    "98_post_do_auc_replication_v1\\diagnostics\\20261210T044949Z_R06_415c82a5\\report_ko.md": "bafa636f2585194c81cfc02775668c49a86059afb5b35fb3fd70a0e384e3a2f2",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R06\\checkpoints\\1000000\\checkpoint_manifest.json": "2ca427ac973f302bb6c372eb8062778a609d1368182a417f256f3f58f97aa76c",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R06\\checkpoints\\1000000\\model.zip": "6abbe85e88bbcf7e0bca8c4d8b8ee8448c3a5130fc7c33e5d7dacd240f40d62a",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R06\\checkpoints\\1000000\\replay.pkl": "ca6bb6221531987219bc4c333273a4a512e39597380479d755157aa58a3d9a9d",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R06\\checkpoints\\1000000\\collector_and_rng.pkl": "f7d229ada9e969de8e8399bc83334c07a3337a1e46006b505ab996c5611276f0",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R06\\evaluation.json": "76d513470788996f510155b1ccc180980591a90b4086bfd9d06153e608305833",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R07\\checkpoints\\1000000\\checkpoint_manifest.json": "910fc96f6ecefc63ad1fb3d47ca879ab58f3a0ddba78b7d70e38d6cc682e4e5a",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R07\\checkpoints\\1000000\\model.zip": "4c12ada18aba5f3cefdb362c5554d73ed4ea5050b454d49a13a4a7dbde165447",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R07\\checkpoints\\1000000\\replay.pkl": "523853f62715ea5dcb75697b2100e20ae5c67e22df2524d6509eb57015b967c8",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R07\\checkpoints\\1000000\\collector_and_rng.pkl": "e350f2d8322756bbd45bbb137bcc4d72ae17d4aac93f9e5e0abc54ce6f6b0aa4",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R07\\evaluation.json": "eecb70e9cf27d8dc2ed7105be0594acb644111b8a68b8102dec20c03e605df5e",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R08\\checkpoints\\1000000\\checkpoint_manifest.json": "ffa9ddfdcc465eb9f8e4ad2395f5be0bdd797dc0319d77efc6d77e8c256a8e7b",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R08\\checkpoints\\1000000\\model.zip": "0ace26bed6640c7f86324a99d1e2e35b1c16ed97c6464207b86b355b23524c09",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R08\\checkpoints\\1000000\\replay.pkl": "e24eb183762828dd65c01f763813e2801ef9d19807ea5483a646ab292581b3b4",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R08\\checkpoints\\1000000\\collector_and_rng.pkl": "c2630d33d5a8ffb5f3c6aa835797a1016df236516ab669844bbaaf3951a1b3bd",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R08\\evaluation.json": "232f09fef63edf987944cc374f2a916e309872dcf4de486877a927623bbe288c",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R09\\checkpoints\\1000000\\checkpoint_manifest.json": "162acbdc8e9cd966fda08aa8cec125635ee07fd058f4b8f894ce2de745ee186e",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R09\\checkpoints\\1000000\\model.zip": "8ebf1b5079f23ec6faf18532a464a4b2d2b355a39f3364021dcb92747c723497",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R09\\checkpoints\\1000000\\replay.pkl": "619a349dc071ca0b9885d96271c5b7b84e58a8b881ae6bf423411953508a9ca7",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R09\\checkpoints\\1000000\\collector_and_rng.pkl": "5a4fcdf4fe2208eee11c0ed51eb005c990fad068e9a022c401abf4a9e39aeef4",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R09\\evaluation.json": "d56daa08c4dc299ea58524a3ad663f361881c9e7efa0d39adb711a88356f3e37"
+  },
+  "source_snapshot_sha256s": {
+    "baseline81/analysis.py": "438f28b07d55fc2361e6fc4355b229245fb44236799aa9658384fe2b7b8ee49c",
+    "baseline81/campaign.py": "dd5ee5e93613c3572bdb8c68a3751fb83518a1431c67c16dd09edae49b5fbe1c",
+    "baseline81/checkpoints.py": "ce25944bb8acb4e27ef8369afa3ac1ee063d7096dd7ee050a64dbbb425724dab",
+    "baseline81/configs/learner.json": "17926ed79ad2bfdc7ffa864494ce11caf25b440b4470ef6b479a68ce25ae9ab3",
+    "baseline81/configs/suites.json": "d94a146844590a1fd66e06625222db17340f442f992df674f069514330771c77",
+    "baseline81/evaluation.py": "7edc5653c10726f6f3a78e16dd6518a69a49149f50ef0c6f48efba36b08b9865",
+    "baseline81/learner.py": "1b47324751545bdb6f3fba9e6ba5afd44c2ebcc4223031bf52a59f88c8a1abff",
+    "baseline81/practice_allocation/__init__.py": "4215c51deb3d834c283aeed7c87b8747916234e964f1a8cd9eedadaf1e465a2f",
+    "baseline81/practice_allocation/core.py": "6b5e51cacd6ac44ef117ed750ac4bcd46bb0beffac4dd5d0bd7edc7de93cb62d",
+    "baseline81/practice_allocation/engine.py": "ae090b11d36b715eb7c66ce89c39c1021d1de140abe7fbb5e820eff1ed4a3f26",
+    "baseline81/practice_allocation/environment.py": "85afb8560da5160832e619f90608eae0b4b83aa75264376800111b295ef4e4e8",
+    "baseline81/practice_allocation/learning.py": "e32e1f2e23490c651167af24386a3af5df005af766a33128c9bb75f719e30009",
+    "baseline81/practice_allocation/schedules.py": "d114ce28a4b56e52ec53f1481f6393bdae1895cdb8d4393a10b175e1e36da4ec",
+    "baseline81/prepare.py": "db824c0c8c70cc83cb6040af44b0659dbcab27eca61c00e34f25d0593be43b8f",
+    "baseline81/protocol.json": "e0203594e55600392aa2da1be163ef79656ab2b34a403fdc778837bdfa9535a5",
+    "baseline81/README.md": "61c2fdbaf9bb00e7f82690f970a0d83b172f64dac6ea16787a1c64e390caffcf",
+    "baseline81/records.py": "58dd9ac8d50b8976dc62e76c6562b638ef2aa2a842a2510a809b17d6d7701de7",
+    "baseline81/technical.py": "ae34dcfae98ff91e720553c2a7a11a9f199f5c0ec6f9cdad497efc7b416167a4",
+    "baseline81/verify_analysis.py": "e2a56b420fbb9c8493aa6529af4f7327399f68da18378344fbd634cffcd8b9ff",
+    "common.py": "823c331dbcc771618af4dc3542f4cd711504513b73005ad5124a1c0be9314849",
+    "mask.py": "e7834c5a62cad33a9a40c8b2cc072edc8dfd891ac1d8d2bac50557f88a2cdb63",
+    "prepare.py": "c646cd2bfd6216a693b3dcff4f7443e69e9927b1d4f248d957293ab05cdb2cf4",
+    "README.md": "e1f23fbad4962504c137afb034d13881f09033be4a1dd3c3fd4d2fdbe712fa58",
+    "report.py": "c3fa2c16a0803d4887ac86cb772f6c0d645334c06b68f80b0e0187aed0213db9",
+    "report96.py": "7dd31ec12413450ace51bac702da14e929a314e8a33de7b5fc93b6b1fce8cb6d",
+    "run.py": "cb21090321447a85d766f7b9cd2140dea90c3deab6e92d3d55e6435fe0d70793",
+    "worker.py": "2be4cd32bd92f092efea4f86a3c0a8aaf20d3bbf8b1c20f47bac00ac58324c39"
+  },
+  "pinned_a": {
+    "R06": {
+      "checkpoint": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R06\\checkpoints\\1000000",
+      "manifest_sha256": "2ca427ac973f302bb6c372eb8062778a609d1368182a417f256f3f58f97aa76c",
+      "original_evaluation_sha256": "76d513470788996f510155b1ccc180980591a90b4086bfd9d06153e608305833",
+      "completion_sha256": "82725e89a3b21af304e0154e45592cdff5b36a0bcd2e772a9c3aa6920b82fa44"
+    },
+    "R07": {
+      "checkpoint": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R07\\checkpoints\\1000000",
+      "manifest_sha256": "910fc96f6ecefc63ad1fb3d47ca879ab58f3a0ddba78b7d70e38d6cc682e4e5a",
+      "original_evaluation_sha256": "eecb70e9cf27d8dc2ed7105be0594acb644111b8a68b8102dec20c03e605df5e",
+      "completion_sha256": "a392d4d26c709df37c0cc691b24c38bd65421a1fd25e9caffc33275072279059"
+    },
+    "R08": {
+      "checkpoint": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R08\\checkpoints\\1000000",
+      "manifest_sha256": "ffa9ddfdcc465eb9f8e4ad2395f5be0bdd797dc0319d77efc6d77e8c256a8e7b",
+      "original_evaluation_sha256": "232f09fef63edf987944cc374f2a916e309872dcf4de486877a927623bbe288c",
+      "completion_sha256": "ab41a93e242cb8f4567f2e90ac421e3f4241a89cbb6fc52d37d0139065c105ae"
+    },
+    "R09": {
+      "checkpoint": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\parents\\R09\\checkpoints\\1000000",
+      "manifest_sha256": "162acbdc8e9cd966fda08aa8cec125635ee07fd058f4b8f894ce2de745ee186e",
+      "original_evaluation_sha256": "d56daa08c4dc299ea58524a3ad663f361881c9e7efa0d39adb711a88356f3e37",
+      "completion_sha256": "e405c4bbc39b5602147cd3950802e5059e246ed5118ff1ad1f8ab22a8077843a"
+    }
+  },
+  "frozen_before_new_training": "2026-12-10T04:59:48.703503+00:00",
+  "new_environment_transitions": 0,
+  "previous_zero_transition_startup": {
+    "prior": "98_post_do_auc_replication_v1\\results\\20261210T045717Z_repeat_8d3cd2fd",
+    "error_sha256": "6fb61a21a000de4615a444531a7decfbde2c15a4ff14276253eb6abdaa1ace22",
+    "queue_failure_sha256": "3348d647995508d712c9691a12b3be2315446c78dcf03c81869f55451cae2b0e",
+    "prior_issued_transitions": 0,
+    "change": "Technical helper resolves CostCounter from the unchanged worker import"
+  }
+}

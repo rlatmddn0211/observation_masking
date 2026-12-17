@@ -1,0 +1,5 @@
+{
+  "job": "TECH",
+  "error": "TypeError(\"string indices must be integers, not 'str'\")",
+  "at": "2026-11-20T15:25:44.842355+00:00"
+}

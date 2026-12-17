@@ -1,0 +1,25 @@
+{
+  "ready": 4,
+  "duration": 98,
+  "count": 7,
+  "error": "",
+  "width": 1445,
+  "title": "손잡이와 버튼 | Meta-World 비교 영상",
+  "jumped": [
+    4,
+    306,
+    64.137,
+    true
+  ],
+  "single": [
+    4,
+    307,
+    "scale(1.98) translate(-0.268308%, -45.6734%)"
+  ],
+  "back": [
+    306,
+    2,
+    true
+  ],
+  "source": "246bb730f6b926887588a8f59149feeb54bdfda2c538c162136ccbc6578bd813"
+}

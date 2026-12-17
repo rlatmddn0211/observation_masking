@@ -1,0 +1,77 @@
+{
+  "version": "95_event_aligned_mask_confirmation_design_v1",
+  "design_state": "specified_before_new_policy_outcomes",
+  "source": {
+    "baseline_campaign": "81_basic_sac_observation_campaign_v1/results/20261102T085036Z_observation_8e858967",
+    "pilot_campaign": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05",
+    "donors": ["R01", "R02", "R04"],
+    "python": "13_e0_e3_autonomous_queue_v1/.venv/Scripts/python.exe"
+  },
+  "tasks": ["DO", "DC", "PU", "BP"],
+  "parents": ["R06", "R07", "R08", "R09"],
+  "parent_steps": 1000000,
+  "future": "F01",
+  "arms": ["BASE", "FULL", "SHUFFLE", "POST"],
+  "continuation_steps": 1024000,
+  "continuation_checkpoint_stride": 64000,
+  "evaluation_steps_relative_to_parent": [0, 64000, 128000, 256000, 512000, 768000, 1024000],
+  "evaluation": {
+    "cases_per_task": 32,
+    "seed_candidates_per_task": 48,
+    "episode_horizon": 500,
+    "policy": "deterministic native observations",
+    "success": "official success flag at any step in the episode",
+    "case_acceptance": "first 32 valid distinct physical cases per task in seed order; disjoint from the 81/94 panel; accept before any evaluation policy runs",
+    "initial_evaluation_sharing": "once per parent before any continuation; shared among all four arms"
+  },
+  "archive": {
+    "window_steps": 32,
+    "post_window_target_lag_steps": 80,
+    "event": "first returned control frame with world hand-to-handle distance <= 0.030 m",
+    "event_offsets_zero_based": [8, 16, 22],
+    "eligible": "every proposed offset permits the full observation window and target within the same 500-step episode",
+    "position_assignment": "balanced multiset shuffled once within each donor with independent fixed PCG64 seed",
+    "shuffle_control": "second fixed permutation of assigned event offsets within each donor; coincident starts and partial overlap admitted",
+    "mask_steps": 8,
+    "hidden_current_columns": [0, 18],
+    "hidden_duplicate_columns": [18, 36],
+    "common_event_marker": "true event offset encoded as one binary frame feature in each auxiliary arm",
+    "aux_arms": ["FULL", "SHUFFLE", "POST"],
+    "aux_batch_size": 8,
+    "aux_weight": 0.1,
+    "aux_head_lr": 0.0003,
+    "apply_during_collection_task": "DO"
+  },
+  "analysis": {
+    "primary_task": "BP",
+    "primary_endpoint": 1024000,
+    "primary_outcome": "fraction of each parent's shared initial-success cases that fail at endpoint",
+    "primary_contrast": "L_SHUFFLE - L_POST",
+    "secondary_contrasts": ["L_FULL - L_POST", "L_BASE - L_POST"],
+    "weight": "equal parent weight",
+    "other_tasks": "report absolute success, loss/gain, and episode-end state for DO, DC, PU; DO distance and opening separately",
+    "history_columns": ["all_observed_success", "prior_loss_and_endpoint_success", "endpoint_loss", "initial_failure_endpoint_gain"],
+    "uncertainty": "all four paired parent effects, spread and leave-one-parent-out means; descriptive bounded confirmation",
+    "zero_initial_success": "report raw scores, primary endpoint not assessable on that parent; preserve all parents and flag incomplete primary comparison",
+    "operational_signal": {
+      "primary_minimum_pp": 5.0,
+      "minimum_positive_parent_count": 3,
+      "all_leave_one_parent_out_strictly_positive": true,
+      "all_parent_pairs_valid": true,
+      "secondary_checks_for_net_practical_benefit": ["L_FULL - L_POST > 0", "L_BASE - L_POST > 0"],
+      "role": "fixed practical benchmark for interpretation, separate from run completion and inferential significance"
+    }
+  },
+  "budgets": {
+    "parent_training": 4000000,
+    "continuation_training": 16384000,
+    "evaluation": 6400000,
+    "technical_and_failed_attempts": 40000,
+    "total_cap": 26824000
+  },
+  "randomness": {
+    "root": "95-20261204-event-alignment-1",
+    "generator": "numpy.random.Generator(numpy.random.PCG64(seed))",
+    "construction": "SHA256 of JSON [root, role labels..., collision ordinal], first four bytes, big endian; reject occupied seed integers"
+  }
+}

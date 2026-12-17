@@ -1,0 +1,18 @@
+{
+  "status": "complete",
+  "at": "2026-11-27T07:07:45.633563+00:00",
+  "passed": true,
+  "restored_branches": 16,
+  "tested_branch": "R05_F02_POST",
+  "evaluation_case": "DO_E00",
+  "technical": 8500,
+  "matching_fingerprints": {
+    "state": {
+      "learning": "795c85c858faa67f5f4e61b7444bcc5df580fe4e7f052a5ca6205070de184319",
+      "replay": "31481981f01a0e15352f58b1db30316ed55d82e496f6c827ab3a79dd195f8724",
+      "collector": "617aae0cbfde6dd0949768b025a5ed0dc8b778bd72dc50b887d9d627c8c20b94",
+      "rng": "7add381d24854f52edbd6e8985d422bdcd37864f6da9b13ae4ea6b4215c09603"
+    },
+    "auxiliary": "b007e3c063fcacfdcdc2fa53c11487a73b1b5484100b6a87e326e25a04817428"
+  }
+}

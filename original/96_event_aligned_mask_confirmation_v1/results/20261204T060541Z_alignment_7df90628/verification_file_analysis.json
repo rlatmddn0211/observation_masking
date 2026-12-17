@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "case_counts": {
+    "DO": 32,
+    "DC": 32,
+    "PU": 32,
+    "BP": 32
+  },
+  "unique_cases": 128,
+  "evaluation_manifest_sha256": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+  "panel_ids_and_transition_ranges_disjoint": true,
+  "synthetic_analysis_fixture": {
+    "common_risk_set": true,
+    "recovery": true,
+    "gain": true,
+    "equal_parent_weight": true,
+    "zero_risk_unassessable": true
+  },
+  "new_environment_transitions": 0
+}

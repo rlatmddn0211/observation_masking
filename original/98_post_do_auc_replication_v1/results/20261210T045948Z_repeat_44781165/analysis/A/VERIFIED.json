@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "at": "2026-12-16T12:57:22.695635+00:00",
+  "cohort": "A",
+  "costs": {
+    "continuation_train": 24576000,
+    "evaluation": 9216000
+  },
+  "case_labels": 18944,
+  "pair_rows": 64,
+  "rational_AUC_check": true,
+  "source_sha256": "cc5139bbf8f91bf31f1d216b443baecccd5979f9346e8857247b4a1507d48b00",
+  "evidence_sha256": "70a4a9bd0b72e88efcf3decd4430f80fe996890b1a8d344c009f787422a63a5a",
+  "new_environment_transitions": 0,
+  "accepted_segments": 384,
+  "POST_SHUFFLE_exposure_checks": 128
+}

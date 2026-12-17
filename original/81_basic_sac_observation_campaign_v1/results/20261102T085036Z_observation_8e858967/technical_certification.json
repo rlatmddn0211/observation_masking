@@ -1,0 +1,10 @@
+{
+  "receipt": {
+    "path": "81_basic_sac_observation_campaign_v1\\results\\20261102T085036Z_observation_8e858967\\verification\\v_085050_3699ab\\result.json",
+    "bytes": 1891,
+    "sha256": "75a1db005f6eafda41e03b0ca654ebfecf75ca48c9a787c9587ee3301661ffc8"
+  },
+  "snapshot_claim": "same-runtime full restore certified for tested four-task action traces and DO fixed policy only",
+  "core_passed": true,
+  "actual_technical_environment_steps": 4850
+}

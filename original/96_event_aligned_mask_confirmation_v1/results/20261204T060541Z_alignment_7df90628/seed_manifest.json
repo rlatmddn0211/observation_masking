@@ -1,0 +1,1933 @@
+{
+  "algorithm": {
+    "root": "95-20261204-event-alignment-1",
+    "generator": "numpy.random.Generator(numpy.random.PCG64(seed))",
+    "construction": "SHA256 of JSON [root, role labels..., collision ordinal], first four bytes, big endian; reject occupied seed integers"
+  },
+  "parent_streams": {
+    "R06": {
+      "model_initialization": 4236352370,
+      "training_action_and_update": 1904082748,
+      "replay": 3423377664,
+      "schedule": 2825353170,
+      "environment": 3245875658,
+      "warmup_action": 3373474064,
+      "record_selection": 2488167954
+    },
+    "R07": {
+      "model_initialization": 2279365328,
+      "training_action_and_update": 1547078086,
+      "replay": 428171039,
+      "schedule": 1764672904,
+      "environment": 3039448278,
+      "warmup_action": 1519879947,
+      "record_selection": 2657026315
+    },
+    "R08": {
+      "model_initialization": 2540942706,
+      "training_action_and_update": 701624388,
+      "replay": 2739633031,
+      "schedule": 1252479343,
+      "environment": 77535109,
+      "warmup_action": 2290059521,
+      "record_selection": 2673937856
+    },
+    "R09": {
+      "model_initialization": 1246325135,
+      "training_action_and_update": 3478604490,
+      "replay": 170686272,
+      "schedule": 319770398,
+      "environment": 4502569,
+      "warmup_action": 792106432,
+      "record_selection": 4268213915
+    }
+  },
+  "future_streams": {
+    "R06": {
+      "task_order": 2237947637,
+      "reset_goal": 2747684718,
+      "learning": 1882217515,
+      "replay": 2431450564,
+      "sample": 4121568678,
+      "head": 1143921512
+    },
+    "R07": {
+      "task_order": 321385814,
+      "reset_goal": 3166975282,
+      "learning": 1973197933,
+      "replay": 3532436241,
+      "sample": 169551708,
+      "head": 918444113
+    },
+    "R08": {
+      "task_order": 3204565912,
+      "reset_goal": 3644016355,
+      "learning": 2743165283,
+      "replay": 3484948515,
+      "sample": 1604984169,
+      "head": 1088337158
+    },
+    "R09": {
+      "task_order": 4241370628,
+      "reset_goal": 2636717489,
+      "learning": 2535258818,
+      "replay": 3271639815,
+      "sample": 1288079290,
+      "head": 820706151
+    }
+  },
+  "technical_streams": {
+    "parent": {
+      "model_initialization": 2096383425,
+      "training_action_and_update": 3956357494,
+      "replay": 2746805169,
+      "schedule": 4101238028,
+      "environment": 2073835141,
+      "warmup_action": 419700637,
+      "record_selection": 1905886110
+    },
+    "future": {
+      "task_order": 2285058337,
+      "reset_goal": 1919500570,
+      "learning": 2410993470,
+      "replay": 3680917640,
+      "sample": 2155543871,
+      "head": 2502897196
+    },
+    "cases": [
+      {
+        "task_id": "DO",
+        "reset_seed": 796228208,
+        "action_seed": 4277132955
+      },
+      {
+        "task_id": "DC",
+        "reset_seed": 2039137146,
+        "action_seed": 1221081383
+      },
+      {
+        "task_id": "PU",
+        "reset_seed": 1170525475,
+        "action_seed": 921129582
+      },
+      {
+        "task_id": "BP",
+        "reset_seed": 576145464,
+        "action_seed": 3515900421
+      }
+    ]
+  },
+  "archive_assignment": {
+    "R01": {
+      "event_position": 2923456799,
+      "shuffle_position": 1959677651
+    },
+    "R02": {
+      "event_position": 831403930,
+      "shuffle_position": 1297543104
+    },
+    "R04": {
+      "event_position": 360250721,
+      "shuffle_position": 1805601426
+    }
+  },
+  "continuation_order": 4089123871,
+  "old_reserved_seed_count": 194,
+  "pilot_physical_case_ids": [
+    "097f35391aa3b78e0db816511e16610db46e8bb66e73eaa2d05047073276bb4f",
+    "0aa964616415c33ef5ba6b0443b32e1a3b7c8b90e588cd5cb3265e79645a1c18",
+    "0f711a45b45872d7d3d8be69185cd4576b90556876e7d93150d678edcc026187",
+    "12deaa81e4326437df3a6007731b02fe106d801b7f1d1962469749617e7b4e47",
+    "14db2db9ec40974a78bc91832eeda29483b5186b552b8bff5f33bab7a4639110",
+    "1b2de604bb4ea24cd9737e750acd15303ac7d2169cb2804db2973e2a8fcd580f",
+    "1ca8cc9d4c9e8827c98d0a943b4eaf920a3f93127a30f5c512fd50d498c93f63",
+    "1e31af9ddfb22831c93e9f6ba8009512b2d03cf8470a3903ae52cf210b628d92",
+    "2275a151addb24bf37f175c376875e74d46c79b73cac93a967cde9d0e3c4117d",
+    "22cdedbcdac01068d1cb720145a4cd26805e8be02159fa56f7fcac08fc75ee5d",
+    "23dd9d9519af9edbf534ef2e2b8188ae22507b834f40e696b922d35e7d2925a9",
+    "255137c708efc9ede2d07e6f8bf6f858b11eeed5f0fc573a71ff892fd9c074d4",
+    "2fdf95aee3c8969b0a3b4ea856a946ad903435e6fd02757f24cf639dc7f21768",
+    "38c443498f20640db681d4cb87fc806cae7fde1a1a3e1a2c54544f25683d1541",
+    "3e123da72368181931628f07c3f395aa48ae1e00b268b7bd4abfc902dbd5fb9c",
+    "41b965eabee7f8422e3477557b64585ea061087f65e0c19ab91ce36146680a25",
+    "484a9f29947800c1de9516aadfb5f6d5cb43d761221c105982274663fd483e8b",
+    "4a28ad060fc5d75b74168964214ac7ef80be2009080a13dd9c20a00853da96ca",
+    "518dabc80fd63611a4878c17b20ad66f0f857f7e62242139d9e2d957a276c85b",
+    "52161877099a7447e50daf07925d70bffacee4129b53ecaa9ecc57c47fe91a71",
+    "55f7a34bf28102b75d5fb36f5a2bbb55771357a5011c6139ad7a8ef95b32bb36",
+    "5dd49fff0e26245a72773aa821d2c843630dc15988ff947ff54753458921fa69",
+    "659df14b91727292639845e7f462c7905bd2a53bbe603d9781b3f3fe0dc731e5",
+    "68a370b433392934fa75bf5abbaf16254e64eb1d213cc16ee9576d2add265a7b",
+    "693faa6fa29ba55be36de0f6ff0e68c4589b5e52e83c4dcb8f4b60dc79b4b1a3",
+    "6c0e22ea867173e8303f42ab2716de4fd7066b27f844f9dc789db34b647f909e",
+    "6cfa4d97f24abc0c941a192e6738394b6e19ce2d3fbb780790377dfae028f6a0",
+    "717887953ceffe064926239e46d66f568c26824c1902873b6f2a7683b5416016",
+    "749185017feef757837506627d394bf515b2e144c2e74a2b20f16e4d9938c47b",
+    "7adce04172282a1dde379be3070c8bf5b84e0f96a9130c21006e70c0b7c15691",
+    "7b59a4a44ed3fb28006683a8864fc4eaa86bdde82d4cdd61640b58deb7fde379",
+    "7d462c910b4c7c15e6d0ae0eb396bf3550785e8f617a0d239ed3d1f36c47b9a7",
+    "7f1d88e58b932bfa80ada438df84d242189eca61a5dec43ee4e5e3883ff93809",
+    "828c425f40593adbba3f5c43c90194290b77a6f540999267e1bcf253c7e834f8",
+    "8723c166a7032650039d8eeaaf56f35cc1c73445efad284d857f2a30d4e4fd3a",
+    "8b2787ec4b68a7bc60e44ed9905d615fa9ebd9088feb55b8886bddc8cf38b6d5",
+    "8c05b82580301ac154f933034949f0c02061867c826eb7a4e67f7ebf5f5837b1",
+    "8db133a0342f99db00c241df5a683a18c1069f91f4ee53b233c44a19f6df77f3",
+    "8ec50e3a3a49520d8f7cd574062397c80b97676e58dcd9e397e08f9fe4f3d95a",
+    "976adcfdb5040fb06da1e678943c066f1403a89766336b1bc772304f0a132663",
+    "991f0dd0fe4c35e777507f92073f651242104e0dece0913baef4e6a4720910c4",
+    "9e537e1166f46dd6f63dcd6de8d77d35bff9a1b55ab8bcdc0519bee338209030",
+    "a52e3d542973566b6ce7caad81030b9faca40f5597bb76d376a9f60151d20c80",
+    "a83e16afe3efa6416ce295605c9773cc66844781cb69afba05e0db94a63f3e4f",
+    "ac814588ad4055dcf5f1604b7e73c8c73e7963ea6a025bdccbc5c971ed012692",
+    "b859f98a15b19978cfd72c1c1b934078f4f7cc10153071d29bca26bb2237c2b0",
+    "bd7544e63f434a4452a41b8d31db3cbacf5cca7652d85f7423a23ca4745792c5",
+    "be4c164a6445115299cf637d80b45faad76b1966e681ad9502dd5efaf71dcc9c",
+    "cc519adf449ed2f87903168ef80c76e33e1ff2343c79baedee1abcc1e734582d",
+    "ccb4a7e16bd3a31937d6a6ab4462b2271cd7c300cc4cec83b0f25214eafd1a59",
+    "d3b55112c154c2fc263fd1bc9ce4ca7b10f6bc69008ce3093a04485c4933037a",
+    "d505b548dfc7ef6441700d705394c25ca3a8710f8f5c16c61e555d1e0f1dc501",
+    "d51b3e08dc537d6e06af6b42cbaba75c95948e4a031cd75315c0a0067a7b80c8",
+    "d876ec415854a83acb98934d1908eae02ee498baef6979692873b5048f0df1bb",
+    "de52351ac954cb6246be28619e91a52db9447be1520224930a34e5c0f5a9fb0f",
+    "e1b51a0babfa21acca972c9f81423205354d712c2bb27f7af707bb923376a2a0",
+    "e25db21eca8b563962a83797c40141ffaba7dcae5520f6d514f223870cc52ba5",
+    "e6a49ed9c9e7ff4be0c1827fce5d10c330f6213a7bd45440ddc03e5780a6fedd",
+    "e71408fcfe4563c9a62a65bf87bfb43c1cce06698a61c18550d928436638aad4",
+    "eaa931a0be56c21be4ca1e2e05bff372a85e0841f7bc5b79a1440edd96d134b0",
+    "f1cf27cff1a33597e9556226a1c4e1cbc6dd08b983c6810127e0f10f223948b8",
+    "f2a6d64818e85a4aa1d6103d204c618046fd990b1d4c677672e0ccb20257d6d9",
+    "f589288ba176c0c4cb8d66521d86e6391b24aa4cc8b4b14c7a9951ab7dc59487",
+    "ff4d8f70bb40123479a2890cde21cbbd44f33b104568414b68f925c1f684b933"
+  ],
+  "evaluation_candidates": [
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 0,
+      "initial_case_id": "DO_95E00",
+      "reset_seed": 1738163186,
+      "action_seed": 3793475972,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 1,
+      "initial_case_id": "DO_95E01",
+      "reset_seed": 708026528,
+      "action_seed": 3621231205,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 2,
+      "initial_case_id": "DO_95E02",
+      "reset_seed": 3782368339,
+      "action_seed": 477767625,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 3,
+      "initial_case_id": "DO_95E03",
+      "reset_seed": 1682737597,
+      "action_seed": 1208138475,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 4,
+      "initial_case_id": "DO_95E04",
+      "reset_seed": 3718884462,
+      "action_seed": 3622825893,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 5,
+      "initial_case_id": "DO_95E05",
+      "reset_seed": 382274057,
+      "action_seed": 2686345089,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 6,
+      "initial_case_id": "DO_95E06",
+      "reset_seed": 2616246109,
+      "action_seed": 2911038290,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 7,
+      "initial_case_id": "DO_95E07",
+      "reset_seed": 1916047598,
+      "action_seed": 346470879,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 8,
+      "initial_case_id": "DO_95E08",
+      "reset_seed": 4115674473,
+      "action_seed": 626680974,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 9,
+      "initial_case_id": "DO_95E09",
+      "reset_seed": 2524563083,
+      "action_seed": 3908020203,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 10,
+      "initial_case_id": "DO_95E10",
+      "reset_seed": 3841985870,
+      "action_seed": 3827233820,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 11,
+      "initial_case_id": "DO_95E11",
+      "reset_seed": 4259831457,
+      "action_seed": 2675913931,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 12,
+      "initial_case_id": "DO_95E12",
+      "reset_seed": 3412534305,
+      "action_seed": 3140766158,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 13,
+      "initial_case_id": "DO_95E13",
+      "reset_seed": 42285413,
+      "action_seed": 2848453311,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 14,
+      "initial_case_id": "DO_95E14",
+      "reset_seed": 4024850927,
+      "action_seed": 3776891103,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 15,
+      "initial_case_id": "DO_95E15",
+      "reset_seed": 2497323000,
+      "action_seed": 3904439721,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 16,
+      "initial_case_id": "DO_95E16",
+      "reset_seed": 2988977741,
+      "action_seed": 1304677018,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 17,
+      "initial_case_id": "DO_95E17",
+      "reset_seed": 1763996497,
+      "action_seed": 1644870388,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 18,
+      "initial_case_id": "DO_95E18",
+      "reset_seed": 236402598,
+      "action_seed": 1721701563,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 19,
+      "initial_case_id": "DO_95E19",
+      "reset_seed": 1510434881,
+      "action_seed": 294101388,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 20,
+      "initial_case_id": "DO_95E20",
+      "reset_seed": 2426707841,
+      "action_seed": 443928245,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 21,
+      "initial_case_id": "DO_95E21",
+      "reset_seed": 3443139594,
+      "action_seed": 4289075142,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 22,
+      "initial_case_id": "DO_95E22",
+      "reset_seed": 1866178669,
+      "action_seed": 4156283080,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 23,
+      "initial_case_id": "DO_95E23",
+      "reset_seed": 863287072,
+      "action_seed": 2384123478,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 24,
+      "initial_case_id": "DO_95E24",
+      "reset_seed": 2830651912,
+      "action_seed": 1590905526,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 25,
+      "initial_case_id": "DO_95E25",
+      "reset_seed": 3565507701,
+      "action_seed": 1838345848,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 26,
+      "initial_case_id": "DO_95E26",
+      "reset_seed": 4121002017,
+      "action_seed": 1444682110,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 27,
+      "initial_case_id": "DO_95E27",
+      "reset_seed": 2195879589,
+      "action_seed": 3611863267,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 28,
+      "initial_case_id": "DO_95E28",
+      "reset_seed": 2076075806,
+      "action_seed": 1418082519,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 29,
+      "initial_case_id": "DO_95E29",
+      "reset_seed": 3733106579,
+      "action_seed": 1363517018,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 30,
+      "initial_case_id": "DO_95E30",
+      "reset_seed": 2835110676,
+      "action_seed": 156735420,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 31,
+      "initial_case_id": "DO_95E31",
+      "reset_seed": 2673022404,
+      "action_seed": 1690435185,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 32,
+      "initial_case_id": "DO_95E32",
+      "reset_seed": 3882239499,
+      "action_seed": 1081793892,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 33,
+      "initial_case_id": "DO_95E33",
+      "reset_seed": 1067086624,
+      "action_seed": 1167356133,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 34,
+      "initial_case_id": "DO_95E34",
+      "reset_seed": 1868579440,
+      "action_seed": 2326668286,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 35,
+      "initial_case_id": "DO_95E35",
+      "reset_seed": 1260830219,
+      "action_seed": 942734157,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 36,
+      "initial_case_id": "DO_95E36",
+      "reset_seed": 3700584725,
+      "action_seed": 2053176846,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 37,
+      "initial_case_id": "DO_95E37",
+      "reset_seed": 2158295738,
+      "action_seed": 2441176900,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 38,
+      "initial_case_id": "DO_95E38",
+      "reset_seed": 2493902212,
+      "action_seed": 3524121983,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 39,
+      "initial_case_id": "DO_95E39",
+      "reset_seed": 1488331171,
+      "action_seed": 1033605123,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 40,
+      "initial_case_id": "DO_95E40",
+      "reset_seed": 3084094149,
+      "action_seed": 548488006,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 41,
+      "initial_case_id": "DO_95E41",
+      "reset_seed": 1030986862,
+      "action_seed": 3518338336,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 42,
+      "initial_case_id": "DO_95E42",
+      "reset_seed": 1183809662,
+      "action_seed": 2529141379,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 43,
+      "initial_case_id": "DO_95E43",
+      "reset_seed": 3142622237,
+      "action_seed": 2939537480,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 44,
+      "initial_case_id": "DO_95E44",
+      "reset_seed": 3920568026,
+      "action_seed": 2984353392,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 45,
+      "initial_case_id": "DO_95E45",
+      "reset_seed": 1548484743,
+      "action_seed": 1386487122,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 46,
+      "initial_case_id": "DO_95E46",
+      "reset_seed": 1460012495,
+      "action_seed": 543649780,
+      "video": false
+    },
+    {
+      "task_id": "DO",
+      "task_index": 0,
+      "candidate_index": 47,
+      "initial_case_id": "DO_95E47",
+      "reset_seed": 2404052900,
+      "action_seed": 985546360,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 0,
+      "initial_case_id": "DC_95E00",
+      "reset_seed": 2009409629,
+      "action_seed": 3936524962,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 1,
+      "initial_case_id": "DC_95E01",
+      "reset_seed": 3068598400,
+      "action_seed": 3010083163,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 2,
+      "initial_case_id": "DC_95E02",
+      "reset_seed": 89283651,
+      "action_seed": 2435209994,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 3,
+      "initial_case_id": "DC_95E03",
+      "reset_seed": 4073662434,
+      "action_seed": 675364511,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 4,
+      "initial_case_id": "DC_95E04",
+      "reset_seed": 3119324492,
+      "action_seed": 3364507633,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 5,
+      "initial_case_id": "DC_95E05",
+      "reset_seed": 4120787392,
+      "action_seed": 1713896863,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 6,
+      "initial_case_id": "DC_95E06",
+      "reset_seed": 1979910261,
+      "action_seed": 1278051919,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 7,
+      "initial_case_id": "DC_95E07",
+      "reset_seed": 3510391888,
+      "action_seed": 1457784695,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 8,
+      "initial_case_id": "DC_95E08",
+      "reset_seed": 1929616108,
+      "action_seed": 3568195456,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 9,
+      "initial_case_id": "DC_95E09",
+      "reset_seed": 685558054,
+      "action_seed": 1470614626,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 10,
+      "initial_case_id": "DC_95E10",
+      "reset_seed": 3609338821,
+      "action_seed": 846190450,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 11,
+      "initial_case_id": "DC_95E11",
+      "reset_seed": 3428062194,
+      "action_seed": 3189638277,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 12,
+      "initial_case_id": "DC_95E12",
+      "reset_seed": 3492509490,
+      "action_seed": 2958828890,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 13,
+      "initial_case_id": "DC_95E13",
+      "reset_seed": 2570256886,
+      "action_seed": 3787652694,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 14,
+      "initial_case_id": "DC_95E14",
+      "reset_seed": 2085499234,
+      "action_seed": 920537901,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 15,
+      "initial_case_id": "DC_95E15",
+      "reset_seed": 656664618,
+      "action_seed": 2080815008,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 16,
+      "initial_case_id": "DC_95E16",
+      "reset_seed": 4016292054,
+      "action_seed": 2912209326,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 17,
+      "initial_case_id": "DC_95E17",
+      "reset_seed": 2874693142,
+      "action_seed": 889939844,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 18,
+      "initial_case_id": "DC_95E18",
+      "reset_seed": 609746346,
+      "action_seed": 1210602039,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 19,
+      "initial_case_id": "DC_95E19",
+      "reset_seed": 197007787,
+      "action_seed": 2077079288,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 20,
+      "initial_case_id": "DC_95E20",
+      "reset_seed": 2265224974,
+      "action_seed": 1932798225,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 21,
+      "initial_case_id": "DC_95E21",
+      "reset_seed": 23331519,
+      "action_seed": 1890302040,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 22,
+      "initial_case_id": "DC_95E22",
+      "reset_seed": 571304995,
+      "action_seed": 3995637666,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 23,
+      "initial_case_id": "DC_95E23",
+      "reset_seed": 662424834,
+      "action_seed": 1131308383,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 24,
+      "initial_case_id": "DC_95E24",
+      "reset_seed": 1402947328,
+      "action_seed": 740196817,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 25,
+      "initial_case_id": "DC_95E25",
+      "reset_seed": 1947638352,
+      "action_seed": 3782847260,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 26,
+      "initial_case_id": "DC_95E26",
+      "reset_seed": 1000317874,
+      "action_seed": 3971214084,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 27,
+      "initial_case_id": "DC_95E27",
+      "reset_seed": 2793969481,
+      "action_seed": 4105465669,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 28,
+      "initial_case_id": "DC_95E28",
+      "reset_seed": 494535315,
+      "action_seed": 3826033398,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 29,
+      "initial_case_id": "DC_95E29",
+      "reset_seed": 4023024813,
+      "action_seed": 1785463986,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 30,
+      "initial_case_id": "DC_95E30",
+      "reset_seed": 515657977,
+      "action_seed": 4266607025,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 31,
+      "initial_case_id": "DC_95E31",
+      "reset_seed": 129728278,
+      "action_seed": 246985633,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 32,
+      "initial_case_id": "DC_95E32",
+      "reset_seed": 3311031895,
+      "action_seed": 1866871184,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 33,
+      "initial_case_id": "DC_95E33",
+      "reset_seed": 1074721634,
+      "action_seed": 2124566795,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 34,
+      "initial_case_id": "DC_95E34",
+      "reset_seed": 61714704,
+      "action_seed": 340346484,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 35,
+      "initial_case_id": "DC_95E35",
+      "reset_seed": 3789608658,
+      "action_seed": 3407808346,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 36,
+      "initial_case_id": "DC_95E36",
+      "reset_seed": 823817720,
+      "action_seed": 695801546,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 37,
+      "initial_case_id": "DC_95E37",
+      "reset_seed": 3043916160,
+      "action_seed": 1491017947,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 38,
+      "initial_case_id": "DC_95E38",
+      "reset_seed": 1970965783,
+      "action_seed": 2987679723,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 39,
+      "initial_case_id": "DC_95E39",
+      "reset_seed": 2837961385,
+      "action_seed": 1570575645,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 40,
+      "initial_case_id": "DC_95E40",
+      "reset_seed": 4218177644,
+      "action_seed": 3299555986,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 41,
+      "initial_case_id": "DC_95E41",
+      "reset_seed": 4236051002,
+      "action_seed": 930341609,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 42,
+      "initial_case_id": "DC_95E42",
+      "reset_seed": 1585518288,
+      "action_seed": 3232769468,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 43,
+      "initial_case_id": "DC_95E43",
+      "reset_seed": 2985806867,
+      "action_seed": 9897480,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 44,
+      "initial_case_id": "DC_95E44",
+      "reset_seed": 4260345784,
+      "action_seed": 4053656829,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 45,
+      "initial_case_id": "DC_95E45",
+      "reset_seed": 475890451,
+      "action_seed": 3200155191,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 46,
+      "initial_case_id": "DC_95E46",
+      "reset_seed": 375902866,
+      "action_seed": 3060378620,
+      "video": false
+    },
+    {
+      "task_id": "DC",
+      "task_index": 1,
+      "candidate_index": 47,
+      "initial_case_id": "DC_95E47",
+      "reset_seed": 1804734023,
+      "action_seed": 3775136594,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 0,
+      "initial_case_id": "PU_95E00",
+      "reset_seed": 3617703552,
+      "action_seed": 575482747,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 1,
+      "initial_case_id": "PU_95E01",
+      "reset_seed": 3808951594,
+      "action_seed": 1870607380,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 2,
+      "initial_case_id": "PU_95E02",
+      "reset_seed": 3808670465,
+      "action_seed": 1996742499,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 3,
+      "initial_case_id": "PU_95E03",
+      "reset_seed": 787295024,
+      "action_seed": 1907780575,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 4,
+      "initial_case_id": "PU_95E04",
+      "reset_seed": 275769014,
+      "action_seed": 3754509200,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 5,
+      "initial_case_id": "PU_95E05",
+      "reset_seed": 398328070,
+      "action_seed": 676216743,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 6,
+      "initial_case_id": "PU_95E06",
+      "reset_seed": 246979789,
+      "action_seed": 1823621122,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 7,
+      "initial_case_id": "PU_95E07",
+      "reset_seed": 276938211,
+      "action_seed": 2250437303,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 8,
+      "initial_case_id": "PU_95E08",
+      "reset_seed": 2247955386,
+      "action_seed": 1865637137,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 9,
+      "initial_case_id": "PU_95E09",
+      "reset_seed": 623315390,
+      "action_seed": 2123181144,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 10,
+      "initial_case_id": "PU_95E10",
+      "reset_seed": 4191487417,
+      "action_seed": 4029816712,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 11,
+      "initial_case_id": "PU_95E11",
+      "reset_seed": 2108423463,
+      "action_seed": 531912890,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 12,
+      "initial_case_id": "PU_95E12",
+      "reset_seed": 1793098134,
+      "action_seed": 1484552477,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 13,
+      "initial_case_id": "PU_95E13",
+      "reset_seed": 1195357170,
+      "action_seed": 1761729575,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 14,
+      "initial_case_id": "PU_95E14",
+      "reset_seed": 997486940,
+      "action_seed": 3584383061,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 15,
+      "initial_case_id": "PU_95E15",
+      "reset_seed": 3202966728,
+      "action_seed": 2280390945,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 16,
+      "initial_case_id": "PU_95E16",
+      "reset_seed": 3378795958,
+      "action_seed": 3783747004,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 17,
+      "initial_case_id": "PU_95E17",
+      "reset_seed": 3810799700,
+      "action_seed": 1357884888,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 18,
+      "initial_case_id": "PU_95E18",
+      "reset_seed": 1362763385,
+      "action_seed": 4294225968,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 19,
+      "initial_case_id": "PU_95E19",
+      "reset_seed": 2597423969,
+      "action_seed": 1651498746,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 20,
+      "initial_case_id": "PU_95E20",
+      "reset_seed": 109710436,
+      "action_seed": 1865707325,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 21,
+      "initial_case_id": "PU_95E21",
+      "reset_seed": 1709245166,
+      "action_seed": 3591438058,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 22,
+      "initial_case_id": "PU_95E22",
+      "reset_seed": 3523714836,
+      "action_seed": 2209796069,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 23,
+      "initial_case_id": "PU_95E23",
+      "reset_seed": 312296039,
+      "action_seed": 1253824057,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 24,
+      "initial_case_id": "PU_95E24",
+      "reset_seed": 65052355,
+      "action_seed": 2791833090,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 25,
+      "initial_case_id": "PU_95E25",
+      "reset_seed": 3526880443,
+      "action_seed": 1527699424,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 26,
+      "initial_case_id": "PU_95E26",
+      "reset_seed": 4107860051,
+      "action_seed": 2318429525,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 27,
+      "initial_case_id": "PU_95E27",
+      "reset_seed": 1730084817,
+      "action_seed": 2731787031,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 28,
+      "initial_case_id": "PU_95E28",
+      "reset_seed": 84000503,
+      "action_seed": 124266167,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 29,
+      "initial_case_id": "PU_95E29",
+      "reset_seed": 2043056408,
+      "action_seed": 4052050120,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 30,
+      "initial_case_id": "PU_95E30",
+      "reset_seed": 2363370524,
+      "action_seed": 3063237478,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 31,
+      "initial_case_id": "PU_95E31",
+      "reset_seed": 2316872623,
+      "action_seed": 3058248878,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 32,
+      "initial_case_id": "PU_95E32",
+      "reset_seed": 2575253631,
+      "action_seed": 1442132972,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 33,
+      "initial_case_id": "PU_95E33",
+      "reset_seed": 2322430392,
+      "action_seed": 2820817235,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 34,
+      "initial_case_id": "PU_95E34",
+      "reset_seed": 372978312,
+      "action_seed": 2175637801,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 35,
+      "initial_case_id": "PU_95E35",
+      "reset_seed": 497961786,
+      "action_seed": 1660875213,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 36,
+      "initial_case_id": "PU_95E36",
+      "reset_seed": 3135014078,
+      "action_seed": 3745678919,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 37,
+      "initial_case_id": "PU_95E37",
+      "reset_seed": 1026694403,
+      "action_seed": 3752486501,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 38,
+      "initial_case_id": "PU_95E38",
+      "reset_seed": 954152755,
+      "action_seed": 190100632,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 39,
+      "initial_case_id": "PU_95E39",
+      "reset_seed": 857234480,
+      "action_seed": 4242314550,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 40,
+      "initial_case_id": "PU_95E40",
+      "reset_seed": 2149235188,
+      "action_seed": 1307267261,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 41,
+      "initial_case_id": "PU_95E41",
+      "reset_seed": 2578723195,
+      "action_seed": 1611953959,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 42,
+      "initial_case_id": "PU_95E42",
+      "reset_seed": 744653767,
+      "action_seed": 1723815781,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 43,
+      "initial_case_id": "PU_95E43",
+      "reset_seed": 4255841853,
+      "action_seed": 2767449543,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 44,
+      "initial_case_id": "PU_95E44",
+      "reset_seed": 3276450208,
+      "action_seed": 2206755596,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 45,
+      "initial_case_id": "PU_95E45",
+      "reset_seed": 1583071660,
+      "action_seed": 3918002995,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 46,
+      "initial_case_id": "PU_95E46",
+      "reset_seed": 3577619176,
+      "action_seed": 376749963,
+      "video": false
+    },
+    {
+      "task_id": "PU",
+      "task_index": 2,
+      "candidate_index": 47,
+      "initial_case_id": "PU_95E47",
+      "reset_seed": 3715469140,
+      "action_seed": 2919811826,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 0,
+      "initial_case_id": "BP_95E00",
+      "reset_seed": 3067284070,
+      "action_seed": 852439760,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 1,
+      "initial_case_id": "BP_95E01",
+      "reset_seed": 481069756,
+      "action_seed": 1028651920,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 2,
+      "initial_case_id": "BP_95E02",
+      "reset_seed": 3069184726,
+      "action_seed": 1927888186,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 3,
+      "initial_case_id": "BP_95E03",
+      "reset_seed": 2229614976,
+      "action_seed": 65246573,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 4,
+      "initial_case_id": "BP_95E04",
+      "reset_seed": 243189348,
+      "action_seed": 3047382512,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 5,
+      "initial_case_id": "BP_95E05",
+      "reset_seed": 585109168,
+      "action_seed": 2269854100,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 6,
+      "initial_case_id": "BP_95E06",
+      "reset_seed": 1087482345,
+      "action_seed": 1793039172,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 7,
+      "initial_case_id": "BP_95E07",
+      "reset_seed": 1068367513,
+      "action_seed": 2705947979,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 8,
+      "initial_case_id": "BP_95E08",
+      "reset_seed": 457605287,
+      "action_seed": 2833676160,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 9,
+      "initial_case_id": "BP_95E09",
+      "reset_seed": 2724587207,
+      "action_seed": 1884828885,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 10,
+      "initial_case_id": "BP_95E10",
+      "reset_seed": 3430307387,
+      "action_seed": 1903481225,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 11,
+      "initial_case_id": "BP_95E11",
+      "reset_seed": 1690993341,
+      "action_seed": 235733742,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 12,
+      "initial_case_id": "BP_95E12",
+      "reset_seed": 3027780200,
+      "action_seed": 2795043626,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 13,
+      "initial_case_id": "BP_95E13",
+      "reset_seed": 980168918,
+      "action_seed": 3763733346,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 14,
+      "initial_case_id": "BP_95E14",
+      "reset_seed": 95906637,
+      "action_seed": 4208554136,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 15,
+      "initial_case_id": "BP_95E15",
+      "reset_seed": 1293634549,
+      "action_seed": 3218609591,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 16,
+      "initial_case_id": "BP_95E16",
+      "reset_seed": 1522370632,
+      "action_seed": 4036294351,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 17,
+      "initial_case_id": "BP_95E17",
+      "reset_seed": 88143734,
+      "action_seed": 2274459694,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 18,
+      "initial_case_id": "BP_95E18",
+      "reset_seed": 333200173,
+      "action_seed": 1737193271,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 19,
+      "initial_case_id": "BP_95E19",
+      "reset_seed": 1472853435,
+      "action_seed": 1487015900,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 20,
+      "initial_case_id": "BP_95E20",
+      "reset_seed": 4098292009,
+      "action_seed": 1757675139,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 21,
+      "initial_case_id": "BP_95E21",
+      "reset_seed": 1824943506,
+      "action_seed": 818092551,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 22,
+      "initial_case_id": "BP_95E22",
+      "reset_seed": 2643910176,
+      "action_seed": 3349888925,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 23,
+      "initial_case_id": "BP_95E23",
+      "reset_seed": 2237446311,
+      "action_seed": 2168787166,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 24,
+      "initial_case_id": "BP_95E24",
+      "reset_seed": 1792113049,
+      "action_seed": 3311624151,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 25,
+      "initial_case_id": "BP_95E25",
+      "reset_seed": 170440538,
+      "action_seed": 2119888645,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 26,
+      "initial_case_id": "BP_95E26",
+      "reset_seed": 3568977824,
+      "action_seed": 2625613510,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 27,
+      "initial_case_id": "BP_95E27",
+      "reset_seed": 269053176,
+      "action_seed": 3948284455,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 28,
+      "initial_case_id": "BP_95E28",
+      "reset_seed": 1368965755,
+      "action_seed": 2838820896,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 29,
+      "initial_case_id": "BP_95E29",
+      "reset_seed": 4086308117,
+      "action_seed": 233473426,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 30,
+      "initial_case_id": "BP_95E30",
+      "reset_seed": 1513665275,
+      "action_seed": 2545053948,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 31,
+      "initial_case_id": "BP_95E31",
+      "reset_seed": 2644780871,
+      "action_seed": 2409886664,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 32,
+      "initial_case_id": "BP_95E32",
+      "reset_seed": 2317130227,
+      "action_seed": 1035426588,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 33,
+      "initial_case_id": "BP_95E33",
+      "reset_seed": 4149792659,
+      "action_seed": 3595164488,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 34,
+      "initial_case_id": "BP_95E34",
+      "reset_seed": 2023959897,
+      "action_seed": 793210030,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 35,
+      "initial_case_id": "BP_95E35",
+      "reset_seed": 439549399,
+      "action_seed": 1623623454,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 36,
+      "initial_case_id": "BP_95E36",
+      "reset_seed": 976966337,
+      "action_seed": 2393953832,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 37,
+      "initial_case_id": "BP_95E37",
+      "reset_seed": 3401096883,
+      "action_seed": 4012802211,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 38,
+      "initial_case_id": "BP_95E38",
+      "reset_seed": 1180005596,
+      "action_seed": 1066369515,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 39,
+      "initial_case_id": "BP_95E39",
+      "reset_seed": 786969174,
+      "action_seed": 1264603784,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 40,
+      "initial_case_id": "BP_95E40",
+      "reset_seed": 2660730850,
+      "action_seed": 2190217527,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 41,
+      "initial_case_id": "BP_95E41",
+      "reset_seed": 2610717588,
+      "action_seed": 2090619009,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 42,
+      "initial_case_id": "BP_95E42",
+      "reset_seed": 2082736338,
+      "action_seed": 2020364733,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 43,
+      "initial_case_id": "BP_95E43",
+      "reset_seed": 1963850528,
+      "action_seed": 3651869765,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 44,
+      "initial_case_id": "BP_95E44",
+      "reset_seed": 3501590481,
+      "action_seed": 783027418,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 45,
+      "initial_case_id": "BP_95E45",
+      "reset_seed": 406510049,
+      "action_seed": 1182780647,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 46,
+      "initial_case_id": "BP_95E46",
+      "reset_seed": 2272692249,
+      "action_seed": 3110450150,
+      "video": false
+    },
+    {
+      "task_id": "BP",
+      "task_index": 3,
+      "candidate_index": 47,
+      "initial_case_id": "BP_95E47",
+      "reset_seed": 920712499,
+      "action_seed": 4225493646,
+      "video": false
+    }
+  ],
+  "evaluation_status": "seeds prepared; physical validation pending"
+}

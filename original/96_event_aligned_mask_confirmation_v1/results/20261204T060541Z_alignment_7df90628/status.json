@@ -1,0 +1,13 @@
+{
+  "stage": "complete",
+  "active": null,
+  "round_end": 1024000,
+  "at": "2026-12-08T23:43:38.303660+00:00",
+  "pid": 5032,
+  "campaign": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628",
+  "parents_complete": 4,
+  "segments_complete": 256,
+  "planned_parents": 4,
+  "planned_segments": 256,
+  "latest_report": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\analysis\\through_1024000\\report_ko.md"
+}

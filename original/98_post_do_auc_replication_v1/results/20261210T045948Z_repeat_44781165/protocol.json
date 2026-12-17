@@ -1,0 +1,155 @@
+{
+  "version": "98_post_do_auc_replication_v1",
+  "authorized_scope": "2026-12-10 execution request following the two-stage design",
+  "source96": "96_event_aligned_mask_confirmation_v1/results/20261204T060541Z_alignment_7df90628",
+  "python": "13_e0_e3_autonomous_queue_v1/.venv/Scripts/python.exe",
+  "seed_root": "98-20261210-post-do-auc-1",
+  "seed_rule": "SHA-256 of JSON [root, ordered roles, ordinal], uint32 big endian; reject every old or assigned seed",
+  "old_parents": [
+    "R06",
+    "R07",
+    "R08",
+    "R09"
+  ],
+  "new_parents": [
+    "R10",
+    "R11",
+    "R12",
+    "R13"
+  ],
+  "parent_steps": 1000000,
+  "futures_A": {
+    "F02": [
+      "BASE",
+      "FULL",
+      "SHUFFLE",
+      "POST"
+    ],
+    "F03": [
+      "SHUFFLE",
+      "POST"
+    ]
+  },
+  "futures_B": {
+    "F04": [
+      "SHUFFLE",
+      "POST"
+    ]
+  },
+  "tasks": [
+    "DO",
+    "DC",
+    "PU",
+    "BP"
+  ],
+  "continuation_steps": 1024000,
+  "continuation_checkpoint_stride": 64000,
+  "evaluation_steps_relative_to_parent": [
+    0,
+    64000,
+    128000,
+    256000,
+    512000,
+    768000,
+    1024000
+  ],
+  "evaluation": {
+    "cases_per_task": 32,
+    "episode_horizon": 500,
+    "panel": "identical physical 96 panel, same deterministic evaluator, B also uses same panel",
+    "shared_start_A": "reuse hash-verified +0; one case per task per old parent re-run in technical work",
+    "shared_start_B": "once per new parent, after 1,000,000 steps"
+  },
+  "analysis": {
+    "primary_task": "DO",
+    "auc_from": 0,
+    "auc_to": 1024000,
+    "early_auc_to": 512000,
+    "outcome": "episode success_any mean on all fixed 32 cases per task",
+    "primary_contrast": "POST minus SHUFFLE normalized trapezoidal DO AUC, percentage points",
+    "weighting": "paired within (parent,future); equal futures within parent, equal parents within cohort; A and B strictly separate",
+    "ablations": "POST-FULL and POST-BASE in the four matched A/F02 cells only",
+    "uncertainty": "all paired outcomes, future means, parent means, leave-one-parent-out. No automatic outcome gate or null-equivalence claim.",
+    "bp_secondary": "same 96 endpoint, +0-success-only risk set and comparator-minus-POST sign at +1024k. Four-way histories reported. Zero eligible risk -> undefined, no silent exclusions.",
+    "R06_diagnostic": {
+      "steps": [
+        128000,
+        256000
+      ],
+      "arms": [
+        "BASE",
+        "FULL",
+        "SHUFFLE",
+        "POST"
+      ],
+      "approach_mm": 30,
+      "control_dt_seconds": 0.0125,
+      "after_steps": 80,
+      "progress_mm": 5
+    }
+  },
+  "normal_budgets": {
+    "A": {
+      "parent_train": 0,
+      "continuation_train": 24576000,
+      "evaluation": 9216000,
+      "new_evaluation_episodes": 18432
+    },
+    "B": {
+      "parent_train": 4000000,
+      "continuation_train": 8192000,
+      "evaluation": 3328000,
+      "new_evaluation_episodes": 6656
+    }
+  },
+  "technical_planned": 42000,
+  "technical_and_failed_attempts_cap": 50000,
+  "total_cap": 49362000,
+  "disk_estimate_GiB": {
+    "A": 39.7,
+    "B": 16.8
+  },
+  "disk_minimum_reserve_GiB": 12,
+  "archive": {
+    "window_steps": 32,
+    "post_window_target_lag_steps": 80,
+    "event": "first returned control frame with world hand-to-handle distance <= 0.030 m",
+    "event_offsets_zero_based": [
+      8,
+      16,
+      22
+    ],
+    "eligible": "every proposed offset permits the full observation window and target within the same 500-step episode",
+    "position_assignment": "balanced multiset shuffled once within each donor with independent fixed PCG64 seed",
+    "shuffle_control": "second fixed permutation of assigned event offsets within each donor; coincident starts and partial overlap admitted",
+    "mask_steps": 8,
+    "hidden_current_columns": [
+      0,
+      18
+    ],
+    "hidden_duplicate_columns": [
+      18,
+      36
+    ],
+    "common_event_marker": "true event offset encoded as one binary frame feature in each auxiliary arm",
+    "aux_arms": [
+      "FULL",
+      "SHUFFLE",
+      "POST"
+    ],
+    "aux_batch_size": 8,
+    "aux_weight": 0.1,
+    "aux_head_lr": 0.0003,
+    "apply_during_collection_task": "DO"
+  },
+  "parents": [
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12",
+    "R13"
+  ]
+}

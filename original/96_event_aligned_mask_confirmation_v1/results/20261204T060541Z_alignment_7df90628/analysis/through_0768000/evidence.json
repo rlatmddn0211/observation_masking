@@ -1,0 +1,57 @@
+{
+  "status": "partial",
+  "through_relative_step": 768000,
+  "case_rows": 10752,
+  "actual_costs": {
+    "evaluation": 5376000,
+    "parent_train": 4000000,
+    "continuation_train": 12288000,
+    "technical": 36000
+  },
+  "scientific": {
+    "status": "interim",
+    "primary_operational_signal": null,
+    "secondary_means_both_positive": null,
+    "loss_reduction_by_reference": {
+      "SHUFFLE": {
+        "all_valid": true,
+        "mean_pp": -0.78125,
+        "positive_parents": 1,
+        "leave_one_parent_out_pp": [
+          -1.0416666666666667,
+          1.0416666666666667,
+          -1.0416666666666667,
+          -2.0833333333333335
+        ]
+      },
+      "FULL": {
+        "all_valid": true,
+        "mean_pp": -3.0745967741935485,
+        "positive_parents": 1,
+        "leave_one_parent_out_pp": [
+          -6.25,
+          0.06720430107526869,
+          -2.0161290322580645,
+          -4.099462365591398
+        ]
+      },
+      "BASE": {
+        "all_valid": true,
+        "mean_pp": 7.258064516129032,
+        "positive_parents": 2,
+        "leave_one_parent_out_pp": [
+          0.0,
+          13.844086021505376,
+          5.510752688172043,
+          9.67741935483871
+        ]
+      }
+    }
+  },
+  "report": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\analysis\\through_0768000\\report_ko.md",
+  "at": "2026-12-07T23:09:37.912306+00:00",
+  "protocol": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\protocol.json",
+  "seeds": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\seed_manifest.json",
+  "input_receipt": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\input_receipt.json",
+  "uncertainty_scope": "all four paired parent effects, spread and leave-one-parent-out means; descriptive bounded confirmation"
+}

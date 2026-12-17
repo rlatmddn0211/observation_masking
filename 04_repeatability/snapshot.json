@@ -1,0 +1,119 @@
+{
+  "snapshot_utc": "2026-12-17T07:08:58.562213+00:00",
+  "status_update_utc": "2026-12-17T04:17:54.693223+00:00",
+  "status_stage": "parent_training",
+  "active": "R13",
+  "protocol": "Control journals only. Shared technical checks listed separately. Hash covers the prefix captured at read time.",
+  "technical_excluded": {
+    "96": 36000,
+    "98": 42000
+  },
+  "summary": {
+    "96": {
+      "train_completed": 20384000,
+      "eval_completed": 6400000,
+      "train_issued": 20384000,
+      "eval_issued": 6400000,
+      "completed_parents": 4,
+      "completed_segments": 256
+    },
+    "98A": {
+      "train_completed": 24576000,
+      "eval_completed": 9216000,
+      "train_issued": 24576000,
+      "eval_issued": 9216000,
+      "completed_parents": 0,
+      "completed_segments": 384
+    },
+    "98B": {
+      "train_completed": 3563203,
+      "eval_completed": 192000,
+      "train_issued": 3563203,
+      "eval_issued": 192000,
+      "completed_parents": 3,
+      "completed_segments": 0
+    }
+  },
+  "cohort_B": [
+    {
+      "study": "98B",
+      "run_id": "20261210T045948Z_repeat_44781165",
+      "folder": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R10",
+      "cell": "R10",
+      "kind": "parent",
+      "completed_at": "2026-12-16T18:05:27.214569+00:00",
+      "receipt_sha256": "2e1bd7f931b520346f8f6c2dea7575b81dac79b50f63cfa062ef3468bd7d4b51",
+      "checkpoint_sha256": "f9aa453e165230ea4aae6262345f49c60a2a63d34848fe5ccf6948f104f8cd0d",
+      "evaluation_sha256": "d51bd0b1704ef0f59828738e87426056c3ef6b8aefbe46372d49afcd3bbc02c3",
+      "train_issued": 1000000,
+      "train_completed": 1000000,
+      "train_journal": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R10/costs/parent_train_control_journal.bin",
+      "train_sha256": "e5acb1611966d87d172a7c3c63246c686acdff4a9e6391c452c3f2851a66cc8b",
+      "eval_issued": 64000,
+      "eval_completed": 64000,
+      "eval_journal": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R10/costs/evaluation_control_journal.bin",
+      "eval_sha256": "033b973bcabcf7a32640c2afd322159ac52747155f8baa86320044c7960acb57",
+      "read_utc": "2026-12-17T07:08:58.532421+00:00"
+    },
+    {
+      "study": "98B",
+      "run_id": "20261210T045948Z_repeat_44781165",
+      "folder": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R11",
+      "cell": "R11",
+      "kind": "parent",
+      "completed_at": "2026-12-16T23:07:02.446413+00:00",
+      "receipt_sha256": "9ddf56387b6d364df084bba3da6f8c07fb55b3f68600c669e32bdfdf1063a0f6",
+      "checkpoint_sha256": "9e3fd6bee0ea01f8545e729a94a7bb1b2ea6bc8605a8702c3790256ee232d2d6",
+      "evaluation_sha256": "b1b40d6d30334d7b5202305d5d5588de07ce1c6b2a3810530a198640f3ef1536",
+      "train_issued": 1000000,
+      "train_completed": 1000000,
+      "train_journal": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R11/costs/parent_train_control_journal.bin",
+      "train_sha256": "e5acb1611966d87d172a7c3c63246c686acdff4a9e6391c452c3f2851a66cc8b",
+      "eval_issued": 64000,
+      "eval_completed": 64000,
+      "eval_journal": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R11/costs/evaluation_control_journal.bin",
+      "eval_sha256": "033b973bcabcf7a32640c2afd322159ac52747155f8baa86320044c7960acb57",
+      "read_utc": "2026-12-17T07:08:58.539196+00:00"
+    },
+    {
+      "study": "98B",
+      "run_id": "20261210T045948Z_repeat_44781165",
+      "folder": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R12",
+      "cell": "R12",
+      "kind": "parent",
+      "completed_at": "2026-12-17T04:17:53.836318+00:00",
+      "receipt_sha256": "eb04f3fcf29e78a734bab578f2bcf662ea214b419cff5c07bc3612987c530957",
+      "checkpoint_sha256": "a354d2541a6461f425ece017d95254895eb438e951c2d72894dbd0b4ae354053",
+      "evaluation_sha256": "af721742497d62826296735c71d1d9e277463800130b0e2e94a411dc137b9f1c",
+      "train_issued": 1000000,
+      "train_completed": 1000000,
+      "train_journal": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R12/costs/parent_train_control_journal.bin",
+      "train_sha256": "e5acb1611966d87d172a7c3c63246c686acdff4a9e6391c452c3f2851a66cc8b",
+      "eval_issued": 64000,
+      "eval_completed": 64000,
+      "eval_journal": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R12/costs/evaluation_control_journal.bin",
+      "eval_sha256": "033b973bcabcf7a32640c2afd322159ac52747155f8baa86320044c7960acb57",
+      "read_utc": "2026-12-17T07:08:58.545192+00:00"
+    },
+    {
+      "study": "98B",
+      "run_id": "20261210T045948Z_repeat_44781165",
+      "folder": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R13",
+      "cell": "R13",
+      "kind": "parent",
+      "completed_at": "",
+      "receipt_sha256": "",
+      "checkpoint_sha256": "",
+      "evaluation_sha256": "",
+      "train_issued": 563203,
+      "train_completed": 563203,
+      "train_journal": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R13/costs/parent_train_control_journal.bin",
+      "train_sha256": "dccbc7757afa19ca1b5392b461ebf11a1478ff2466504d6b338e8a9edc477eac",
+      "eval_issued": 0,
+      "eval_completed": 0,
+      "eval_journal": "98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/parents/R13/costs/evaluation_control_journal.bin",
+      "eval_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "read_utc": "2026-12-17T07:08:58.562213+00:00"
+    }
+  ]
+}

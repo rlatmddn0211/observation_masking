@@ -1,0 +1,40 @@
+{
+  "status": "complete",
+  "campaign": "98_post_do_auc_replication_v1\\results\\20261210T045948Z_repeat_44781165",
+  "cohort": "A",
+  "read_only": true,
+  "new_env_steps": 0,
+  "new_policy_updates": 0,
+  "labels": 18944,
+  "files": 148,
+  "branch_task_results": 96,
+  "histories": 3072,
+  "pairs": 64,
+  "log_folder": "100_stage_a_final_tables_v1\\results\\20261217T050711Z_logs_f5ac48",
+  "verified_analysis": {
+    "passed": true,
+    "at": "2026-12-16T12:57:22.695635+00:00",
+    "cohort": "A",
+    "costs": {
+      "continuation_train": 24576000,
+      "evaluation": 9216000
+    },
+    "case_labels": 18944,
+    "pair_rows": 64,
+    "rational_AUC_check": true,
+    "source_sha256": "cc5139bbf8f91bf31f1d216b443baecccd5979f9346e8857247b4a1507d48b00",
+    "evidence_sha256": "70a4a9bd0b72e88efcf3decd4430f80fe996890b1a8d344c009f787422a63a5a",
+    "new_environment_transitions": 0,
+    "accepted_segments": 384,
+    "POST_SHUFFLE_exposure_checks": 128
+  },
+  "evaluation_manifest_sha256": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+  "log_receipt_sha256": "41b077593066e906e7f300f47357a83c5a9ee84f725205a237a34ed77acd2187",
+  "sha256": {
+    "A_98.xlsx": "4a9f22150fa5a53f64b07ea4a8731381abf6ce1023ffec1f5aed0907f9acd211",
+    "logs.py": "c2bdb584339f2a47b0ef780fa608c850b20dc78ddfff67699a3582eba723d53f",
+    "tables.py": "5d8a3db153244a744978d47c045a35cf1e30fb4b414e4eb6c4588f539858dd42",
+    "workbook.py": "cd08f1e270536137044d997f1e8c47de9a511cb4edbc40f6501b289b28fde803"
+  },
+  "table_seconds": 1.0939999999973224
+}

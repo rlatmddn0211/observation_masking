@@ -1,0 +1,88 @@
+{
+  "inputs": [
+    {
+      "path": "95_event_aligned_mask_confirmation_design_v1/preparation/20261204T053221Z_f72be8bf/source_snapshot/prepare.py",
+      "sha256": "1076c327d8aac2ba3eb9eee07edc720ddc6eabd2c19bda6ad30d25355e28cfb5",
+      "bytes": 17856
+    },
+    {
+      "path": "95_event_aligned_mask_confirmation_design_v1/preparation/20261204T053221Z_f72be8bf/source_snapshot/protocol.json",
+      "sha256": "eaedc1473e582e1d58006e9c28eceb0f6311891903db8410cfdcad880d831a6b",
+      "bytes": 4040
+    },
+    {
+      "path": "95_event_aligned_mask_confirmation_design_v1/preparation/20261204T053221Z_f72be8bf/source_snapshot/README.md",
+      "sha256": "6a50cdc321125c66e5042c67357b991420b69cb70d4e7b718e1883826044b806",
+      "bytes": 8038
+    },
+    {
+      "path": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05/archive_sources.json",
+      "sha256": "805ebdb4b5ce49995e26073eca1c135fbebe3b651e4075b1d757e9e20ff63880",
+      "bytes": 413202
+    },
+    {
+      "path": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05/archive.npz",
+      "sha256": "2c4935c6fd3c780a06fe7871e6132cd776b41e997229cc6c9ee6167dbf5c4f80",
+      "bytes": 1319208
+    },
+    {
+      "path": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05/cases.json",
+      "sha256": "1d95e2cae6dd6c7885c9fb7db9acca6557aef85a25bb0283a5484ab174ba1326",
+      "bytes": 182028
+    },
+    {
+      "path": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05/plan.json",
+      "sha256": "3ebd955044e64da11cd02daa71ee6ee4896732042d5ca41c9f9711e01135b7a9",
+      "bytes": 5208
+    },
+    {
+      "path": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05/src/worker.py",
+      "sha256": "2023beab16942de086988dbf443ed2b59137ba10ed780f0b141a20c2034e48d1",
+      "bytes": 21711
+    },
+    {
+      "path": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05/src/mask.py",
+      "sha256": "0190a62043979962be3eb94922ec8019923b257322a8ffedc37af93ba3e9c512",
+      "bytes": 2182
+    },
+    {
+      "path": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05/src/baseline81/configs/learner.json",
+      "sha256": "17926ed79ad2bfdc7ffa864494ce11caf25b440b4470ef6b479a68ce25ae9ab3",
+      "bytes": 1023
+    },
+    {
+      "path": "81_basic_sac_observation_campaign_v1/results/20261102T085036Z_observation_8e858967/baseline_manifest.json",
+      "sha256": "0a42bb763683c6f12456c2001b72c0f131851c138545825c3aafcd0c15bde98f",
+      "bytes": 29889
+    },
+    {
+      "path": "81_basic_sac_observation_campaign_v1/results/20261102T085036Z_observation_8e858967/config_resolved.json",
+      "sha256": "52319cf318858484e5723640e99c36f40018c8d9346e7540a80cdc121b2bae4b",
+      "bytes": 2243
+    },
+    {
+      "path": "81_basic_sac_observation_campaign_v1/results/20261102T085036Z_observation_8e858967/seed_manifest.json",
+      "sha256": "12ae9ce31cd956e079352a51c694953d523e76b82f8615cbd8fa9cc3e02de34a",
+      "bytes": 15863
+    },
+    {
+      "path": "94_do_masking_long_continuation_v1/results/20261127T070345Z_extended_48a49e05/analysis/through_1024000/case_results.csv",
+      "sha256": "03b8ed358417104c3785692fd5d6cdc94becad337f5e80900c4f38721ad5e249",
+      "bytes": 4048964
+    }
+  ],
+  "numpy": "2.2.4",
+  "training_stack": {
+    "numpy": "2.2.4",
+    "torch": "2.5.1+cu121",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.5.0",
+    "metaworld": "3.0.0",
+    "stable-baselines3": "2.7.1",
+    "pandas": "2.3.2",
+    "pyarrow": "21.0.0",
+    "imageio": "2.37.3",
+    "imageio-ffmpeg": "0.6.0",
+    "matplotlib": "3.10.1"
+  }
+}

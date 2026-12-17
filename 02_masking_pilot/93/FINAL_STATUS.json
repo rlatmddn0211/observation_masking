@@ -1,0 +1,28 @@
+{
+  "status": "complete",
+  "completed_branches": 16,
+  "raw_case_rows": 3200,
+  "costs": {
+    "post_eval": {
+      "issued": 1536000,
+      "completed": 1536000
+    },
+    "train": {
+      "issued": 1024000,
+      "completed": 1024000
+    },
+    "start_eval": {
+      "issued": 64000,
+      "completed": 64000
+    },
+    "technical": {
+      "issued": 1620,
+      "completed": 1620
+    },
+    "technical_previous_attempt": {
+      "issued": 1064,
+      "completed": 1064
+    }
+  },
+  "at": "2026-11-24T09:26:49.249410+00:00"
+}

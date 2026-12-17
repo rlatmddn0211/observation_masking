@@ -1,0 +1,87 @@
+{
+  "implementation": "96_event_aligned_mask_confirmation_v1",
+  "source_hashes": {
+    "baseline81/analysis.py": "438f28b07d55fc2361e6fc4355b229245fb44236799aa9658384fe2b7b8ee49c",
+    "baseline81/campaign.py": "dd5ee5e93613c3572bdb8c68a3751fb83518a1431c67c16dd09edae49b5fbe1c",
+    "baseline81/checkpoints.py": "ce25944bb8acb4e27ef8369afa3ac1ee063d7096dd7ee050a64dbbb425724dab",
+    "baseline81/configs/learner.json": "17926ed79ad2bfdc7ffa864494ce11caf25b440b4470ef6b479a68ce25ae9ab3",
+    "baseline81/configs/suites.json": "d94a146844590a1fd66e06625222db17340f442f992df674f069514330771c77",
+    "baseline81/evaluation.py": "7edc5653c10726f6f3a78e16dd6518a69a49149f50ef0c6f48efba36b08b9865",
+    "baseline81/learner.py": "1b47324751545bdb6f3fba9e6ba5afd44c2ebcc4223031bf52a59f88c8a1abff",
+    "baseline81/practice_allocation/__init__.py": "4215c51deb3d834c283aeed7c87b8747916234e964f1a8cd9eedadaf1e465a2f",
+    "baseline81/practice_allocation/core.py": "6b5e51cacd6ac44ef117ed750ac4bcd46bb0beffac4dd5d0bd7edc7de93cb62d",
+    "baseline81/practice_allocation/engine.py": "ae090b11d36b715eb7c66ce89c39c1021d1de140abe7fbb5e820eff1ed4a3f26",
+    "baseline81/practice_allocation/environment.py": "85afb8560da5160832e619f90608eae0b4b83aa75264376800111b295ef4e4e8",
+    "baseline81/practice_allocation/learning.py": "e32e1f2e23490c651167af24386a3af5df005af766a33128c9bb75f719e30009",
+    "baseline81/practice_allocation/schedules.py": "d114ce28a4b56e52ec53f1481f6393bdae1895cdb8d4393a10b175e1e36da4ec",
+    "baseline81/prepare.py": "db824c0c8c70cc83cb6040af44b0659dbcab27eca61c00e34f25d0593be43b8f",
+    "baseline81/protocol.json": "e0203594e55600392aa2da1be163ef79656ab2b34a403fdc778837bdfa9535a5",
+    "baseline81/README.md": "61c2fdbaf9bb00e7f82690f970a0d83b172f64dac6ea16787a1c64e390caffcf",
+    "baseline81/records.py": "58dd9ac8d50b8976dc62e76c6562b638ef2aa2a842a2510a809b17d6d7701de7",
+    "baseline81/technical.py": "ae34dcfae98ff91e720553c2a7a11a9f199f5c0ec6f9cdad497efc7b416167a4",
+    "baseline81/verify_analysis.py": "e2a56b420fbb9c8493aa6529af4f7327399f68da18378344fbd634cffcd8b9ff",
+    "common.py": "823c331dbcc771618af4dc3542f4cd711504513b73005ad5124a1c0be9314849",
+    "mask.py": "e7834c5a62cad33a9a40c8b2cc072edc8dfd891ac1d8d2bac50557f88a2cdb63",
+    "prepare.py": "c646cd2bfd6216a693b3dcff4f7443e69e9927b1d4f248d957293ab05cdb2cf4",
+    "README.md": "e1f23fbad4962504c137afb034d13881f09033be4a1dd3c3fd4d2fdbe712fa58",
+    "report.py": "c3fa2c16a0803d4887ac86cb772f6c0d645334c06b68f80b0e0187aed0213db9",
+    "report96.py": "7dd31ec12413450ace51bac702da14e929a314e8a33de7b5fc93b6b1fce8cb6d",
+    "run.py": "cb21090321447a85d766f7b9cd2140dea90c3deab6e92d3d55e6435fe0d70793",
+    "worker.py": "2be4cd32bd92f092efea4f86a3c0a8aaf20d3bbf8b1c20f47bac00ac58324c39"
+  },
+  "input_hashes": {
+    "archive_plan.csv": "e270a95b93d0a25c7bd6f3116fa3a1bd4c84a166b17ee981098fb83dc531699a",
+    "seed_manifest.json": "b3363f3db7f275ad3f2a5d5333d9ccc187766c848e1ab8d175344f7b5b95f293",
+    "execution_plan.csv": "234b61c5e3ea0f02459761ee638890d99bad1bc69204b38517456743fccf589c",
+    "input_receipt.json": "bf3c0fb4a150c7d09684124def1e67868b8b65e2e9f0cf5d5c02c77d5007924a",
+    "archive.npz": "feb76c22a2a06ce06d408436e622729946066773b7423c7e1ef5a2430d0bcb54",
+    "protocol.json": "eaedc1473e582e1d58006e9c28eceb0f6311891903db8410cfdcad880d831a6b",
+    "design_offline_status.json": "95e3775fa90aeb67e471b99c50d4b147f49feb73e64fd5c61929b4ad060ebbfe",
+    "design_verification.json": "6591f3f4df9839e73315dfeb2159904b55c55f732815868b9c0a63eeae8f1cc0",
+    "do_features.json": "64389b71edfd1f8a5c631812277de8a60942376a275a78dbb49b3422d9547e02"
+  },
+  "archive": {
+    "pilot_episodes": 1032,
+    "eligible_episodes": 784,
+    "boundary_exclusions": 248,
+    "donors": {
+      "R01": 243,
+      "R02": 362,
+      "R04": 179
+    },
+    "post_and_shuffle_start_counts_by_donor": {
+      "R01": {
+        "8": 81,
+        "16": 81,
+        "22": 81
+      },
+      "R02": {
+        "8": 121,
+        "16": 121,
+        "22": 120
+      },
+      "R04": {
+        "8": 60,
+        "16": 60,
+        "22": 59
+      }
+    },
+    "identical_mask_starts": 264,
+    "shuffle_masks_true_event": 348,
+    "overlap_steps_histogram": {
+      "0": 348,
+      "2": 172,
+      "8": 264
+    },
+    "target_center_m": 0.00040515179326234765,
+    "target_scale_m": 0.006788851885641694,
+    "unique_original_transition_ids": 25088,
+    "prepared_archive_sha256": "feb76c22a2a06ce06d408436e622729946066773b7423c7e1ef5a2430d0bcb54"
+  },
+  "design_preparation": "95_event_aligned_mask_confirmation_design_v1\\preparation\\20261204T053221Z_f72be8bf",
+  "technical_checkpoint": "81_basic_sac_observation_campaign_v1\\results\\20261102T085036Z_observation_8e858967\\runs\\R03\\checkpoints\\full\\1000000",
+  "technical_checkpoint_manifest_sha256": "c9faf6a09b708720841d48eaca0f1b02daa9888230032180fae6bcb9028fab14",
+  "minimum_launch_free_gib": 47.9,
+  "prepared_at": "2026-12-04T06:05:41.263755+00:00",
+  "python": "13_e0_e3_autonomous_queue_v1\\.venv\\Scripts\\python.exe"
+}

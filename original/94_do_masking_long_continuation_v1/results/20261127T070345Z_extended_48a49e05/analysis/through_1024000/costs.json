@@ -1,0 +1,8 @@
+{
+  "new_environment_transitions": {
+    "post_eval": 2560000,
+    "train": 15360000,
+    "technical": 8500
+  },
+  "pilot_cost_separate": "93_do_masking_reference_repair_v1\\results\\20261124T021602Z_repair_41e4f569\\FINAL_STATUS.json"
+}

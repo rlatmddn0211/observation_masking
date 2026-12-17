@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-11-20T15:25:24.120018+00:00",
+  "predecessor": "<WORKSPACE>\\Research_Team\\runs\\dose_reuse_replication_20261118",
+  "predecessor_stage": "complete",
+  "predecessor_finished": 88,
+  "predecessor_planned": 88,
+  "predecessor_failure": null,
+  "predecessor_pids": [],
+  "predecessor_receipt_sha256": "4bb76abb2438ad170b0944bff59c90680527242acab1f3a97862f7d3593bfe62",
+  "free_bytes_at_dispatch": 94679408640
+}

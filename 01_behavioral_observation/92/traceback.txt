@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "92_do_masking_pilot_v1/results/20261120T080946Z_mask_8351425e/src/worker.py", line 451, in <module>
+    main()
+  File "92_do_masking_pilot_v1/results/20261120T080946Z_mask_8351425e/src/worker.py", line 440, in main
+    result = technical(campaign, prepared, data, out, cases, q_index)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "92_do_masking_pilot_v1/results/20261120T080946Z_mask_8351425e/src/worker.py", line 383, in technical
+    evaluate(engine, [cases[0], next(c for c in cases if c["task_id"] == "BP")],
+  File "92_do_masking_pilot_v1/results/20261120T080946Z_mask_8351425e/src/worker.py", line 258, in evaluate
+    row.update(do_diagnostics(row, case, q_index))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "92_do_masking_pilot_v1/results/20261120T080946Z_mask_8351425e/src/worker.py", line 222, in do_diagnostics
+    with np.load(Path(row["trajectory_ref"]["path"]), allow_pickle=False) as z:
+                      ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: string indices must be integers, not 'str'

@@ -1,0 +1,172 @@
+{
+  "status": "complete",
+  "at": "2026-12-10T04:49:51.670739+00:00",
+  "source": "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628",
+  "source_manifest_sha256": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+  "rules": {
+    "steps": [
+      128000,
+      256000
+    ],
+    "arms": [
+      "BASE",
+      "FULL",
+      "SHUFFLE",
+      "POST"
+    ],
+    "approach_mm": 30,
+    "control_dt_seconds": 0.0125,
+    "after_steps": 80,
+    "progress_mm": 5
+  },
+  "source_evaluations": {
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\segments\\0128000\\R06_F01_BASE\\evaluation.json": "9dc0c98f252ed19674ed99644744bad4b954e7a2a0c24ef10565ddeac38c5936",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\segments\\0128000\\R06_F01_FULL\\evaluation.json": "2edb39d87fa7e76db8b81402d906d87efcf7b90c445bf536a445c09142f83526",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\segments\\0128000\\R06_F01_SHUFFLE\\evaluation.json": "3a0f50277602eefb7f8db17e8c8a5bc74e50e90973c7613b1d620eab6e33d107",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\segments\\0128000\\R06_F01_POST\\evaluation.json": "3e9607955ca728e9ac94a3a72b8708a2ebfb418a5abee862ec2ec5f84912f310",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\segments\\0256000\\R06_F01_BASE\\evaluation.json": "af58481b0b24683f1872e0611ff0d307691c848355069ddccf9863d32f30c771",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\segments\\0256000\\R06_F01_FULL\\evaluation.json": "2d8315a0dc58d7a1034c785043baccee8c31dbb86d76287714ee84cbc23ceae2",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\segments\\0256000\\R06_F01_SHUFFLE\\evaluation.json": "b67bbd49112d90a9a543da3958cdc577e4d2e2ff3ef2e1af89ce50c43bbfe044",
+    "96_event_aligned_mask_confirmation_v1\\results\\20261204T060541Z_alignment_7df90628\\segments\\0256000\\R06_F01_POST\\evaluation.json": "7063e063f44941007063c914c96aa94e3b52c4bea0a6d40c0bd660433bc17d54"
+  },
+  "cells": [
+    {
+      "arm": "BASE",
+      "relative_step": 128000,
+      "n": 32,
+      "approach": 16,
+      "contact": 22,
+      "after_approach_ge5": 4,
+      "after_approach_measured": 16,
+      "after_contact_ge5": 8,
+      "after_contact_measured": 22,
+      "mean_peak_mm": 21.6810371067104,
+      "mean_success_steps": 24.4375,
+      "success_any": 2,
+      "success_final": 2
+    },
+    {
+      "arm": "FULL",
+      "relative_step": 128000,
+      "n": 32,
+      "approach": 31,
+      "contact": 32,
+      "after_approach_ge5": 0,
+      "after_approach_measured": 31,
+      "after_contact_ge5": 0,
+      "after_contact_measured": 32,
+      "mean_peak_mm": 0.6096335444510769,
+      "mean_success_steps": 0.0,
+      "success_any": 0,
+      "success_final": 0
+    },
+    {
+      "arm": "SHUFFLE",
+      "relative_step": 128000,
+      "n": 32,
+      "approach": 14,
+      "contact": 19,
+      "after_approach_ge5": 0,
+      "after_approach_measured": 14,
+      "after_contact_ge5": 0,
+      "after_contact_measured": 19,
+      "mean_peak_mm": 0.01891639203141418,
+      "mean_success_steps": 0.0,
+      "success_any": 0,
+      "success_final": 0
+    },
+    {
+      "arm": "POST",
+      "relative_step": 128000,
+      "n": 32,
+      "approach": 9,
+      "contact": 13,
+      "after_approach_ge5": 1,
+      "after_approach_measured": 9,
+      "after_contact_ge5": 2,
+      "after_contact_measured": 13,
+      "mean_peak_mm": 15.631501446017513,
+      "mean_success_steps": 28.0625,
+      "success_any": 2,
+      "success_final": 2
+    },
+    {
+      "arm": "BASE",
+      "relative_step": 256000,
+      "n": 32,
+      "approach": 14,
+      "contact": 20,
+      "after_approach_ge5": 1,
+      "after_approach_measured": 14,
+      "after_contact_ge5": 0,
+      "after_contact_measured": 19,
+      "mean_peak_mm": 3.0538433963331824,
+      "mean_success_steps": 0.0,
+      "success_any": 0,
+      "success_final": 0
+    },
+    {
+      "arm": "FULL",
+      "relative_step": 256000,
+      "n": 32,
+      "approach": 27,
+      "contact": 32,
+      "after_approach_ge5": 0,
+      "after_approach_measured": 27,
+      "after_contact_ge5": 5,
+      "after_contact_measured": 32,
+      "mean_peak_mm": 4.444170726729027,
+      "mean_success_steps": 0.0,
+      "success_any": 0,
+      "success_final": 0
+    },
+    {
+      "arm": "SHUFFLE",
+      "relative_step": 256000,
+      "n": 32,
+      "approach": 13,
+      "contact": 31,
+      "after_approach_ge5": 0,
+      "after_approach_measured": 13,
+      "after_contact_ge5": 0,
+      "after_contact_measured": 31,
+      "mean_peak_mm": 1.4686981003527502,
+      "mean_success_steps": 0.0,
+      "success_any": 0,
+      "success_final": 0
+    },
+    {
+      "arm": "POST",
+      "relative_step": 256000,
+      "n": 32,
+      "approach": 26,
+      "contact": 32,
+      "after_approach_ge5": 22,
+      "after_approach_measured": 26,
+      "after_contact_ge5": 28,
+      "after_contact_measured": 32,
+      "mean_peak_mm": 155.6343021107206,
+      "mean_success_steps": 208.375,
+      "success_any": 24,
+      "success_final": 14
+    }
+  ],
+  "paired_histories_POST_SHUFFLE": {
+    "01/00": 22,
+    "00/00": 8,
+    "11/00": 2
+  },
+  "trajectory_count": 256,
+  "new_environment_transitions": 0,
+  "new_policy_forwards": 0,
+  "outputs": {
+    "r06_paired_cases.csv": "6ac87d7c9318415aaa5c18ddfd45196f3cb516c0c035013518ca1e9592444391",
+    "r06_phase_counts.csv": "36aa7aa2f8c0de27a655c9ec78708c949df97f1971a444ce61784125b826ecb5",
+    "r06_trajectories.csv": "c96fb199b2a309ea41afbf9b7411b689a6665deed33a17b7e7312b0069c30c29",
+    "report_ko.md": "bafa636f2585194c81cfc02775668c49a86059afb5b35fb3fd70a0e384e3a2f2"
+  },
+  "source_hashes": {
+    "diagnose.py": "13015486dbd2f6e97114927cde715a72806f8976fa908fe514fd631372972ba1",
+    "primitives.py": "f68af668bac177bd3f401bb04d34fc8fe70d2bb991556b2dbb009d2558512512"
+  }
+}

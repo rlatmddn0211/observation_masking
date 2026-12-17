@@ -1,0 +1,27 @@
+{
+  "source_sha256": "c2bdb584339f2a47b0ef780fa608c850b20dc78ddfff67699a3582eba723d53f",
+  "recorded_campaign": "98_post_do_auc_replication_v1\\results\\20261210T045948Z_repeat_44781165",
+  "python": "3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]",
+  "numpy": "2.2.4",
+  "pyarrow": "21.0.0",
+  "pandas": "2.3.2",
+  "new_env_steps": 0,
+  "new_policy_updates": 0,
+  "continuation_train": 24576000,
+  "evaluation": 9216000,
+  "update_scalars_files": 6144,
+  "sac_update_rows": 24576000,
+  "episodes_files": 384,
+  "training_episodes": 49152,
+  "aux_updates_files": 5120,
+  "aux_update_rows": 5120000,
+  "source_parquet_path_digest_chain": "4db89d93bf6a120f2bcf6687dec3e9f25b53ccc335b2650749681da6d0110a14",
+  "paired_archive_draw_groups": 128,
+  "log_read_seconds": 93.67200000000594,
+  "status": "complete",
+  "hashes": {
+    "training_1024k.csv": "b1feda81e45a4bad11c621579ebf5621a09d7b75e5508132ff02366ca1a7ab91",
+    "training_64k.csv": "25f998417e5493a2a2cada74fc76b039a30bd684f0362085c1486267c2e04c82"
+  },
+  "seconds": 93.67200000000594
+}

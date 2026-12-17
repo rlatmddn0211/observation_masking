@@ -1,0 +1,17 @@
+{
+  "job": "TECH",
+  "status": "complete",
+  "at": "2026-11-24T02:17:02.316091+00:00",
+  "passed": true,
+  "checks": [
+    "R03: exact initial restore and zero-auxiliary trace",
+    "R05: exact initial restore and zero-auxiliary trace",
+    "positive DO aux cadence and head change",
+    "two isolated evaluations",
+    "masked head/optimizer/sample-count resume",
+    "FULL/POST positive updates and non-DO exclusion"
+  ],
+  "train": 0,
+  "eval": 0,
+  "technical": 1620
+}

@@ -1,0 +1,14 @@
+{
+  "pid": 27432,
+  "at": "2026-12-10T04:59:52.831850+00:00",
+  "gpu": "NVIDIA GeForce RTX 3070",
+  "packages": {
+    "numpy": "2.2.4",
+    "torch": "2.5.1+cu121",
+    "gymnasium": "1.2.3",
+    "mujoco": "3.5.0",
+    "metaworld": "3.0.0",
+    "stable-baselines3": "2.7.1"
+  },
+  "cell": null
+}

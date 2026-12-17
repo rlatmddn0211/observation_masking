@@ -1,0 +1,67 @@
+{
+  "seconds": 95.34399999999732,
+  "script_sha256": "8312ad8efffe51e949f4dbe7af2f4c01c32f4caccff3e23845f30950aabd830b",
+  "new_environment_steps": 0,
+  "clips": [
+    {
+      "file": "review_01_DO_POST_only.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "7a1031fd0a36aae9ac20fc87c53bc8e56b7962e623722133cb8b8a91a0712f26"
+    },
+    {
+      "file": "review_02_DO_SHUFFLE_only.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "e257c93025ddc5b3b9b5716c991474aa57002bcd423ab2c1d8fff0475fdf3450"
+    },
+    {
+      "file": "review_03_DO_F01_POST_reclosed.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "5034f1039f29bc229f7e70d4b47df358c436ea6af38b36a5f2d1b0e96fbc23f5"
+    },
+    {
+      "file": "review_04_DO_F02_BASE_FULL.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "1ce8ef5ca16e732446b247b215bc371f8bdba09a695db1a226199b055338e70f"
+    },
+    {
+      "file": "review_05_DO_F02_F03_reversal.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "d1119156f779df4a1e2419105dcddae5dac2ea985efe151ab2bcbacfd040c821"
+    },
+    {
+      "file": "review_06_BP_SHUFFLE_loss.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "b789ae9b43b547617defb113894e111aa018224a0dbb1da1369ae04a54f6c9ed"
+    },
+    {
+      "file": "review_07_BP_POST_loss.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "a4fba575dff4f11c3a494e038e77ecaf71162612d3881574580c53b9303e452c"
+    },
+    {
+      "file": "08_DO_R03_R05.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "fa4ebd23a4d7b0663ef49780b8d02b3cc16915eac069928dd3c14d3d39696b67"
+    },
+    {
+      "file": "09_DO_R06_F01_F02_F03.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "1468566df59ba7016e3293d222602a360bf81085b19081afead61d6fc5581959"
+    },
+    {
+      "file": "10_BP_R08_recovery.mp4",
+      "frames": 560,
+      "max_tcp_object_error_m": 0.0,
+      "sha256": "1293e66ca24da7cc4b8b30f3be7a3ae275d46c651566b963d46888932b6fea68"
+    }
+  ]
+}

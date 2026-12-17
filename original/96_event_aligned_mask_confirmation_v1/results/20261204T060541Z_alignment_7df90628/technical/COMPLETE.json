@@ -1,0 +1,13 @@
+{
+  "status": "complete",
+  "at": "2026-12-04T06:18:30.673208+00:00",
+  "passed": true,
+  "technical_environment_transitions": 36000,
+  "evaluation_bank_sha256": "83f5a7e984d46235c6f876d7d1ad3d9dd981b6b1f6d37614ba5914eae8b4db12",
+  "physical_cases": 128,
+  "fresh_parent_resume": true,
+  "zero_auxiliary_equivalence": true,
+  "post_and_shuffle_resume": true,
+  "matched_auxiliary_draws": true,
+  "deterministic_eval_and_state_isolation": true
+}

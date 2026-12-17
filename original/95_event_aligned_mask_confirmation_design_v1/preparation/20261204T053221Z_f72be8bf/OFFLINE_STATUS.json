@@ -1,0 +1,80 @@
+{
+  "status": "offline_preparation_passed",
+  "prepared_at_utc": "2026-12-04T05:32:21.883946+00:00",
+  "design_version": "95_event_aligned_mask_confirmation_design_v1",
+  "archive": {
+    "pilot_episodes": 1032,
+    "eligible_episodes": 784,
+    "boundary_exclusions": 248,
+    "donors": {
+      "R01": 243,
+      "R02": 362,
+      "R04": 179
+    },
+    "post_and_shuffle_start_counts_by_donor": {
+      "R01": {
+        "8": 81,
+        "16": 81,
+        "22": 81
+      },
+      "R02": {
+        "8": 121,
+        "16": 121,
+        "22": 120
+      },
+      "R04": {
+        "8": 60,
+        "16": 60,
+        "22": 59
+      }
+    },
+    "identical_mask_starts": 264,
+    "shuffle_masks_true_event": 348,
+    "overlap_steps_histogram": {
+      "0": 348,
+      "2": 172,
+      "8": 264
+    },
+    "target_center_m": 0.00040515179326234765,
+    "target_scale_m": 0.006788851885641694,
+    "unique_original_transition_ids": 25088,
+    "prepared_archive_sha256": "feb76c22a2a06ce06d408436e622729946066773b7423c7e1ef5a2430d0bcb54"
+  },
+  "planned": {
+    "parents": 4,
+    "continuation_branches": 16,
+    "panels": 100,
+    "evaluation_episodes": 12800
+  },
+  "budgets": {
+    "parent_training": 4000000,
+    "continuation_training": 16384000,
+    "evaluation": 6400000,
+    "technical_and_failed_attempts": 40000,
+    "total_cap": 26824000
+  },
+  "resources": {
+    "pilot_train_segment_mean_seconds": 1263.2,
+    "pilot_eval_increment_mean_seconds_per_32k": 73.6,
+    "estimated_wall_hours": 115.8,
+    "estimated_output_GiB": 29.9,
+    "disk_request_with_20pct_and_12GiB_reserve": 47.9,
+    "free_at_preparation_GiB": 56.63
+  },
+  "actual": {
+    "head_or_policy_forwards": 0,
+    "environment_transitions": 0,
+    "environment_resets": 0,
+    "model_loads": 0,
+    "optimizer_updates": 0
+  },
+  "runtime_implementation": "pending",
+  "new_eval_physical_validation": "pending",
+  "prepared_hashes": {
+    "archive_plan.csv": "e270a95b93d0a25c7bd6f3116fa3a1bd4c84a166b17ee981098fb83dc531699a",
+    "seed_manifest.json": "b3363f3db7f275ad3f2a5d5333d9ccc187766c848e1ab8d175344f7b5b95f293",
+    "execution_plan.csv": "234b61c5e3ea0f02459761ee638890d99bad1bc69204b38517456743fccf589c",
+    "input_receipt.json": "bf3c0fb4a150c7d09684124def1e67868b8b65e2e9f0cf5d5c02c77d5007924a"
+  },
+  "scientific_status": "unmeasured"
+}
