@@ -2,7 +2,129 @@
 
 Meta-World에서 하나의 SAC 정책이 서랍 열기(DO), 서랍 닫기(DC), 밀기(PU), 버튼 누르기(BP)를 함께 배웠다. **서랍 열기 보조 예측에서만 관측 일부를 가렸다.** 가림을 손잡이 접근 시점에 맞추면 서랍 열기를 더 빨리 배우는지, 이미 성공했던 버튼 누르기 사례를 덜 잃는지 확인했다.
 
-[연구 흐름과 지표](00_research_overview/) · [평가 17,920행](verification/evaluations.csv) · [영상 10편](media/) · [다른 PC에서 검산하기](verification/) · [원본과 사본의 해시](provenance/original_files.csv)
+[연구 흐름과 지표](00_research_overview/) · [평가 17,920행](verification/evaluations.csv) · [비교 영상 10편](#비교-영상) · [다른 PC에서 검산하기](verification/) · [원본과 사본의 해시](provenance/original_files.csv)
+
+## 비교 영상
+
+**09 · 같은 서랍에서 후속 시드에 따라 달라진 결과**
+
+위쪽은 POST, 아래쪽은 SHUFFLE이다. 왼쪽부터 F01, F02, F03이다.
+
+https://github.com/user-attachments/assets/d38b52f9-870e-44fa-8de7-0f28b8d848cf
+
+R06 · +256k · DO_95E26 · 14초 · 0.5배속 · [원본 MP4](media/clips/09_DO_R06_F01_F02_F03.mp4)
+
+첫 열에서는 POST만, 둘째 열에서는 SHUFFLE만 성공했다. 셋째 열에서는 두 조건 모두 실패했다. R06의 +256k 비교는 결과를 확인한 뒤 선택했다.
+
+**다른 장면은 제목을 펼쳐 재생할 수 있다.** 각 영상은 14초다. [장면별 측정값](media/) · [화면과 원본 궤적 대응표](media_index.csv)
+
+<details>
+<summary><b>08 · DO · R03과 R05는 손잡이에 얼마나 가까이 갔나?</b></summary>
+
+R03과 R05 · 기본 학습 1M · DO_E00과 DO_E01
+
+https://github.com/user-attachments/assets/0aeb2edf-1b54-4387-9f98-2a28ab4f97f7
+
+왼쪽 R03과 오른쪽 R05를 비교한다. 두 사례에서 R03만 30mm 이내에 진입했고 접촉은 두 모델 모두에서 관측됐다.
+[원본 MP4](media/clips/08_DO_R03_R05.mp4)
+
+</details>
+
+<details>
+<summary><b>10 · BP · 계속 성공한 경우와 상실 후 회복한 경우</b></summary>
+
+R08 · F03 · +128k, +256k, +512k · BP_95E06
+
+https://github.com/user-attachments/assets/fb9adf0b-0120-4ee8-87ee-92084152aaf6
+
+위쪽 POST는 세 번 모두 성공했다. 아래쪽 SHUFFLE은 성공, 실패, 성공 순이다. 각 칸은 서로 다른 학습 시점의 평가다.
+[원본 MP4](media/clips/10_BP_R08_recovery.mp4)
+
+</details>
+
+<details>
+<summary><b>01 · DO · POST만 서랍을 연 사례</b></summary>
+
+R06 · F01 · +256k · DO_95E04
+
+https://github.com/user-attachments/assets/543d70d7-5d84-4b9d-95e1-3e36096aaabf
+
+네 조건 모두 서랍에 접촉했고 POST만 성공했다.
+[원본 MP4](media/clips/01_DO_POST_only.mp4)
+
+</details>
+
+<details>
+<summary><b>02 · DO · SHUFFLE만 서랍을 연 사례</b></summary>
+
+R06 · F02 · +256k · DO_95E22
+
+https://github.com/user-attachments/assets/89e70340-d021-4d0a-b763-e6ad83542179
+
+같은 출발 모델에서 SHUFFLE만 성공한 반대 사례다. 01번과는 초기조건도 다르다.
+[원본 MP4](media/clips/02_DO_SHUFFLE_only.mp4)
+
+</details>
+
+<details>
+<summary><b>03 · DO · 열었다가 다시 닫힌 서랍</b></summary>
+
+R06 · F01 · +256k · DO_95E27
+
+https://github.com/user-attachments/assets/55675157-536c-4a32-a895-4ed3fed6befc
+
+POST가 중간에 성공한 뒤 서랍이 다시 닫혔다. 마지막 프레임에서 성공 조건을 벗어나도 에피소드의 공식 기록은 성공이다.
+[원본 MP4](media/clips/03_DO_F01_POST_reclosed.mp4)
+
+</details>
+
+<details>
+<summary><b>04 · DO · 03번과 같은 서랍에서 BASE와 FULL만 성공</b></summary>
+
+R06 · F02 · +256k · DO_95E27
+
+https://github.com/user-attachments/assets/1ffbf3fd-6337-4eae-92fa-8b869655b98d
+
+03번과 같은 출발 모델과 물리 초기조건이다. 후속 시드를 바꾼 이 실행에서는 두 가림 조건 모두 실패했다.
+[원본 MP4](media/clips/04_DO_F02_BASE_FULL.mp4)
+
+</details>
+
+<details>
+<summary><b>05 · DO · 후속 시드에 따라 뒤바뀐 결과</b></summary>
+
+R09 · F02와 F03 · +512k · DO_95E27
+
+https://github.com/user-attachments/assets/70aff6ce-4b5b-4044-b187-8c6758b896d8
+
+왼쪽은 SHUFFLE, 오른쪽은 POST다. 위쪽 F02에서는 POST만, 아래쪽 F03에서는 SHUFFLE만 성공했다.
+[원본 MP4](media/clips/05_DO_F02_F03_reversal.mp4)
+
+</details>
+
+<details>
+<summary><b>06 · BP · SHUFFLE에서만 기존 성공 상실</b></summary>
+
+R06 · F02 · +1,024k · BP_95E07
+
+https://github.com/user-attachments/assets/912715f5-a593-41c2-b8ed-111bf2682073
+
+추가 학습 전에는 성공했다. 마지막 평가에서는 SHUFFLE만 실패했다.
+[원본 MP4](media/clips/06_BP_SHUFFLE_loss.mp4)
+
+</details>
+
+<details>
+<summary><b>07 · BP · POST에서만 기존 성공 상실</b></summary>
+
+R07 · F02 · +1,024k · BP_95E07
+
+https://github.com/user-attachments/assets/5abb7aa2-8a14-4902-8fb9-7d4420e59e73
+
+06번과 같은 물리 초기조건에서 출발 모델이 다르다. 마지막 평가에서는 POST만 실패했다.
+[원본 MP4](media/clips/07_BP_POST_loss.mp4)
+
+</details>
 
 ## 먼저 보는 결과
 
@@ -32,14 +154,6 @@ SHUFFLE 예    ········████████············�
 - **BASE**는 기본 SAC, **FULL**은 같은 SAC에 32프레임 창이 끝난 뒤 1초간의 서랍 순개방량을 예측하는 보조학습을 추가한 조건이다.
 - **POST**는 손과 손잡이가 처음 30mm 안에 들어온 프레임부터 8프레임을 가린다. **SHUFFLE**은 같은 자료 제공 모델의 창들 사이에서 가림 시작 위치를 섞어 배정한다. 784창 중 264창은 POST와 가림 위치가 같다. 행동 순서는 유지한다.
 - 실제 행동 선택, 일반 SAC 업데이트, 평가에는 온전한 관측을 사용한다. 보조 입력에서도 행동, 목표, 과제 표시, 실제 접근 시점 표시는 남긴다. 가린 물리 관측이 다음 프레임에 이력으로 복제되면 그 복제본도 가린다. 초기 파일럿에는 접근 직전 8프레임을 가리는 PRE가 있었다. [실제 구현](original/98_post_do_auc_replication_v1/results/20261210T045948Z_repeat_44781165/src/mask.py) · [모든 조건](00_research_overview/)
-
-## 같은 초기조건에서 갈린 행동
-
-[![같은 R06 서랍 열기 사례에서 위는 POST, 아래는 SHUFFLE, 왼쪽부터 F01·F02·F03](media/preview09.jpg)](media/clips/09_DO_R06_F01_F02_F03.mp4)
-
-**[영상 09 재생](media/clips/09_DO_R06_F01_F02_F03.mp4)** · R06, +256k, `DO_95E26`. 위쪽 POST와 아래쪽 SHUFFLE을 왼쪽부터 F01, F02, F03 순으로 비교한다. 첫 열은 POST만, 둘째 열은 SHUFFLE만 성공했다. 셋째 열에서는 둘 다 실패했다. 차이를 보여주려고 결과 확인 후 선택한 장면이다.
-
-[08 · R03과 R05의 접근 차이](media/clips/08_DO_R03_R05.mp4) · [10 · BP 유지와 상실 후 회복](media/clips/10_BP_R08_recovery.mp4) · [48개 화면의 궤적과 시간 대응](media_index.csv)
 
 ## 질문별로 찾아보기
 
